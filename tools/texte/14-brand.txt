@@ -1,0 +1,97 @@
+# Brand (room-14)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Feuerwehrmann, Figur#3
+
+## Dinge
+
+[Verkehrszeichen / Betrachte]
+= Wenn ich den Führerschein mache, muß ich die alle auswendig lernen.
+- Dafür hab ich jetzt keinen Kopf. Da brennt ein Haus!
+
+[Verkehrszeichen / Benutze]
+= Soll ich dran hochklettern?
+- Nicht jetzt. Nicht hier.
+
+[Verkehrszeichen / Nimm]
+= Aus dem Boden reißen?
+- Laß den Quatsch, Karsten.
+
+[Verkehrszeichen / Sprich mit]
+# kein eigener Text
+
+[Garage / Betrachte]
+= Die Garage ist zu.
+- Die Garage ist mir im Moment völlig egal.
+
+[Garage / Benutze]
+= Ich schnüffle doch nicht in andrer Leute Garagen rum!
+- Jetzt nicht. Da drüben brennt es!
+
+[Garage / Nimm]
+# kein eigener Text
+- Dafür ist jetzt wirklich nicht die Zeit.
+
+[Garage / Sprich mit]
+# kein eigener Text
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Karsten: Mein Gott, das sieht ja aus wie im Krieg.
+ 1 Feuerwehrmann: Das ist Krieg!
+   + Von ein paar Verrückten gegen den Rest der Welt.
+ 2 Karsten: War das Brandstiftung?
+ 3 Feuerwehrmann: Schlimmer noch!
+   + Die haben erst mit Steinen geworfen und dann noch mit Molotowcocktails.
+ 4 Karsten: Und keiner hat die abgehalten? Was ist denn genau passiert?
+ 5 Feuerwehrmann: Das kann ich nicht sagen.
+   + Wir hatten ja alle Hände voll zu tun, die Menschen rauszuholen und das Feuer zu löschen.
+   + Die ganze Straße hätte abbrennen können.
+ 6 Karsten: Wohnt da nicht Sefa Erer, der Libero unserer Fußballmannschaft?
+ 7 Feuerwehrmann: Ja.
+   + Den haben wir sofort ins Krankenhaus gebracht. Der war bewußtlos.
+   + Hat sicher 'ne Rauchvergiftung und Verbrennungen, meint der Notarzt.
+   + Könnte aber auch mehr sein.
+ 8 Karsten: Und sonst ist niemanden was passiert?
+ 9 Feuerwehrmann: Wie durch ein Wunder.
+   + Eine Nachbarin hat alles mitbekommen und uns sofort alarmiert: "112".
+   + Deshalb waren wir so schnell da.
+   # neue Auswahl
+   ? Haben Sie den Sefa selbst rausgeholt?
+   Feuerwehrmann: Mein Kollege und ich. Er lag im Flur, drei Meter vor der Tür.
+   + Ich kenn den vom Sportplatz. Erkannt hab ich ihn erst, als er draußen lag.
+   Karsten: Und dann?
+   Feuerwehrmann: Dann hab ich weitergemacht. Zittern kann ich zu Hause.
+   ?> Gut, daß Sie so schnell waren.
+10 Karsten: Aber zu retten war der Schuppen dann doch nicht mehr?
+11 Feuerwehrmann: Vielleicht doch, wenn die uns nicht gestört hätten.
+   + Die vielen Schaulustigen - wie die Geier.
+   + Und dann die anderen...
+12 Karsten: Welche anderen?
+13 Feuerwehrmann: Da war eine Gruppe, von denen der dahinten immer noch dasteht!
+   + Die haben noch richtig gebrüllt und geklatscht.
+   + "Gebt's denen!" haben die gerufen; "Heizt denen mal so richtig ein!".
+   + Die haben sich von uns überhaupt nicht stören lassen.
+   + So was sollte man bestrafen.
+14 Karsten: Vielleicht hat das sonst kein anderer gespannt.
+15 Feuerwehrmann: Ein paar von denen kannte ich, vom Fußball und aus der Kneipe.
+   + Hätte nie gedacht, daß die bei so was mitmachen.
+   + Klar, am Sportplatz schreien die auch mit. Das ist ja harmlos. Aber das hier...
+16 Karsten: Der Typ da wirkt aber irgendwie kaputt. Sehen Sie, wie der auf 'n Boden stiert?
+17 Feuerwehrmann: Sieht so aus, als ob er mit sich selbst spricht. Verstehst Du, was er sagt?
+18 Karsten: Nur Bruchstücke.
+19 Figur#3: Die sollen alle hier verschwinden, diese...
+   + Aber das wollte ich nicht...
+   + Kein Feuer...
+   + Keine brennenden Menschen...
+20 Feuerwehrmann: Vielleicht sollte ich wirklich dafür sorgen, daß zumindest der nicht so einfach davonkommt.
+   + Verdient hätten die alle 'ne fette Strafe!
+21 Karsten: Und ob!
+   + Da war'n doch Menschen drin. Das war ja schon fast Mord!
+22 Feuerwehrmann: Und zur Brandstiftung haben die Typen ja auch direkt aufgerufen.
+   + Du hast Recht. Die zeige ich an!
+23 Karsten: Und ich muß weiter.
+   + Das hier ist kein Ort, wo man gerne bleibt!
+24 Feuerwehrmann: Ich bin auch froh, daß wir hier gleich fertig sind.
+   # Ende

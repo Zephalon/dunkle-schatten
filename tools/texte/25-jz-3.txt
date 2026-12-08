@@ -1,0 +1,172 @@
+# JZ(3) (room-25)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Klaus, Heike
+
+## Gespräche
+
+[Gespräch 9]
+0 Karsten: Hallöchen!
+1 Klaus: Hallo, Karsten.
+  + Na, was steht an?
+2 Karsten: Braucht ihr noch Hilfe?
+3 Klaus: Eigentlich nicht.
+  + Wir kommen zur Zeit ziemlich gut voran.
+4 Karsten: Sieht mir auch so aus.
+  + Dann schwirr ich ab!
+5 Klaus: Machs gut, Karsten.
+6 Karsten: Machs besser, Klaus!
+  # Ende
+
+[Gespräch 10]
+0 Karsten: Na, wie läuft der Laden?
+1 Klaus: Könnte nicht besser sein!
+2 Karsten: Dann kann ich wohl nix für euch tun, was?
+3 Klaus: Absolut nichts.
+  + Aber danke fürs Angebot!
+4 Karsten: Just call...
+5 Klaus: Ich werds mir merken, wenn was Dringendes anfällt!
+6 Karsten: Dann troll ich mich mal!
+7 Klaus: Machs gut!
+8 Karsten: Machs besser!
+  # Ende
+
+[Gespräch 11]
+0 Karsten: Tagchen, Leute!
+1 Klaus: Hallo, Karsten.
+2 Karsten: Ich hab gerade nichts zu tun und wollte mal fragen, wie's so ausieht?
+3 Klaus: Sehr gut!
+4 Karsten: Also braucht ihr meine Hilfe momentan nicht?
+5 Klaus: Nein, nicht nötig.
+6 Karsten: Okay, dann werde ich mich mal wieder auf die Socken machen.
+7 Klaus: Machs gut!
+8 Karsten: Machts besser, Leute.
+  # Ende
+
+[Gespräch 12]
+0 Karsten: Hallo, Klaus!
+1 Klaus: Hallo, Karsten!
+2 Karsten: Ihr kommt wohl gut voran?
+3 Klaus: Klar.
+  + Helfen auch alle mit.
+4 Karsten: Braucht ihr noch was?
+5 Klaus: Zur Zeit ist alles da.
+6 Karsten: Dann geh ich mal wieder.
+7 Klaus: Machs gut, Karsten.
+8 Karsten: Machs besser, Klaus.
+  # Ende
+
+[Gespräch 14]
+ 0 Karsten: Hi, Klaus!
+ 1 Klaus: Na, Karsten.
+ 2 Karsten: Hier, mit einem schönen Gruß von Herrn Becker für uns!
+ 3 Klaus: Hey, stark!
+   + Ein richtiger Verstärker!
+ 4 Karsten: Ein alter aus dem Musikzimmer, den die Schule nicht mehr braucht.
+ 5 Klaus: Wie kommst Du denn in den Ferien zur Schule?
+ 6 Karsten: Erzähl ich dir später mal.
+ 7 Klaus: Was sagst Du übrigens zu unseren Fortschritten?
+ 8 Karsten: Sieht immer besser aus.
+ 9 Klaus: Zusammen schaffen wir das!
+   + Und Du wirst ab sofort zu unserem Außendienst-Besorger ernannt.
+   + Ich finde das wirklich toll, was Du so alles für uns tust.
+10 Karsten: Na ja, wie Du gesagt hast: Zusammen schaffen wir das!
+11 Klaus: Okay, Karsten.
+   + Wir machen für heute Schluß.
+12 Karsten: Gut!
+   + Ich hab auch noch was sehr Wichtiges vor.
+13 Klaus: Dann machs gut, Karsten
+14 Karsten: Machs besser, Klaus.
+   # Ende
+
+[Gespräch 15]
+ 0 Karsten: Morgen, Heike!
+   + Na, schon alles bereit für die Einweihung?
+ 1 Heike: Bald, Karsten!
+   + Du, da war vorhin so 'n komischer Typ da, der nach dir gefragt hat.
+ 2 Karsten: Im Rollstuhl?
+ 3 Heike: Quatsch, ich meine doch nicht Ralf. Obwohl der gestern auch mal da war!
+   + Hat mir Klaus erzählt.
+ 4 Karsten: Ehrlich?
+ 5 Heike: Ja.
+   + Meinte einfach, er käme mal vorbeigerollt, um mitzuhelfen.
+ 6 Karsten: Cool!
+ 7 Heike: Sehr cool!
+   + Hat nämlich ohne weiteres den Verstärker von der Schule gefixt.
+ 8 Karsten: War da was kaputt?
+ 9 Heike: Anscheinend ein Wackler auf dem rechten Kanal und 'ne Röhre durch.
+   + Die Röhre bringt er heute noch vorbei!
+   # neue Auswahl
+   ? Und was läuft hier nach der Einweihung?
+   Heike: Ich will nachmittags Hausaufgabenhilfe machen. Die Großen für die Kleinen.
+   Karsten: Schule? Im Jugendzentrum?
+   Heike: Freiwillig, Du Held. Wer da war, darf zuerst an den Kicker.
+   # Nebenstrang Ralfs Gruppe
+   ? Kommt Ralfs Gruppe eigentlich auch?
+   ~ wenn Ralfs Gruppe ist eingeladen
+   Heike: Die mit den Rollstühlen? Klaus hat gestern noch 'ne Rampe gezimmert.
+   + Aus der alten Bühnenverkleidung. Wackelt, hält aber.
+   Karsten: Zwei Bretter hätten gereicht.
+   Heike: Sag das mal Klaus. Der macht nichts halb.
+   ?> Klasse!
+10 Karsten: Und wer hat dann nach mir gefragt?
+11 Heike: Ein gewisser Frank Stauf, der dich "unheimlich dringend" sprechen will!
+12 Karsten: Der Stauf?
+13 Heike: Was ist mit dem los? Schien total verwirrt.
+14 Karsten: Keine Ahnung. Ich kenne den auch gar nicht so richtig.
+15 Heike: Auf jeden Fall sollst Du Ihn im Monopol treffen.
+16 Karsten: Danke, Heike. Ich werd mich mal gleich auf die Socken machen!
+17 Heike: Machs gut, Karsten!
+18 Karsten: Machs mal besser, Heike!
+   # Ende
+
+[Gespräch 19]
+0 Karsten: Hallöchen!
+1 Heike: Hallo, Karsten.
+  + Na, was steht an?
+2 Karsten: Braucht ihr noch Hilfe?
+3 Heike: Eigentlich nicht.
+  + Wir kommen zur Zeit ziemlich gut voran.
+4 Karsten: Sieht mir auch so aus.
+  + Dann schwirr ich ab!
+5 Heike: Machs gut, Karsten.
+6 Karsten: Machs besser, Heike!
+  # Ende
+
+[Gespräch 20]
+0 Karsten: Na, wie läuft der Laden?
+1 Heike: Könnte nicht besser sein!
+2 Karsten: Dann kann ich wohl nix für euch tun, was?
+3 Heike: Absolut nichts.
+  + Aber danke für's Angebot!
+4 Karsten: Just call...
+5 Heike: Ich werds mir merken, wenn was Dringendes anfällt!
+6 Karsten: Dann troll ich mich mal!
+7 Heike: Machs gut!
+8 Karsten: Machs besser!
+  # Ende
+
+[Gespräch 21]
+0 Karsten: Tagchen, Heike!
+1 Heike: Hallo, Karsten.
+2 Karsten: Ich hab gerade nichts zu tun und wollte mal fragen, wie's so ausieht?
+3 Heike: Sehr gut!
+4 Karsten: Also braucht ihr meine Hilfe momentan nicht?
+5 Heike: Nein, nicht nötig.
+6 Karsten: Okay, dann werde ich mich mal wieder auf die Socken machen.
+7 Heike: Machs gut!
+8 Karsten: Machts besser, Leute.
+  # Ende
+
+[Gespräch 22]
+0 Karsten: Hallo, Heike!
+1 Heike: Hallo, Karsten!
+2 Karsten: Ihr kommt wohl gut voran?
+3 Heike: Klar.
+  + Helfen auch alle mit.
+4 Karsten: Braucht ihr noch was?
+5 Heike: Zur Zeit ist alles da.
+6 Karsten: Dann geh ich mal wieder.
+7 Heike: Machs gut, Karsten.
+8 Karsten: Machs besser, Heike.
+  # Ende

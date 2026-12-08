@@ -1,0 +1,2230 @@
+{
+ "sections": {
+  "walk": 738,
+  "anim": 600,
+  "omp": 9,
+  "dialogs": 5136,
+  "hotspots": 362,
+  "gfx": 52892
+ },
+ "walk": [
+  {
+   "nodes": [
+    {
+     "x": 126,
+     "y": 112,
+     "scale": 171,
+     "layer": 2,
+     "id": 201,
+     "firstEdge": 2
+    },
+    {
+     "x": 205,
+     "y": 105,
+     "scale": 140,
+     "layer": 2,
+     "id": -2,
+     "firstEdge": 3
+    },
+    {
+     "x": 270,
+     "y": 107,
+     "scale": 149,
+     "layer": 0,
+     "id": 108,
+     "firstEdge": 5
+    },
+    {
+     "x": 283,
+     "y": 97,
+     "scale": 104,
+     "layer": 0,
+     "id": 2108,
+     "firstEdge": 6
+    },
+    {
+     "x": 259,
+     "y": 118,
+     "scale": 199,
+     "layer": 2,
+     "id": -5,
+     "firstEdge": 8
+    },
+    {
+     "x": 244,
+     "y": 96,
+     "scale": 100,
+     "layer": 0,
+     "id": -6,
+     "firstEdge": 3
+    },
+    {
+     "x": 169,
+     "y": 118,
+     "scale": 199,
+     "layer": 2,
+     "id": -7,
+     "firstEdge": 0
+    },
+    {
+     "x": 158,
+     "y": 111,
+     "scale": 167,
+     "layer": 1,
+     "id": -8,
+     "firstEdge": 1
+    },
+    {
+     "x": 136,
+     "y": 113,
+     "scale": 176,
+     "layer": 2,
+     "id": -9,
+     "firstEdge": 2
+    },
+    {
+     "x": 11,
+     "y": 105,
+     "scale": 140,
+     "layer": 2,
+     "id": 107,
+     "firstEdge": 14
+    },
+    {
+     "x": 314,
+     "y": 120,
+     "scale": 208,
+     "layer": 2,
+     "id": 109,
+     "firstEdge": 15
+    },
+    {
+     "x": 157,
+     "y": 116,
+     "scale": 190,
+     "layer": 2,
+     "id": -12,
+     "firstEdge": 0
+    },
+    {
+     "x": 98,
+     "y": 112,
+     "scale": 172,
+     "layer": 2,
+     "id": -13,
+     "firstEdge": 11
+    },
+    {
+     "x": 207,
+     "y": 107,
+     "scale": 149,
+     "layer": 2,
+     "id": -14,
+     "firstEdge": 17
+    },
+    {
+     "x": 137,
+     "y": 117,
+     "scale": 194,
+     "layer": 2,
+     "id": -15,
+     "firstEdge": 21
+    },
+    {
+     "x": 115,
+     "y": 115,
+     "scale": 185,
+     "layer": 2,
+     "id": -16,
+     "firstEdge": 20
+    },
+    {
+     "x": 113,
+     "y": 109,
+     "scale": 158,
+     "layer": 2,
+     "id": 200,
+     "firstEdge": 23
+    }
+   ],
+   "edges": [
+    {
+     "a": 11,
+     "b": 6,
+     "nextA": 22,
+     "nextB": 18,
+     "blocked": 0,
+     "length": 16,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 11,
+     "b": 7,
+     "nextA": 0,
+     "nextB": 16,
+     "blocked": 0,
+     "length": 15,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 0,
+     "b": 8,
+     "nextA": 25,
+     "nextB": 16,
+     "blocked": 0,
+     "length": 14,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 1,
+     "b": 5,
+     "nextA": 17,
+     "nextB": 19,
+     "blocked": 0,
+     "length": 93,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 1,
+     "b": 7,
+     "nextA": 3,
+     "nextB": 1,
+     "blocked": 0,
+     "length": 83,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 1,
+     "b": 2,
+     "nextA": 4,
+     "nextB": 19,
+     "blocked": 0,
+     "length": 116,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 2,
+     "b": 3,
+     "nextA": 5,
+     "nextB": 7,
+     "blocked": 0,
+     "length": 48,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 3,
+     "b": 5,
+     "nextA": 6,
+     "nextB": 3,
+     "blocked": 0,
+     "length": 98,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 4,
+     "b": 2,
+     "nextA": 15,
+     "nextB": 6,
+     "blocked": 0,
+     "length": 38,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 6,
+     "b": 4,
+     "nextA": 0,
+     "nextB": 8,
+     "blocked": 0,
+     "length": 115,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 8,
+     "b": 11,
+     "nextA": 2,
+     "nextB": 1,
+     "blocked": 0,
+     "length": 31,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 12,
+     "b": 0,
+     "nextA": 24,
+     "nextB": 2,
+     "blocked": 0,
+     "length": 41,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 12,
+     "b": 8,
+     "nextA": 11,
+     "nextB": 10,
+     "blocked": 0,
+     "length": 55,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 12,
+     "b": 11,
+     "nextA": 12,
+     "nextB": 10,
+     "blocked": 0,
+     "length": 85,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 12,
+     "b": 9,
+     "nextA": 13,
+     "nextB": 14,
+     "blocked": 0,
+     "length": 148,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 4,
+     "b": 10,
+     "nextA": 9,
+     "nextB": 15,
+     "blocked": 0,
+     "length": 70,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 8,
+     "b": 7,
+     "nextA": 12,
+     "nextB": 4,
+     "blocked": 0,
+     "length": 33,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 13,
+     "b": 1,
+     "nextA": 18,
+     "nextB": 5,
+     "blocked": 0,
+     "length": 6,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 13,
+     "b": 6,
+     "nextA": 17,
+     "nextB": 9,
+     "blocked": 0,
+     "length": 63,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 2,
+     "b": 5,
+     "nextA": 8,
+     "nextB": 7,
+     "blocked": 0,
+     "length": 60,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 15,
+     "b": 0,
+     "nextA": 23,
+     "nextB": 11,
+     "blocked": 0,
+     "length": 17,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 15,
+     "b": 14,
+     "nextA": 20,
+     "nextB": 22,
+     "blocked": 0,
+     "length": 30,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 11,
+     "b": 14,
+     "nextA": 13,
+     "nextB": 21,
+     "blocked": 0,
+     "length": 26,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 15,
+     "b": 16,
+     "nextA": 21,
+     "nextB": 25,
+     "blocked": 0,
+     "length": 18,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 12,
+     "b": 16,
+     "nextA": 14,
+     "nextB": 23,
+     "blocked": 0,
+     "length": 25,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 0,
+     "b": 16,
+     "nextA": 20,
+     "nextB": 24,
+     "blocked": 0,
+     "length": 22,
+     "vertical": 0,
+     "layer": 2
+    }
+   ]
+  }
+ ],
+ "anim": {
+  "entries": [
+   {
+    "object": 201,
+    "link": 470,
+    "at": 16,
+    "sequences": [
+     272,
+     324,
+     376,
+     324
+    ]
+   },
+   {
+    "object": 203,
+    "link": 558,
+    "at": 144,
+    "sequences": [
+     411,
+     436,
+     436,
+     445
+    ]
+   }
+  ],
+  "raw": "414e1001100000009000000000000000d601c90004000000000000000a140f1d00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e495310014401780144012e02cb0004000000000000000a140f0600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49539b01b401b401bd01034401060c44019b1e28280000010102020303040405050606070708080909010103030505070709090000020204040606080802037801060c78019b1e28280a0a0b0b0c0c0d0d0e0e0f0f10101111121213130b0b0d0d0f0f111113130a0a0c0c0e0e1010121202039b01060c9b019b141e17141715181619141a151b161c14151d161715161a16141b0203b40111283c060cb401990c0000010103030404050506060203bd01111e280da10103d601060cd6019b141e0d000102030405060200020402050202020000c900000000000000000003040506070304050607010304050607060403050001020304050607030400000100ca00000000000000000002010203060706070103000102030405000103040001020304050602030643020000cb0000000000000000000001020304050600000100cc00000000000000000000000000000000"
+ },
+ "omp": null,
+ "dialogs": [
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Wozu denn?"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich hab doch zur Zeit\nsowieso keine Knete!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 100
+      },
+      {
+       "text": "Tschuldigung!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Was solls denn sein?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Hamm' Sie zufällig Nägel?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Nägel?"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich bin 'n Zeitungskiosk\nund kein Eisengroßhandel!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Mist, jetzt muß ich\nin die Stadt latschen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Du kannst's auch mal\nbeim Türken probieren."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Der verkauft doch\nalles Mögliche!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Na, klar!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Da hätte ich ja auch von\nselbst drauf kommen können!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "text": "Auf was?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      9
+     ],
+     "stream": [
+      {
+       "text": "Na, auf Herrn Hajem!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "So heißt der \"Türke\" nämlich!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      10
+     ],
+     "stream": [
+      {
+       "text": "Ach, nee!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Kennst Du denn vielleicht?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      11
+     ],
+     "stream": [
+      {
+       "text": "Klar - sein Sohn ist\nbei mir in der Schule."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Und ich kauf da schon ab\nund zu mal ein, weil der\nhier so in der Nähe ist."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 128
+      },
+      {
+       "text": "Na, dann versuch\nmal dein Glück dort."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich sollte lieber mal bei Herrn\nHajem nach den Nägeln fragen."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Und auf Zeitschriften und so\nhab ich zur Zeit keinen Bock."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Der Kiosk ist geschlossen!\nVielleicht ein andermal."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 100
+      },
+      {
+       "text": "Haben Sie vielleicht\neinen Schlüsselbund gefunden."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Hast Du einen verloren?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Ich nicht, aber ein Rollstuhlfahrer.\nDer hat mich gebeten mitzusuchen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Den kenne ich. Der war früher\nso 'n richtiger Motorradrocker."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Mit Fahren und Schrauben ist es vorbei. Der\nholt hier täglich seine Zeitung. Heute auch."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Und?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Du hast Glück."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Eben hat ein Kunde die Schlüssel gefunden.\nDirekt vor dem Kiosk. Müssen beim Bezahlen\neinfach rausgefallen sein. Hier hast Du sie."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 55
+      },
+      {
+       "op": 3,
+       "arg": 57
+      },
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "op": 3,
+       "arg": 96
+      },
+      {
+       "text": "Danke schön."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich bring sie ihm sofort zurück.\nDer sucht schon die ganze Zeit."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Schönen Tag auch."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich sollte den Schlüssel lieber\nmal zurückbringen, anstatt hier\nnoch stundenlang rumzuquatschen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich weiß nicht, was ich\nmomentan kaufen könnte."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich will mein Taschengeld nicht\nfür irgendwelches Zeug verplempern!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 100
+      },
+      {
+       "text": "Ich sehe nichts, was\nmich zur Zeit interessiert!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 100
+      },
+      {
+       "text": "Tagchen."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich hätte gerne das\nneue Fußball-Magazin."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Hier, bitte."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 55
+      },
+      {
+       "op": 3,
+       "arg": 56
+      },
+      {
+       "op": 3,
+       "arg": 57
+      },
+      {
+       "op": 3,
+       "arg": 11
+      },
+      {
+       "op": 3,
+       "arg": 96
+      },
+      {
+       "text": "Danke."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Das macht zwei fuffzig."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 50
+      },
+      {
+       "op": 3,
+       "arg": 55
+      },
+      {
+       "op": 3,
+       "arg": 96
+      },
+      {
+       "text": "Ich habs sogar klein."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Okay."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Auf Wiederse..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "text": "Übrigens, in der Bogenstraße\nist gestern ein Haus abgebrannt!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      9
+     ],
+     "stream": [
+      {
+       "text": "Ich weiß!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      10
+     ],
+     "stream": [
+      {
+       "text": "War so 'n Türkenhaus."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      11
+     ],
+     "stream": [
+      {
+       "text": "Aha, ein \"Türkenhaus\"?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      12
+     ],
+     "stream": [
+      {
+       "text": "Klar, wohnte 'ne ganze Familie\ndrin. Sind jetzt aber in Urlaub!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      13
+     ],
+     "stream": [
+      {
+       "text": "Nicht alle."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      14
+     ],
+     "stream": [
+      {
+       "text": "Häh?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      15
+     ],
+     "stream": [
+      {
+       "text": "Der älteste Sohn von der Familie\nwäre gestern fast im Haus erstickt!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      16
+     ],
+     "stream": [
+      {
+       "text": "Woher weißt 'n das?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      17
+     ],
+     "stream": [
+      {
+       "text": "Der ist mein Freund."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich besuch ihn heute\nnoch im Krankenhaus."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      18
+     ],
+     "stream": [
+      {
+       "text": "Oh, das hab ich nicht gewußt."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich wünsch ihm gute Besserung!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      19
+     ],
+     "stream": [
+      {
+       "text": "Danke, ich werds ausrichten."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Das tut mir wirklich leid."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich hab das Magazin doch."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Was sollte ich denn\njetzt noch kaufen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 100
+      },
+      {
+       "text": "Entschuldigung, darf\nich mal ganz kurz stören?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Moment, Erich."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Aber klar doch."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Was darfs denn sein?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 100
+      },
+      {
+       "text": "Ich weiß, ist 'ne dumme Frage,\naber haben Sie Batterien?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Hab ich zufällig."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Willst Du die großen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Ja, eine bitte."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "text": "Hier, Meister!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      9
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 51
+      },
+      {
+       "op": 3,
+       "arg": 12
+      },
+      {
+       "op": 3,
+       "arg": 96
+      },
+      {
+       "text": "Danke!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 55
+      },
+      {
+       "op": 3,
+       "arg": 96
+      },
+      {
+       "text": "Hier ist das Geld."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      10
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 100
+      },
+      {
+       "op": 3,
+       "arg": 13
+      },
+      {
+       "text": "Danke."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Sag mal, Du bist doch\nder Freund von dem Türken?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      11
+     ],
+     "stream": [
+      {
+       "text": "Sie meinen den Sefa Erer?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      12
+     ],
+     "stream": [
+      {
+       "text": "Ja, den meine ich."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Mein Freund Erich hier ist\nbei der Kriminalpolizei oder so..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      13
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Du kennst Herrn Erer?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      14
+     ],
+     "stream": [
+      {
+       "text": "Eigentlich erst seit kurzem."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      15
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 110
+      },
+      {
+       "text": "Mhhh..."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Dann kannst Du mir also\nnichts Näheres erzählen?"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Beispielsweise, ob Herr Erer in der\nVergangenheit bereits bedroht wurde?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      16
+     ],
+     "stream": [
+      {
+       "text": "Dazu kann ich Ihnen\nleider nichts sagen."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Wissen Sie denn schon,\nwer das mit dem Haus war?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      17
+     ],
+     "stream": [
+      {
+       "text": "Anscheinend eine Bande von\nprofessionellen Randalemachern."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      18
+     ],
+     "stream": [
+      {
+       "text": "Professionell?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      19
+     ],
+     "stream": [
+      {
+       "text": "Einschlägig bekannte Leute."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      20
+     ],
+     "stream": [
+      {
+       "text": "Ach, so..."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Und was passiert jetzt?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      21,
+      22,
+      23
+     ],
+     "stream": [
+      {
+       "text": "Das darf ich dir nicht sagen,\nweil das laufende Ermittlungen sind."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aber wenn alles klappt, kannst\nDu's bald in der Zeitung lesen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "unk": 0,
+     "next": [
+      24
+     ],
+     "stream": [
+      {
+       "text": "Ich hoffe, die wandern ins Kittchen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "unk": 0,
+     "next": [
+      25
+     ],
+     "stream": [
+      {
+       "text": "Die gehören einfach weg von der Straße!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "unk": 0,
+     "next": [
+      26
+     ],
+     "stream": [
+      {
+       "text": "Sind die eigentlich von hier?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      21,
+      22,
+      23
+     ],
+     "stream": [
+      {
+       "text": "Dazu kann ich nichts sagen."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aber wenn wir Beweise haben,\ngibts auf jeden Fall einen Prozeß!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      21,
+      22,
+      23
+     ],
+     "stream": [
+      {
+       "text": "Das muß dann das Gericht entscheiden,\nwas dort im einzelnen zu tun ist."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      27
+     ],
+     "stream": [
+      {
+       "text": "Na, soviel kann ich dir\ngerade noch verraten..."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Die Täter sind wahrscheinlich\nnicht hier aus der Stadt."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      28
+     ],
+     "stream": [
+      {
+       "text": "Wenigstens etwas!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      29
+     ],
+     "stream": [
+      {
+       "text": "Tja, Karl, langsam\nwirds auch wieder Zeit."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      30
+     ],
+     "stream": [
+      {
+       "text": "Danke für die Auskunft!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      31
+     ],
+     "stream": [
+      {
+       "text": "Gern geschehen."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich hoffe, der Herr Erer hat\ndie Sache gut überstanden!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Hat er wohl."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 129
+      },
+      {
+       "text": "Auf Wiedersehen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich sollte mich mal lieber schnell\nauf den Weg zum Schuppen machen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hotspots": [
+  {
+   "id": 200,
+   "flags": 192,
+   "class": 0,
+   "rect": {
+    "x": 110,
+    "y": 70,
+    "w": 25,
+    "h": 25
+   },
+   "name": "Kiosk",
+   "label": "Kiosk",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 201,
+   "flags": 194,
+   "class": 2,
+   "rect": {
+    "x": 110,
+    "y": 70,
+    "w": 25,
+    "h": 25
+   },
+   "name": "Karl",
+   "label": "Karl",
+   "replies": [
+    null,
+    null,
+    [
+     {
+      "text": "Das ist anscheinend Karl,\nder Besitzer des Kiosks."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 108,
+   "flags": 195,
+   "class": 3,
+   "rect": {
+    "x": 250,
+    "y": 0,
+    "w": 70,
+    "h": 100
+   },
+   "name": "Straße",
+   "label": "Zur Stadt",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 109,
+   "flags": 211,
+   "class": 3,
+   "rect": {
+    "x": 250,
+    "y": 100,
+    "w": 70,
+    "h": 28
+   },
+   "name": "Straße",
+   "label": "Zur Stadt",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 107,
+   "flags": 243,
+   "class": 3,
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 128
+   },
+   "name": "Straße",
+   "label": "Zur Stadt",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  }
+ ],
+ "scene": {
+  "size": [
+   320,
+   128
+  ],
+  "grid": [
+   20,
+   8
+  ],
+  "sprites": 214,
+  "layers": [
+   {
+    "tilemapAt": 42227,
+    "objects": [
+     {
+      "id": 201,
+      "type": 10,
+      "typeName": null,
+      "flags": 0,
+      "x": 120,
+      "y": 83,
+      "sprite": 1,
+      "spriteB": 1,
+      "frame": 0,
+      "frames": 8,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a000000780053000000010001000000000000c9000800000000000000000000"
+     },
+     {
+      "id": 202,
+      "type": 10,
+      "typeName": null,
+      "flags": 0,
+      "x": 120,
+      "y": 93,
+      "sprite": 9,
+      "spriteB": 9,
+      "frame": 0,
+      "frames": 8,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a00000078005d000000090009000000000000ca000800000000000000000000"
+     },
+     {
+      "id": 200,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 90,
+      "y": 78,
+      "sprite": 17,
+      "spriteB": 17,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "020000005a004e000000110011000000000000c8000100000000000000000000"
+     }
+    ]
+   },
+   {
+    "tilemapAt": 47664,
+    "objects": []
+   },
+   {
+    "tilemapAt": 51620,
+    "objects": [
+     {
+      "id": 203,
+      "type": 10,
+      "typeName": null,
+      "flags": 0,
+      "x": 109,
+      "y": 81,
+      "sprite": 191,
+      "spriteB": 191,
+      "frame": 0,
+      "frames": 7,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a0000006d0051000000bf00bf000000000000cb000700000000000000000000"
+     },
+     {
+      "id": 204,
+      "type": 10,
+      "typeName": null,
+      "flags": 0,
+      "x": 109,
+      "y": 96,
+      "sprite": 198,
+      "spriteB": 198,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a0000006d0060000000c600c6000000000000cc000100000000000000000000"
+     }
+    ]
+   }
+  ],
+  "actors": [],
+  "palette": "00fc00fcfcfcecd0b4e0c4a8d8b89cccac90c0a484b89878ac8c6ca484649878589070508464487c5c40705438684c305c442c543c2c483428402c243824202c201c2418181c1414ac8458a47450a0684c9c6048985c4094583c8c5438845034804c3078482c7444286c4024643c2460382058301c502c1848281840241438201030181028140c201008180c04100804dcfcfcd0f8fcc8f4fcb8e8f0acd8e0a0c4d494b4c488a8b87c98a870889c64788c586c7c50606c44505c38444c30383cccc400c0b800b8b000aca800a4a000989400908c008884007c78007470006868006060005454004c4c00444400383800d444002c8c30207c281470240c642004581c004c18004018fcfcfce8f8fcd4f4fcc4f4fcbcecf8b8e8f4b0e4f0ace0f0f4f4f4ececece4e4e4dcdcdcd4d4d4ccccccc8c8c8c0c0c0b8b8b8b0b0b0a8a8a8a0a0a09c9c9c9494948c8c8c8484847c7c7c7474747070706868686060605858585050504848484040403c3c3c3434342c2c2c2424241c1c1c141414000000"
+ }
+}

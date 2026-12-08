@@ -1,0 +1,508 @@
+# Küche (room-02)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Mutter
+
+## Dinge
+
+[Schrank#64 / Betrachte]
+= Da ist ein Teil vom Geschirr drin.
+- Der Rest steht in der Spüle. Meistens jedenfalls.
+- Das gute Geschirr ist für Besuch. Für mich gibts die Tassen mit Sprung.
+
+[Schrank#64 / Benutze]
+= Ich will jetzt nichts essen, und deshalb brauch ich kein Geschirr.
+- Mutti würde jetzt sagen: Mit leerem Bauch kommst Du mir nicht aus dem Haus.
+
+[Schrank#64 / Nimm]
+= Können vor Lachen!
+- Und wenn was runterfällt, wars wieder keiner.
+
+[Schrank#64 / Sprich mit]
+# kein eigener Text
+
+[Tisch / Betrachte]
+= Unser Küchentisch. An dem essen wir immer zusammen.
+- Jedenfalls, wenn Vater nicht beim Stammtisch ist.
+- Beim Essen erzählt Vater von der Firma. Oder er sagt gar nichts. Weiß nicht, was schlimmer ist.
+
+[Tisch / Benutze]
+= Ich hab keinen Bock, mich jetzt an den Tisch zu setzen.
+- Sitzen kann ich, wenn das Jugendzentrum fertig ist.
+- Wenn ich mich hinsetze, steht sofort ein Teller vor mir. Da hat Mutti 'nen siebten Sinn.
+
+[Tisch / Nimm]
+= Ich bin kein Möbelpacker.
+- Hab ich schon mal gesagt, daß ich kein Möbelpacker bin? Bin ich immer noch nicht.
+
+[Tisch / Sprich mit]
+# kein eigener Text
+
+[Schrank#202 / Betrachte]
+= Unser Schrank mit Geschirr und anderem Zeug drin.
+- "Anderes Zeug" heißt: Mutti weiß, was drin ist. Ich nicht.
+
+[Schrank#202 / Benutze]
+= Ich laß ihn lieber zu.
+- Sonst muß ich nachher noch abtrocknen.
+
+[Schrank#202 / Nimm]
+= So was nimmt man nicht auf die leichte Schulter!
+- Und auf die schwere Schulter auch nicht.
+
+[Schrank#202 / Sprich mit]
+# kein eigener Text
+
+[Pfannen / Betrachte]
+= Das sind ganz normale Pfannen, wie sie in jeder Küche rumhängen.
+- Blitzblank geschrubbt. Das war bestimmt nicht ich.
+
+[Pfannen / Benutze]
+= Ich will jetzt keine Eier braten!
+- Spiegeleier kann ich. Das ist aber auch alles.
+
+[Pfannen / Nimm]
+= Die braucht Mutti doch, wenn Vater abends vom Stammtisch nach Hause kommt.
+= (Kleiner Scherz!)
+- Im Ernst: Bei uns fliegen keine Pfannen. Höchstens die Fetzen.
+
+[Pfannen / Sprich mit]
+# kein eigener Text
+
+[Herd / Betrachte]
+= Ein absolut normaler Herd.
+- Auf dem ist die Erbsensuppe entstanden. Das verzeih ich ihm nie.
+
+[Herd / Benutze]
+= Ich will jetzt kein Essen kochen, capito?
+- Kochen ist nicht mein Ding. Wasser krieg ich gerade so heiß.
+- Bei Jörg steht so ein Kasten, der macht Essen in zwei Minuten warm. Vater traut dem Ding nicht.
+
+[Herd / Nimm]
+= Und dann einen Bruch heben!
+- Mit 'nem Bruch kann ich mir die Lehrstelle nächstes Jahr abschminken.
+
+[Herd / Sprich mit]
+# kein eigener Text
+- Koch was. ... Hätte ja sein können.
+
+[Kühlschrank / Betrachte]
+= Das ist unser Kühlschrank.
+= In diesem Schrank frieren wir all unser Essen ein.
+= Es ist ein schöner Schrank.
+= Er funktioniert auch noch einwandfrei!
+= (Ich hoffe, das reicht.)
+- Mehr gibts dazu echt nicht zu sagen. Er ist kalt. Er brummt.
+
+[Kühlschrank / Benutze]
+= Der bleibt zu!
+- Immer noch zu. Ich hab keinen Hunger. Behaupte ich jedenfalls.
+- Wer dreimal reinguckt, muß auch einkaufen gehen. Nee, danke.
+
+[Kühlschrank / Nimm]
+= Viel zu schwer, Mensch!
+- Fürs Jugendzentrum wär der klasse. Aber dann wär hier zu Hause der Teufel los.
+
+[Kühlschrank / Sprich mit]
+# kein eigener Text
+- Hast Du was für mich? ... Der bleibt zu, ich weiß.
+
+[Spüle / Betrachte]
+= Eine ganz normale Spüle.
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+- Hier spült Mutti jeden Tag. Ich weiß gar nicht, wie sie das aushält.
+
+[Spüle / Benutze]
+= Abspülen find ich total ätzend!
+- Dafür gibts doch Gummihandschuhe. Und Mutti.
+- Na ja. Vielleicht mal. Irgendwann.
+
+[Spüle / Nimm]
+= Rausreißen?
+- Dann steht die Küche unter Wasser und ich unter Hausarrest.
+
+[Spüle / Sprich mit]
+# kein eigener Text
+
+[Mutter / Betrachte]
+= Das ist Mutti.
+- Sie sieht müde aus. Kein Wunder, bei uns zwei.
+- Ohne Mutti würde hier gar nichts laufen.
+
+[Mutter / Benutze]
+= Häh?
+- Mutti ist doch kein Werkzeug. Auch wenn wir sie manchmal so behandeln.
+
+[Mutter / Nimm]
+= Willste mich auf den Arm nehmen?
+- Umarmen? Bin ich zehn, oder was?
+
+[Mutter / Sprich mit]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+## Einzeltexte
+
+[Text 1]
+= Keinen Bock, jetzt ins Wohnzimmer zu gehen!
+= Ich will ins Jugendzentrum!
+- Wohnzimmer ist was für abends. Jetzt ist Jugendzentrum angesagt.
+
+[Text 2]
+= Da komm ich doch her!
+= Ich will jetzt endlich los ins Jugendzentrum!
+- Treppe rauf, Treppe runter. So wird das nix mit dem Zentrum.
+
+[Text 6]
+= Oh, keiner da?
+= Was is'n das für ein Zettel?
+= Mal sehen...
+= "Wir sind zum Einkaufen und kommen erst später wieder."
+= "Im Kühlschrank ist noch ein Rest Erbsensuppe von gestern."
+= "Gruß und Kuß, Mutti."
+= Erbsensuppe von gestern?
+= Is' ja total ekelhaft!
+= Der Mist ist, daß ich Mutti jetzt nicht nach der Kohle fragen kann!
+= Und was mach ich jetzt?
+
+[Text 12]
+= Ich will Mutter jetzt lieber nicht beim Arbeiten stören.
+
+[Text 14]
+= Wenn ich Vater beim Pennen störe, hat der immer 'ne Stinklaune!
+- Und 'ne Stinklaune hat er in letzter Zeit sowieso genug.
+
+[Text 15]
+= Nee, ich weiß nicht, ob Vater jetzt schon aufgestanden ist.
+
+[Text 16]
+= Das lassen wir mal lieber. Vater schläft vielleicht noch.
+
+[Text 18]
+= Das ist keine gute Idee!
+= Ich glaub, ich rede mal lieber sofort mit Vater!
+
+[Text 19]
+= Nein!
+= Ich sollte lieber etliches mit meinem Alten abklären!
+
+[Text 21]
+= Ich glaub, ich geh am besten gleich ins Bett!
+= Ich hab so 'ne Wut auf die Schweine, die das Haus vom Sefa angezündet haben.
+= Am liebsten würd ich...
+= Ach, lassen wir's lieber.
+
+[Text 22]
+= Das war ja 'ne echt gute Sache mit dem Mike!
+= Aber ich geh trotzdem gleich auf mein Zimmer!
+
+[Text 24]
+= Da sind Mutters Gummihandschuhe, die sie immer beim Spülen benutzt.
+= Die kann ich vielleicht irgendwann einmal brauchen.
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Karsten: Moin, Mutter!
+ 1 Mutter: Sieh an, der Herr Wegener! Schon auf den dürren Beinen?
+   # Auswahl 2, 3, 4
+ 2 ? Ich hab den Wecker total überhört!
+   # weiter bei 5
+ 3 ? Auf dürren und wackligen Beinen!
+   # weiter bei 6
+ 4 ? Guter Spruch für dein Alter, Mutti!
+   # weiter bei 7
+ 5 Mutter: Wecker?
+   + Junge, wir haben Mittag.
+   + Ich dachte schon, wir sehen uns heute überhaupt nicht mehr!
+   # weiter bei 9
+ 6 Mutter: Kein Wunder!
+   + Wir haben Mittag und Du hast heute noch gar nicht gegessen!
+   # weiter bei 9
+ 7 Mutter: Schlechter Anblick für dein Alter, mein Sohn!
+ 8 Karsten: Hey, hör mal...
+   # weiter bei 6
+ 9 Karsten: Ich hab's eilig, Mutti.
+   + Wir wollten doch in den Ferien unser Jugendzentrum aufbauen!
+   + Und ausgerechnet am allerersten Tag krieg ich die Haxen nicht aus'm Bett!
+10 Mutter: Jetzt wird erst mal was gegessen!
+   + Mit leerem Bauch kommst Du mir hier nicht aus dem Haus!
+11 Karsten: No chance, no time, Mutti. Ich muß schnellstens fort!
+12 Mutter: Na, Du mußt's ja wissen, Karsten!
+   # Ende
+
+[Gespräch 3]
+0 Karsten: Äh, Mutti?
+1 Mutter: Ich dachte, Du hast's so eilig mit deinem Jugendzentrum?
+2 Karsten: Hab ich auch!
+3 Mutter: Willst Du nicht doch lieber noch was essen?
+4 Karsten: Nee, lieber nicht!
+  # Ende
+
+[Gespräch 5]
+ 0 Karsten: Hi, Mutti.
+ 1 Mutter: Na, Karsten!
+   + Was muffelst Du denn rum?
+ 2 Karsten: Ich bin stinksauer.
+   + Hab den Kumpels versprochen, Nägel mitzubringen, und jetzt gibt Vati mir das Geld nicht.
+ 3 Mutter: Und deswegen hast Du Vati jetzt genervt?
+   + Du weißt doch, daß er um diese Zeit immer Fernsehen sieht.
+   + Hätte das denn nicht Zeit gehabt bis morgen?
+ 4 Karsten: Nee, das ist unheimlich eilig. Wegen der Einweihungsfete.
+   + Bis dahin muß alles fertig sein. Und ich hab versprochen, die Nägel zu besorgen.
+ 5 Mutter: Mag ja sein, aber die Chance hast Du jetzt verpaßt.
+   + Störst Vati, wenn seine Lieblingssendung gerade läuft. Ungeschickt läßt grüßen!
+   # Auswahl 6, 7, 8
+ 6 ? Ich brauch doch nur ein paar Mark!
+   # weiter bei 9
+ 7 ? Nur einen Vorschuß aufs Taschengeld?
+   # weiter bei 9
+ 8 ? Gib deinem Herzen doch 'nen Stoß!
+ 9 Mutter: Ich weiß nicht. Eigentlich nicht. Aber laß uns morgen darüber reden.
+   + Jetzt wird es Zeit, daß Du ins Bett kommst. Schlaf gut mein Junge.
+10 Karsten: Gute Nacht Mutti.
+   + Und ich brauch das Geld wirklich ganz dringend.
+   # Ende
+
+[Gespräch 7]
+ 0 Karsten: Ach, Mutti, wo wart ihr solange? Ich brauch doch dringend das Geld.
+   + Die anderen warten auf die Nägel: Und ich hab doch versprochen, sie zu besorgen.
+ 1 Mutter: Wir waren einkaufen.
+   + Und im übrigen hättest Du dir das früher überlegen sollen.
+   + Man verspricht nichts, wenn man nicht sicher ist, daß man es halten kann.
+   # Auswahl 2, 3
+ 2 ? Was ist denn los, Mutti? Du bist ja total vergrätzt.
+   # weiter bei 4
+ 3 ? Das Geld ist ja nicht für mich, sondern für 'ne tolle Sache.
+   # weiter bei 6
+ 4 Mutter: Mußtest Du deinen Vater gestern bei seiner Lieblingssendung nerven?
+   + Der hat noch den ganzen Abend rumgemotzt.
+ 5 Karsten: Tut mir leid.
+   + Aber genervt hab ich ihn doch gar nicht!
+   + Ich wollte nur ein paar Märker von ihm. Für die Nägel und die alte Fabrikhalle. Da machen wir unser Jugendzentrum draus.
+ 6 Mutter: Ist ja schön und gut.
+   + Aber Du weißt doch, wie schwer Vater für das Geld arbeiten muß.
+   + Und dann kommst Du mit so was.
+   # Auswahl 7, 8
+ 7 ? Wenn er was braucht, ist immer genug Geld da.
+   # weiter bei 9, einmalig
+ 8 ? Sonst sagt ihr immer, wir sollen von der Straße runter.
+   # weiter bei 10, einmalig
+ 9 Mutter: Red bloß nicht so über deinen Vater. Der tut alles für uns.
+   # Auswahl 7, 8
+10 Mutter: Eigentlich hast Du recht, aber wir sind wirklich knapp bei Kasse.
+11 Karsten: Aber fürs Autowaschen an der Tankstelle ist Geld da.
+   + Würd ich ja glatt machen, aber...
+12 Mutter: Was aber?
+13 Karsten: Bis Samstag kann ich nicht warten. Wir brauchen die Nägel heute.
+14 Mutter: Wenn Du mir versprichst, den Wagen zu waschen...
+15 Karsten: Ehrenwort!
+16 Mutter: ...bekommst Du das Geld von mir. Als Vorschuß aufs Taschengeld.
+   + Aber sag Vater nichts.
+17 Karsten: Soviel?
+   + Find ich riesig, Mutti.
+   + Danke.
+18 Mutter: Dann mach dich auf den Weg. Ich muß die Küche aufräumen.
+   + Oder willst Du mir helfen?
+19 Karsten: Heute nicht, aber morgen bestimmt.
+   # Ende
+
+[Gespräch 10]
+0 Karsten: Hi, Mutter!
+1 Mutter: Na, Sohn - was gibts denn?
+2 Karsten: Ach, nichts.
+  # Ende
+
+[Gespräch 11]
+0 Karsten: Na, hast Du viel zu tun?
+1 Mutter: Du kannst mir ja gerne beim Abspülen helfen!
+2 Karsten: Ähm...
+3 Mutter: Nun?
+4 Karsten: Echt großzügiges Angebot, Mutti, aber ich verzichte doch lieber.
+  # Ende
+
+[Gespräch 13]
+0 Mutter: Bleib lieber da draußen!
+1 Karsten: Wieso denn, Mutti?
+2 Mutter: Weil Vater da schläft!
+  # Ende
+
+[Gespräch 17]
+ 0 Karsten: Was ist denn mit dir los, Mutti? Keinen Bock auf Spaß?
+ 1 Mutter: Ach, hör bloß auf! Iß dein Abendbrot.
+ 2 Karsten: Und Du und Vater?
+ 3 Mutter: Bleib mir weg mit dem.
+   + Der ist wieder unerträglich. Hockt vor der Glotze und meckert.
+ 4 Karsten: Was streßt den denn schon wieder?
+ 5 Mutter: In der Firma gibts Ärger.
+   + Und dann hat er rausgekriegt, daß ich dir dein Taschengeld schon gegeben habe.
+ 6 Karsten: Und deshalb dreht der so ab?
+ 7 Mutter: Er kann es eben nicht leiden, wenn ich dir nachgebe.
+   + "Du verwöhnst den Bengel viel zu sehr", hat er getobt.
+ 8 Karsten: Und dann?
+ 9 Mutter: Der hat sich überhaupt nicht mehr eingekriegt.
+   + Aber diesmal reichts.
+   + Morgen fahr ich zu meiner Schwester. Ihr müßt ein paar Tage ohne mich auskommen.
+10 Karsten: Überlegs dir doch noch mal. Soll ich mit Vater sprechen?
+11 Mutter: Mach, was Du willst!
+   + Aber wenn der sich nicht entschuldigt, rede ich kein Wort mehr mit ihm.
+12 Karsten: Weißt Du, wo er jetzt ist?
+13 Mutter: Wo wohl?
+   + Vor der Glotze oder vielleicht auch schon bei seinem Stammtisch.
+   # Ende
+
+[Gespräch 23]
+ 0 Karsten: Hey, Überraschung!
+ 1 Mutter: Guten Morgen, mein Sohn.
+ 2 Karsten: Ich freu mich, daß Du wieder da bist, Mutti.
+   + Mit Vater alles klar?
+ 3 Mutter: So halbwegs!
+   + Schon erstaunlich, was so ein paar Tage ohne den Hausesel ausmachen!
+   # neue Auswahl
+   ? Wie wars denn bei Tante Ellen?
+   Mutter: Ruhig. Ellen hat gekocht, und ich hab zugeschaut.
+   + Das hab ich seit Jahren nicht mehr gemacht.
+   Karsten: Zugeschaut?
+   Mutter: Mit einer Tasse Kaffee. Im Sitzen. Merk dir das Bild, mein Sohn.
+   ? Was hat Vati denn am Telefon gesagt?
+   Mutter: Erst mal lange nichts. Du kennst ihn ja.
+   + Dann, daß Du ihm einen vom Jugendamt ins Haus geholt hast.
+   + Und daß das gar nicht so dumm war. Das hat ihn was gekostet.
+   Karsten: Hat er sich entschuldigt?
+   Mutter: Auf seine Art. Er hat gefragt, wann er mich abholen soll.
+   ? Warum bist Du eigentlich zurückgekommen?
+   ! mutter-gefragt
+   Mutter: Das hat Ellen mich auch gefragt. Jeden Abend.
+   + Ich hab gesagt: Weil er anruft. Spät, aber er ruft an.
+   + Aber noch mal fahr ich nicht einfach weg. Dann sag ichs ihm vorher ins Gesicht.
+   Karsten: Das trau ich dir zu.
+   ?> Hausesel?
+ 4 Karsten: Aber Mutti!
+   + Für mich bist Du aber nicht der Hausesel.
+ 5 Mutter: Ich kenn euch Männer doch! Willst Du nicht was essen?
+ 6 Karsten: Nee, ich habs eilig.
+ 7 Mutter: Irgendwann werden sie mir meinen Sohn verhungert nach Hause bringen!
+ 8 Karsten: Dein Sohn steht noch unter der Schockwirkung von Erbsensuppe!
+ 9 Mutter: "Nährwirkung" wolltest Du ja wohl sagen?
+10 Karsten: Uhm...
+11 Mutter: Hör ich Widersprüche?
+12 Karsten: Nee, aber ich muß jetzt!
+13 Mutter: Komm aber nicht zu spät nach eurer Einweihung nach Hause!
+14 Karsten: Ach, Mutti!
+15 Mutter: Na gut, ich werd nicht so genau auf die Uhr schauen.
+16 Karsten: Danke, Mutti.
+17 Mutter: Tschüß, Karsten!
+   # Ende
+
+## Neu: Kommentare je Tag (Spiel+)
+# Tag 2 morgens steht die Erbsensuppe im Kühlschrank. Tag 3 und 4 ist die Mutter bei
+# Tante Ellen, und die Küche zeigt es. Tag 5 ist sie wieder da.
+
+[Kühlschrank / Benutze / Tag 2]
+- Da drin wartet die Erbsensuppe von gestern. Der bleibt zu!
+- Ich hab ja Hunger. Aber so viel Hunger hat keiner.
+
+[Mutter / Betrachte / Tag 2]
+- Mutti ist heute irgendwie geladen. Vorsicht.
+- Wenn sie so guckt, hat Vater wieder was angestellt.
+
+[Tisch / Betrachte / Tag 3-4]
+- Keiner hat abgeräumt. Brotkrümel von gestern. Und von vorgestern.
+- Zusammen essen? Ohne Mutti ißt hier jeder, wann er will.
+
+[Spüle / Betrachte / Tag 3-4]
+- Das Geschirr stapelt sich. Seit Mutti weg ist, spült hier keiner.
+- Vater und ich und ein Berg Geschirr. Das wird nix.
+
+[Spüle / Benutze / Tag 3-4]
+- "Heute nicht, aber morgen bestimmt", hab ich zu Mutti gesagt. Jetzt ist sie weg.
+- Wenn sie wiederkommt, spül ich. Ehrenwort.
+
+[Herd / Betrachte / Tag 3-4]
+- Kalt. Seit Mutti weg ist, kocht hier keiner.
+
+[Kühlschrank / Benutze / Tag 3-4]
+- Ein Joghurt und ein Glas Gurken. Mutti, komm zurück!
+
+[Mutter / Betrachte / Tag 5]
+- Mutti ist wieder da! Sie steht an der Spüle, als wär sie nie weg gewesen.
+- Sie sieht erholt aus. Die paar Tage bei Tante Ellen haben ihr gutgetan.
+
+[Mutter / Nimm / Tag 5]
+- Umarmen. Na gut. Weil sie wieder da ist.
+
+[Tisch / Betrachte / Tag 5]
+- Kaum ist Mutti zurück, ist alles blitzblank. Wie macht sie das bloß?
+
+## Gegenstände zeigen
+
+[Mutter / Gib Broschüre]
+- Mutter: Aus der Schule? Ausländer in Deutschland...
++ Zeig das bloß nicht deinem Vater. Der regt sich nur wieder auf.
+
+[Mutter / Gib Schlüsselbund]
+- Mutter: Wem gehört der denn?
++ Bring ihn schnell zurück. Wer seine Schlüssel verliert, steht vor der Tür.
+
+[Mutter / Gib Nägel]
+- Mutter: Nägel? Für euer Jugendzentrum, ja?
++ Paß bloß auf deine Finger auf.
+
+[Mutter / Gib Bohrmaschine]
+- Mutter: Wo hast Du die denn her?
++ Geliehen? Dann bring sie auch heil wieder zurück!
+
+[Mutter / Gib Geld / Tag 2]
+- Mutter: Behalt das! Und kein Wort zu deinem Vater.
+
+[Mutter / Gib Zettel / Tag 2]
+- Mutter: Ja, den hab ich geschrieben. Und? Hast Du die Suppe gegessen?
+
+[Mutter / Gib Schlüsselanhänger]
+- Mutter: Der ist ja vergoldet! Von wem hast Du den?
+Karsten: Von Sefa. Erzähl ich Dir später.
+
+[Mutter / Gib Landkarte]
+- Mutter: Wer hat das denn gemalt? Das ist ja mein Zettel!
+
+[Mutter / Gib Sprühdosen]
+- Mutter: Sprühdosen? Ich will gar nicht wissen, wofür.
+
+[Mutter / Gib Lampe#2]
+- Mutter: Die hast Du doch seit Monaten gesucht!
+
+## Benutzen mit Figuren
+
+[Mutter / Benutze Sprühdosen]
+- Mutter: Untersteh Dich! Sonst wäschst Du nicht nur das Auto, sondern auch die Küche.
+
+[Mutter / Benutze Geld]
+- Zurückgeben? Dann wasch ich das Auto ja umsonst.
+
+[Mutter / Benutze Landkarte]
+- Mutti nach dem Weg durch den Wald fragen? Dann komm ich heute nirgends mehr hin.
+
+## Benutzen mit Dingen
+# Benutze <Gegenstand> mit <Ding>: nur Paare, die auf dem Lösungsweg vorkommen
+# (node tools/reach_give.mjs --things); sonst kommt [Standard 8].
+
+[Herd / Benutze Lichtorgel]
+- Candlelight-Dinner für einen. Mit Joghurt und Gurken.
+
+[Kühlschrank / Benutze Zettel / Tag 2]
+- Ja, ich weiß. Die Erbsensuppe. Ich hab den Zettel gelesen. Leider.
+
+[Kühlschrank / Benutze Zettel / Tag 3-4]
+- Ich häng den Zettel wieder hin. Falls Mutti heute doch zurückkommt.
+
+[Kühlschrank / Benutze Zettel / Tag 5]
+- Mutti ist wieder da. Den Zettel heb ich trotzdem auf.
+
+[Spüle / Benutze Gummihandschuhe]
+- Die gehören eigentlich hierher. Ich bring sie zurück, wenn ich fertig bin. Versprochen.
+
+[Tisch / Benutze Geld]
+- Hinlegen, damit Vater fragt, wo ich das herhab? Lieber nicht.
+
+[Kühlschrank / Benutze Süßigkeiten]
+- Wenn das im Kühlschrank liegt, ist es heute abend weg. Ich kenn uns.

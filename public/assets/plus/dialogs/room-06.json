@@ -1,0 +1,188 @@
+{
+ "blocks": {
+  "0": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      52
+     ],
+     "stream": [
+      {
+       "text": "Hast Du dich wenigstens entschuldigt?"
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "joerg-hakan"
+    },
+    {
+     "kind": 2,
+     "next": [
+      53
+     ],
+     "stream": [
+      {
+       "text": "Bei dem Kleinen? Wann\ndenn? Ich hatte Hausarrest."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      54
+     ],
+     "stream": [
+      {
+       "text": "Der ist jetzt vorbei. Und\nder Laden ist um die Ecke."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      55
+     ],
+     "stream": [
+      {
+       "text": "Und was sag ich da?\nIch kann kein Türkisch."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      56
+     ],
+     "stream": [
+      {
+       "text": "\"Özürdilerim\". Das\nkannst Du ja jetzt."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      18,
+      19,
+      20,
+      51
+     ],
+     "stream": [
+      {
+       "text": "Sehr witzig."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Mal sehen."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "17": [
+     18,
+     19,
+     20,
+     51
+    ]
+   }
+  },
+  "1": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      94
+     ],
+     "stream": [
+      {
+       "text": "Woher hat der Stauf so was überhaupt?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      95
+     ],
+     "stream": [
+      {
+       "text": "Im Laden kriegst Du die nicht.\nDie hat er von seinen Kumpels."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Die geht bei denen von Hand\nzu Hand. Und er verleiht sie\nweiter, an Leute wie mich."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      96
+     ],
+     "stream": [
+      {
+       "text": "Und Leute wie Du\nfinden den Sound geil."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      72,
+      73,
+      74,
+      93
+     ],
+     "stream": [
+      {
+       "text": "Ja, Mann. Genau so läuft das wohl."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "71": [
+     72,
+     73,
+     74,
+     93
+    ]
+   }
+  }
+ },
+ "scenes": {}
+}

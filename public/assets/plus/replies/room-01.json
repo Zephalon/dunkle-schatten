@@ -1,0 +1,2076 @@
+{
+ "entries": [
+  {
+   "hotspot": 201,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Jedenfalls die, die nicht\nauf dem Boden liegen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Und vorne dran mein Kalender.\nFerien, Ferien, Ferien. Herrlich!"
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Wenn ich den aufmache,\nkommt mir alles entgegen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Angezogen bin ich schon.\nDas reicht für heute."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Und wohin damit? Hier unterm\nDach ist eh kein Platz."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Und morgens komm ich nicht\nwieder raus. Das ist das Problem."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Vater sagt, ich bin\nein Morgenmuffel. Von\nwem ich das wohl hab?"
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "talk",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Fünf Minuten noch? Du bist\nauf meiner Seite, ich weiß."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Heute abend sehen wir\nuns wieder. Versprochen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Irgendwo unter dem Kram liegt mein\nZeugnis. Da soll es auch bleiben."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Ordnung ist das halbe Leben. Ich\nleb lieber die andere Hälfte."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "In den Ferien? Da hat der\nSchreibtisch auch frei."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Vokabeln lernen, sagt Vater.\nIn den Ferien! Der hat Nerven."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Den hab ich selber\nzusammengeschraubt. Der hält\nnur, solange keiner dran ruckelt."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "talk",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Wenn Du ein Computer wärst,\nkönntest Du wenigstens antworten."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Vielleicht können die das bald.\nDann machen sie hoffentlich\nauch die Hausaufgaben."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 203,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Zu. Wie immer, wenn man was sucht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Da hab ich seit Monaten\nnicht mehr reingeschaut.\nWer weiß, was da rumliegt."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 1,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Der gehört mir ganz allein.\nNicht Vater, nicht sonstwem."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Der Hammer hat schon\nbessere Zeiten gesehen. Fürs\nJugendzentrum reicht er."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 1,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Hier im Zimmer gibts nichts\nzu reparieren. Höchstens mich."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Mal ehrlich: Mitnehmen wär schlauer."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 1,
+   "verb": "talk",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Na, Alter? Heute wirst Du gebraucht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 64,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Die Gießkanne steht direkt daneben.\nIch hab also keine Ausrede."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Sie lebt noch. Für meine\nVerhältnisse ein echter Erfolg."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 64,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Gießen? Morgen. Ganz bestimmt."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Die ist zäh. Die\nhält sogar mich aus."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 64,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Ich lauf doch nicht mit 'ner\nTopfpflanze durch die Stadt."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 64,
+   "verb": "talk",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Mit Pflanzen soll man reden,\nheißt es. Also: Wachs gefälligst."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Kein Kommentar. Typisch."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Vater nennt das Krach.\nIch nenn das Musik."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Irgendwann seh ich\ndie live. Ehrensache."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Zum Hören hab ich die Anlage.\nAber nur mit Kopfhörern,\nsonst gibts Ärger."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Das hängt da seit Jahren. Die\nWand dahinter will keiner sehen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "talk",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Jungs, irgendwann steh ich\nbei euch in der ersten Reihe."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Euch kennt in zwanzig\nJahren noch jeder. Wetten?"
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 66,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Die Frisur sitzt. Irgendwie.\nJedenfalls auf dem Kopf."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Ob Anette das auch so sieht?\nLieber nicht drüber nachdenken."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 66,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Kämmen bringt nix. Die Haare\nmachen sowieso, was sie wollen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Reinschauen tu ich morgens\nnur, wenns sein muß."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 66,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Sieben Jahre Pech, wenn\nder runterfällt. Ich\nhab auch so genug Ärger."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 66,
+   "verb": "talk",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Er sagt nichts. Kluger Spiegel."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 67,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Dächer, Antennen und Himmel.\nUnd das die ganzen Ferien lang."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Irgendwo da draußen ist\ndie alte Fabrik. Da sollte\nich sein, nicht hier."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 67,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Rausklettern ist was für\nFilme. Ich nehm die Treppe."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Wenn ich das aufmache,\nkommen nur die Wespen rein."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 67,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Fenster klauen. Auf die Idee\nmuß man erst mal kommen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 68,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Kassetten, Comics, alte Hefte. Alles\nda, nur nicht da, wo es hingehört."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Ich hab da ein System. Das kennt\nnur keiner. Ich auch nicht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 68,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Da steht die CD von den \"Ace\nof Space\". Für die ist mein\nTaschengeld draufgegangen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Schon wieder Bandsalat in 'ner\nKassette. Bleistift rein und\nzurückdrehen. Klappt immer."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 68,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Das letzte Mal hats 'ne halbe Stunde\ngedauert, bis alles wieder drin war."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 69,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Seitdem fahr ich\nvorsichtiger. Meistens."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Ich bin eben eher technisch\nbegabt als sportlich."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 69,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Unter mir ist die Küche. Da rieselt\nsonst der Putz in die Erbsensuppe."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 69,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Zu Fuß komm ich wenigstens heil an."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 69,
+   "verb": "talk",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Wir zwei sind noch nicht fertig\nmiteinander. Aber heute nicht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dialog": 1,
+   "mode": "escalate",
+   "perDay": true,
+   "original": {
+    "source": "dialog",
+    "index": 1
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Die anderen schuften im\nJugendzentrum, und ich penn? Nee."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Mittagsschlaf ist was für Rentner.\nIch hab Ferien, da wird was erlebt!"
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dialog": 9,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "dialog",
+    "index": 9
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Immer noch leer. Die Lampe war\ndas einzig Brauchbare drin."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Leerer wird sie nicht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 66,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "days": [
+    2
+   ],
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Heute krieg ich die Kohle\nfür die Nägel. Irgendwie."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "So sieht einer aus, der\nwas versprochen hat."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 66,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "days": [
+    3
+   ],
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Die Backe ist wieder\nnormal. Der Rest nicht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Mutti ist bei Tante Ellen.\nUnd ich weiß genau, wegen wem."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 66,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "days": [
+    3
+   ],
+   "when": "es ist Abend",
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Ich guck lieber nicht so genau hin.\nIch muß dauernd an Sefa denken."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Und ich hab mich gestern über\neine Backpfeife aufgeregt."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 66,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "days": [
+    4
+   ],
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Augenringe wie ein Panda.\nEgal, heute geh ich zu\nSefa ins Krankenhaus."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Mitbringen sollte ich auch was.\nIrgendwas, was ihm Freude macht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 66,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "days": [
+    5
+   ],
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Heute ist Einweihung. Da muß\nder Kerl im Spiegel durch."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Mutti ist wieder da. Sieht man\nmir das an? Ich glaub schon."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 67,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "days": [
+    3
+   ],
+   "when": "es ist Abend",
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Draußen ist alles ruhig.\nAls wär nichts gewesen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 203,
+   "verb": "open",
+   "mode": "cycle",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Klemmt wie immer. Aber auf ist sie."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Auf. Mal sehen, was ich\nda reingestopft hab."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 203,
+   "verb": "close",
+   "mode": "cycle",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Zu. Aus den Augen, aus dem Sinn."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Und zu. Ordnung muß\nsein, sagt Vater."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "useWith",
+   "item": 12,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Fakir werd ich später.\nErst mal das Jugendzentrum."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "useWith",
+   "item": 22,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Lokum im Bett? Erstens krümelt\ndas, zweitens ist es für Sefa."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 203,
+   "verb": "useWith",
+   "item": 11,
+   "mode": "escalate",
+   "perDay": false,
+   "days": [
+    2,
+    3,
+    4
+   ],
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Da drin verschwindet alles.\nFrag mal meine Taschenlampe."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 66,
+   "verb": "useWith",
+   "item": 14,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Dann seh ich morgens wenigstens\nnicht mehr, wie ich ausseh."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "useWith",
+   "item": 8,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Das Poster hält seit Jahren\nmit Tesafilm. Da bohr\nich doch nicht dran rum."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 64,
+   "verb": "useWith",
+   "item": 15,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Licht hat sie ja.\nWasser wär ihr lieber."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 69,
+   "verb": "useWith",
+   "item": 1,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Die Achse wackelt seit dem\nSturz. Später. Heute ist\ndas Jugendzentrum dran."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 68,
+   "verb": "useWith",
+   "item": 18,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Das ist für Sefa. Im Regal\nverschwindet es zwischen\nden Comics. Für immer."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 68,
+   "verb": "useWith",
+   "item": 7,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "An meine Anlage? Dann hört die ganze\nStraße mit. Und Vater als erster."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "useWith",
+   "item": 21,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Der ist von Anja geliehen. Damit\nschreib ich doch keine Vokabeln."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "useWith",
+   "item": 19,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Die bleibt bei mir. Auf dem\nSchreibtisch liest die keiner."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 67,
+   "verb": "useWith",
+   "item": 17,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Von hier oben seh ich Dächer, aber\nkeinen Wald. Die Karte muß reichen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

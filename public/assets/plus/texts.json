@@ -1,0 +1,382 @@
+{
+ "room-08": [
+  {
+   "dialog": 0,
+   "segment": 1,
+   "page": 0,
+   "original": "Gute Tag, Karsten.",
+   "text": "Guten Tag, Karsten."
+  },
+  {
+   "dialog": 0,
+   "segment": 1,
+   "page": 1,
+   "original": "Kann ich wie helfen?",
+   "text": "Wie kann ich helfen?"
+  },
+  {
+   "dialog": 0,
+   "segment": 7,
+   "page": 1,
+   "original": "Was vorhast, Karsten?",
+   "text": "Was hast Du vor, Karsten?"
+  },
+  {
+   "dialog": 0,
+   "segment": 9,
+   "page": 0,
+   "original": "Ah, ich weiß!\nMein Sohn erzählen!",
+   "text": "Ah, ich weiß! Mein Sohn hat erzählt!"
+  },
+  {
+   "dialog": 0,
+   "segment": 9,
+   "page": 1,
+   "original": "Gut, ich kann bestellen\ndie Nägel auf morgen!",
+   "text": "Gut, ich kann die Nägel\nbestellen, für morgen!"
+  },
+  {
+   "dialog": 0,
+   "segment": 13,
+   "page": 0,
+   "original": "Soll ich bestelle?",
+   "text": "Soll ich bestellen?"
+  },
+  {
+   "dialog": 2,
+   "segment": 0,
+   "page": 1,
+   "original": "Kann ich Ihnen helfen\nbei einkaufen?",
+   "text": "Kann ich Ihnen beim\nEinkaufen helfen?"
+  },
+  {
+   "dialog": 2,
+   "segment": 2,
+   "page": 1,
+   "original": "In meine Geschäft?",
+   "text": "In meinem Geschäft?"
+  },
+  {
+   "dialog": 2,
+   "segment": 6,
+   "page": 1,
+   "original": "Wer kauft bei mir, bezahlt.\nAuch für kaputte Sachen.",
+   "text": "Wer bei mir kauft, bezahlt.\nAuch für kaputte Sachen."
+  },
+  {
+   "dialog": 2,
+   "segment": 14,
+   "page": 0,
+   "original": "Das ist Verbrecher!",
+   "text": "Das ist ein Verbrecher!"
+  },
+  {
+   "dialog": 2,
+   "segment": 14,
+   "page": 1,
+   "original": "Macht alles kaputt und droht.\nKennst Du den Verrückte?",
+   "text": "Macht alles kaputt und droht.\nKennst Du den Verrückten?"
+  },
+  {
+   "dialog": 2,
+   "segment": 18,
+   "page": 0,
+   "original": "Du mußt doch gesehen habe?",
+   "text": "Du mußt das doch gesehen haben?"
+  },
+  {
+   "dialog": 2,
+   "segment": 20,
+   "page": 0,
+   "original": "Und ich geb dir die Nägel nicht.\nKauf woanders oder erinnerst dich.",
+   "text": "Und ich geb dir die Nägel nicht.\nKauf woanders oder erinnere dich."
+  },
+  {
+   "dialog": 2,
+   "segment": 22,
+   "page": 0,
+   "original": "Was soll heißen?",
+   "text": "Was soll das heißen?"
+  },
+  {
+   "dialog": 2,
+   "segment": 22,
+   "page": 1,
+   "original": "Du gesprochen mit dem Verrückte!",
+   "text": "Du hast mit dem\nVerrückten gesprochen!"
+  },
+  {
+   "dialog": 2,
+   "segment": 24,
+   "page": 1,
+   "original": "Du jung. Du gute Augen.\nUnd der auch sprechen mit dir.",
+   "text": "Du bist jung. Du hast gute Augen.\nUnd der hat auch mit dir gesprochen."
+  },
+  {
+   "dialog": 2,
+   "segment": 28,
+   "page": 0,
+   "original": "Glaubst Du, er wiederkommt?",
+   "text": "Glaubst Du, er kommt wieder?"
+  },
+  {
+   "dialog": 2,
+   "segment": 30,
+   "page": 0,
+   "original": "Vielleicht, der hat soviel\nAngst, daß er nicht wiederkommt.",
+   "text": "Vielleicht hat der soviel\nAngst, daß er nicht wiederkommt."
+  },
+  {
+   "dialog": 2,
+   "segment": 32,
+   "page": 0,
+   "original": "Hier deine Nägel sind.",
+   "text": "Hier sind deine Nägel."
+  },
+  {
+   "dialog": 2,
+   "segment": 34,
+   "page": 0,
+   "original": "Können meine Söhne auch da kommen?",
+   "text": "Können meine Söhne da auch kommen?"
+  },
+  {
+   "dialog": 2,
+   "segment": 38,
+   "page": 1,
+   "original": "Du siehst Verrückte manchmal?",
+   "text": "Siehst Du den Verrückten manchmal?"
+  },
+  {
+   "dialog": 2,
+   "segment": 40,
+   "page": 0,
+   "original": "Sag ihm, ich nicht anzeigen\nheute. Aber wenn nochmal Stunk\nmacht, dann ich gehe zu Polizei.",
+   "text": "Sag ihm, ich zeige ihn heute\nnicht an. Aber wenn er nochmal\nStunk macht, gehe ich zur Polizei."
+  },
+  {
+   "dialog": 2,
+   "segment": 42,
+   "page": 1,
+   "original": "Hier acht Mark zurück.",
+   "text": "Hier, acht Mark zurück."
+  },
+  {
+   "dialog": 2,
+   "segment": 49,
+   "page": 0,
+   "original": "Vielleicht, der hat soviel Angst,\ndaß er nicht mehr wiederkommt.",
+   "text": "Vielleicht hat der soviel Angst,\ndaß er nicht mehr wiederkommt."
+  },
+  {
+   "dialog": 2,
+   "segment": 53,
+   "page": 0,
+   "original": "Ich dir schenken die Nägel,\nbrauchst nicht zu zahlen.",
+   "text": "Ich schenke dir die Nägel,\nbrauchst nicht zu zahlen."
+  },
+  {
+   "dialog": 2,
+   "segment": 53,
+   "page": 1,
+   "original": "Ich finde Zentrum eine\ngute Idee von euch.",
+   "text": "Ich finde, das Zentrum ist\neine gute Idee von euch."
+  },
+  {
+   "dialog": 2,
+   "segment": 55,
+   "page": 1,
+   "original": "Und komm ruhig mal wieder\neinmal bei mir vorbei.",
+   "text": "Und komm ruhig mal\nwieder bei mir vorbei."
+  },
+  {
+   "dialog": 3,
+   "segment": 2,
+   "page": 0,
+   "original": "Ist Freund von dir?",
+   "text": "Ist das ein Freund von dir?"
+  },
+  {
+   "dialog": 3,
+   "segment": 4,
+   "page": 1,
+   "original": "Schaust weg, weil Angst, ja?",
+   "text": "Schaust weg, weil Du Angst hast, ja?"
+  },
+  {
+   "dialog": 3,
+   "segment": 4,
+   "page": 2,
+   "original": "Ich kann verstehen.",
+   "text": "Ich kann das verstehen."
+  },
+  {
+   "dialog": 3,
+   "segment": 6,
+   "page": 0,
+   "original": "Hauptsache, Du ehrlich zu mir.\nIst ja nicht viel passiert vorhin.",
+   "text": "Hauptsache, Du bist ehrlich zu mir.\nIst ja nicht viel passiert vorhin."
+  },
+  {
+   "dialog": 3,
+   "segment": 6,
+   "page": 1,
+   "original": "Hier deine Nägel sind!",
+   "text": "Hier sind deine Nägel!"
+  },
+  {
+   "dialog": 3,
+   "segment": 8,
+   "page": 0,
+   "original": "Können meine Söhne auch da kommen?",
+   "text": "Können meine Söhne da auch kommen?"
+  },
+  {
+   "dialog": 3,
+   "segment": 12,
+   "page": 1,
+   "original": "Du siehst Verrückte manchmal?",
+   "text": "Siehst Du den Verrückten manchmal?"
+  },
+  {
+   "dialog": 3,
+   "segment": 14,
+   "page": 0,
+   "original": "Sag ihm, ich nicht\nanzeigen heute.",
+   "text": "Sag ihm, ich zeige\nihn heute nicht an."
+  },
+  {
+   "dialog": 3,
+   "segment": 14,
+   "page": 1,
+   "original": "Aber wenn nochmal Stunk macht,\ndann ich gehe zu Polizei.",
+   "text": "Aber wenn er nochmal Stunk\nmacht, gehe ich zur Polizei."
+  },
+  {
+   "dialog": 6,
+   "segment": 1,
+   "page": 0,
+   "original": "Macht gar nichts Karsten.",
+   "text": "Macht gar nichts, Karsten."
+  },
+  {
+   "dialog": 6,
+   "segment": 1,
+   "page": 1,
+   "original": "Ich helfe gerne. Sind für dich?",
+   "text": "Ich helfe gerne. Sind die für dich?"
+  },
+  {
+   "dialog": 6,
+   "segment": 3,
+   "page": 0,
+   "original": "Das ist eine böse Geschichte.\nHoffentlich Sefa, der kommt durch.",
+   "text": "Das ist eine böse Geschichte.\nHoffentlich kommt Sefa durch."
+  },
+  {
+   "dialog": 6,
+   "segment": 5,
+   "page": 1,
+   "original": "Wenn ich nach Deutschland gekommen\nbin, dann wir nie hatten Angst.",
+   "text": "Als ich nach Deutschland gekommen\nbin, hatten wir nie Angst."
+  },
+  {
+   "dialog": 6,
+   "segment": 7,
+   "page": 0,
+   "original": "War Anfang der 60er Jahre.",
+   "text": "Das war Anfang der 60er Jahre."
+  },
+  {
+   "dialog": 6,
+   "segment": 7,
+   "page": 1,
+   "original": "Ich und meine Frau. Dann Söhne\nsind hier in Deutschland geboren",
+   "text": "Ich und meine Frau. Die Söhne sind\ndann hier in Deutschland geboren."
+  },
+  {
+   "dialog": 6,
+   "segment": 9,
+   "page": 0,
+   "original": "Er sich entschuldigt hat.",
+   "text": "Hakan hat sich entschuldigt."
+  },
+  {
+   "dialog": 6,
+   "segment": 9,
+   "page": 1,
+   "original": "Hat Hakan nicht verstanden,\nwenn der was gesagt hat.",
+   "text": "Dein Freund hat nicht\nverstanden, was er gesagt hat."
+  },
+  {
+   "dialog": 6,
+   "segment": 11,
+   "page": 1,
+   "original": "Auch Hakan - hätte besser aufgepaßt,\nwenn er aus mein Geschäft gelaufen.",
+   "text": "Auch Hakan hätte besser\naufpassen sollen, als er aus\nmeinem Geschäft gelaufen ist."
+  },
+  {
+   "dialog": 6,
+   "segment": 11,
+   "page": 2,
+   "original": "Hast Du Besoffene wieder gesehen?",
+   "text": "Hast Du den Besoffenen\nwieder gesehen?"
+  },
+  {
+   "dialog": 6,
+   "segment": 13,
+   "page": 0,
+   "original": "Kommt nicht oft vor bei\ndeutsche Kunden so was.",
+   "text": "Kommt nicht oft vor, so\nwas, bei deutschen Kunden."
+  },
+  {
+   "dialog": 6,
+   "segment": 15,
+   "page": 1,
+   "original": "Kaufen Spezialitäten, die\nnur bei mir zu haben.",
+   "text": "Kaufen Spezialitäten,\ndie es nur bei mir gibt."
+  },
+  {
+   "dialog": 6,
+   "segment": 17,
+   "page": 0,
+   "original": "Viele vielleicht nur\nAngst vor Fremdheit.",
+   "text": "Viele haben vielleicht\nnur Angst vor dem Fremden."
+  },
+  {
+   "dialog": 6,
+   "segment": 17,
+   "page": 1,
+   "original": "Bei uns, wir mögen Griechen nicht. Aber alle\nessen Oliven hier aus Griechenland - auch wir.",
+   "text": "Bei uns mögen wir die Griechen\nnicht. Aber alle essen hier Oliven\naus Griechenland - auch wir."
+  },
+  {
+   "dialog": 6,
+   "segment": 19,
+   "page": 1,
+   "original": "Das ist \"Türkische Honig\"!",
+   "text": "Das ist \"Türkischer Honig\"!"
+  },
+  {
+   "dialog": 6,
+   "segment": 19,
+   "page": 2,
+   "original": "Den kannst Du kaufen Sefa. Essen\ndie meiste Türken sehr gerne.",
+   "text": "Den kannst Du für Sefa kaufen. Den\nessen die meisten Türken sehr gerne."
+  },
+  {
+   "dialog": 6,
+   "segment": 21,
+   "page": 0,
+   "original": "Ich dir schenken für Sefa.",
+   "text": "Ich schenke ihn dir für Sefa."
+  },
+  {
+   "dialog": 6,
+   "segment": 23,
+   "page": 1,
+   "original": "Ich verstehen, Karsten.",
+   "text": "Ich verstehe, Karsten."
+  }
+ ]
+}

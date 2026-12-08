@@ -1,0 +1,624 @@
+# Wohnzimmer (room-03)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Vater, Mike, Telefon
+
+## Dinge
+
+[Schrank / Betrachte]
+= "Deutsche Eiche"", sagt Vater immer und streichelt dann drüber.
+- Massiv. Wie Vaters Meinungen.
+- Hinter dem Glas stehen die Andenken aus Mallorca. Jedes Jahr kommt eins dazu.
+
+[Schrank / Benutze]
+= Da gibts nichts Interessantes.
+- Wenn ich da rumkrame, merkt Vater das sofort. Der hat ein Auge auf seinen Schrank.
+
+[Schrank / Nimm]
+= Der wiegt Tonnen!
+- Der steht hier, bis das Haus abgerissen wird. Mindestens.
+
+[Schrank / Sprich mit]
+# kein eigener Text
+- Na, Eiche? Du hast auch schon alles gehört, was hier so geredet wird.
+
+[Telefon / Betrachte]
+= Das ist das rote Telefon direkt nach Washington!
+- Na ja. Hier rufen eher Leute an, die sich verwählt haben.
+- Und wenns klingelt, ist es meistens für Vater.
+
+[Telefon / Benutze]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Telefon / Nimm]
+= Das laß ich lieber.
+- Telefoniert wird bei uns im Wohnzimmer. Wo alle mithören. Super.
+- Ein Telefon ohne Schnur, das man überallhin mitnimmt? Dann hätte man ja nie mehr Ruhe.
+
+[Telefon / Sprich mit]
+# kein eigener Text
+- Hallo, Washington? ... Besetzt.
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Fernseher / Betrachte]
+= Unsere Glotze, vor der Vater abends immer hängt.
+- Abends gehört sie Vater. Quiz oder Nachrichten, was anderes läuft da nicht.
+
+[Fernseher / Benutze]
+= Nee, keinen Bock jetzt.
+- Tagsüber läuft eh nur Mist.
+- Ich hab Ferien. Da guck ich doch nicht in die Röhre.
+
+[Fernseher / Nimm]
+= Soll ich den zum Pfandhaus bringen?
+- Vater ohne Glotze? Dann wär hier Weltuntergang.
+
+[Fernseher / Sprich mit]
+# kein eigener Text
+- Sag mal was Vernünftiges. Nur einmal.
+- Hundert Programme gibts bestimmt mal. Und Vater guckt trotzdem sein Quiz.
+
+[Sessel / Betrachte]
+= Vaters Fernsehsessel.
+- Da hat er sich richtig reingesessen. Man sieht die Kuhle.
+- Wenn der Sessel reden könnte, würde er Stammtischsprüche klopfen.
+
+[Sessel / Benutze]
+= Nee, in dem Ding sinkt man immer so nach unten.
+- Außerdem ist das Vaters Thron. Da sitzt sonst keiner.
+- Wenn ich da lange drin sitze, red ich am Ende noch wie er.
+
+[Sessel / Nimm]
+= Häh?
+- Den Sessel weg? Dann steht Vater abends hier und weiß nicht, wohin mit sich.
+
+[Sessel / Sprich mit]
+# kein eigener Text
+- Keine Sorge, ich setz mich nicht rein. Ich häng an meinem Leben.
+
+[Vater / Betrachte]
+# kein eigener Text
+- Vati in seinem Sessel. Wenn das Quiz anfängt, will er seine Ruhe.
+- Im Lager hat er das Sagen, sagt er immer. Hier auch, meint er.
+- Fragen kostet nichts. Hoffentlich.
+
+[Vater / Benutze]
+# kein eigener Text
+- Benutzen? Ihn höchstens um was bitten. Und das geht meistens schief.
+- Es gibt bestimmt einen Trick, wie man mit ihm redet. Ich kenn ihn bloß noch nicht.
+
+[Vater / Nimm]
+# kein eigener Text
+- Den kriegt keiner aus dem Sessel. Ich schon gar nicht.
+- Mit ins Jugendzentrum? Der würde als erstes die Musik leiser drehen.
+
+[Vater / Sprich mit]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Bild / Betrachte]
+= Eins von den kitschigen Bildern, auf die Vater so abfährt.
+- Wenn ich mal 'ne eigene Bude hab, hängt da was anderes. Mein Poster zum Beispiel.
+
+[Bild / Benutze]
+= Wozu denn?
+- Abhängen tut hier schon Vater. Abends, vor der Glotze.
+
+[Bild / Nimm]
+= Das faß ich nicht an.
+- Wenn das verschwindet, bin ich der erste Verdächtige. Und der einzige.
+
+[Bild / Sprich mit]
+# kein eigener Text
+- Du hängst da, weil Vater dich mag. An mir liegts nicht.
+
+## Einzeltexte
+
+[Text 5]
+= Keinen Schimmer, wen ich jetzt anrufen könnte.
+
+[Text 6]
+= Ich hab keinen Bock, mich jetzt an die Quasselstrippe zu hängen.
+
+[Text 7]
+= Laß uns lieber was anderes machen als rumzutelefonieren!
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Karsten: Hallo Vater, hast Du mal einen Moment Zeit?
+ 1 Vater: Wenn Du's kurz machst! Das Quiz fängt gleich an.
+ 2 Karsten: Wir stricken die alte Fabrik zum Jugenzentrum um.
+   + Kannst Du mir Geld für ein paar Nägel geben?
+ 3 Vater: Das hat gerade noch gefehlt!
+   + Noch ein Platz mehr für euch zum herumgammeln.
+   # Auswahl 4, 5, 6
+ 4 ? Nicht gammeln: Musik hören! Geht hier ja nicht.
+   # weiter bei 7, einmalig
+ 5 ? In meiner Bude ist ja kein Platz für 'ne richtige Fete.
+   # weiter bei 8, einmalig
+ 6 ? Du sagst doch sonst, wir sollten nicht nur reden, sondern was tun.
+   # weiter bei 9, einmalig
+ 7 Vater: Du brauchst die Kiste ja nicht so aufzudrehen.
+   + Wofür hast Du denn eigentlich Kopfhörer?
+   # Auswahl 4, 5, 6
+ 8 Vater: Ihr müßt ja auch nicht ständig zusammenhocken.
+   + Tu lieber was mehr für die Schule.
+   # Auswahl 4, 5, 6
+ 9 Vater: Da ist was dran. Aber doch nicht für so was!
+   + Außerdem, wofür hast Du denn dein Taschengeld?
+10 Karsten: Davon habe ich mir doch die CD von den "Ace of Space" gekauft.
+11 Vater: Für so was hast Du Geld!
+   # Auswahl 12, 13, 14
+12 ? Die muß man eben heute haben.
+   # weiter bei 16, einmalig
+13 ? Die machen doch tolle Musik.
+   # weiter bei 17, einmalig
+14 ? Die brauche ich für mein Englisch.
+   # weiter bei 18, einmalig
+15 ? Bekomme ich jetzt das Geld?
+   # weiter bei 19
+16 Vater: Ich nicht.
+   # Auswahl 12, 13, 14, 15
+17 Vater: Musik nennst Du das?
+   # Auswahl 12, 13, 14, 15
+18 Vater: Vokabeln lernen wäre noch besser.
+   # Auswahl 12, 13, 14, 15
+19 Vater: Wenn dir die Sache so wichtig ist, dann verdiene es dir doch.
+   + Und zieh endlich Leine. Das Quiz fängt jetzt an.
+20 Karsten: Ich könnte dir ja am Samstag den Wagen waschen.
+21 Vater: Dann kriegst Du am Samstag auch das Geld.
+22 Karsten: Ich brauche es aber schon morgen. Sonst kommen wir nicht weiter.
+23 Vater: Dann kommt ihr halt nicht weiter! Und stör jetzt nicht mehr.
+   # Ende
+
+[Gespräch 1]
+ 0 Karsten: N' Abend, Vater.
+   + Was is'n mit Mutti los?
+ 1 Vater: Sei still und setz dich.
+   + Die Nachrichten haben gerade eben angefangen.
+   + Solltest Du dir ruhig mal öfter ansehen. Wo Du doch immer überall mitreden willst.
+   # Auswahl 2, 3, 4
+ 2 ? Das hab ich noch niemals behauptet!
+   # weiter bei 5
+ 3 ? Ich schau mir die fast jeden Tag an!
+   # weiter bei 7
+ 4 ? Was ist eigentlich mit Mutter los?
+   # weiter bei 9
+   ? Mutti sagt, in der Firma gibts Ärger?
+   ! lager-computer
+   Vater: Deine Mutter redet zuviel.
+   + Die wollen das Lager umbauen. Alles mit Computer.
+   + Da fragt keiner, was der Lagerverwalter davon hält.
+   Karsten: Und was hältst Du davon?
+   Vater: Daß jetzt die Nachrichten laufen.
+ 5 Vater: Aber Du tust immer so, als ob Du alles wüßtest!
+ 6 Karsten: Stimmt doch gar nicht.
+   + Aber egal...
+   + Hab ich was verpaßt?
+   # weiter bei 13
+ 7 Vater: So?
+   + Davon hab ich bisher nicht viel bemerkt!
+ 8 Karsten: Hab ich heute schon was Wichtiges verpaßt?
+   # weiter bei 13
+ 9 Vater: Das geht dich nix an!
+10 Karsten: Aber...
+11 Vater: Ruhe!
+   + Ich will jetzt nicht darüber reden, klar?
+12 Karsten: Na, gut!
+   + Kam schon was Interessantes?
+13 Vater: Eigentlich nicht.
+   + Aber da ham'se hier ganz in der Nähe 'ne neue Fabrik eröffnet.
+   + Total modern. Und gute Arbeitsplätze.
+14 Karsten: Das stand gestern schon in der Zeitung. Die sollen auch Lehrstellen haben.
+   + Vielleicht kann ich mich nächstes Jahr da bewerben.
+15 Vater: Wenn die dich überhaupt nehmen. Bei der Arbeitslosigkeit haben die doch freie Wahl.
+16 Karsten: Schlecht bin ich ja nicht, und die haben ja auch bereits gesagt, daß es immer mehr Arbeitsplätze gibt - wenn auch langsam.
+17 Vater: Wäre echt mal an der Zeit, die ganzen Ausländer rauswerfen.
+   + Die nehmen uns doch nur die Arbeitsplätze weg.
+   # Auswahl 18, 19, 20
+18 ? Das glaubst Du ja selber nicht!
+   # weiter bei 21
+19 ? Was haben die denn damit zu tun?
+   # weiter bei 25
+20 ? Da bin ich mir nicht so sicher.
+   # weiter bei 23
+   ? Hast Du Angst um deinen Job?
+   ! vater-angst
+   Vater: Angst! Ich hab keine Angst.
+   + Ich bin am längsten von allen im Lager. Mich brauchen die.
+   Karsten: Und wenn nicht?
+   Vater: Dann stehen draußen genug, die es billiger machen.
+   + So. Jetzt weißt Du, wovon ich rede.
+21 Vater: Und ob ich das glaube!
+22 Karsten: Woher weißt 'n das?
+   # weiter bei 25
+23 Vater: Na, ich bin mir sehr sicher!
+24 Karsten: Und wieso, bitteschön?
+25 Vater: Das weiß doch jeder. Die kommen zu hunderttausenden her und dann leben sie voll auf unsere Kosten.
+26 Karsten: Das ist doch Blödsinn.
+   + Entweder die nehmen uns die Arbeitsplätze weg, oder die leben auf unsere Kosten!
+27 Vater: Die haben hier jedenfalls nichts zu suchen.
+28 Karsten: Und wir im Ausland?
+29 Vater: Was soll das denn wieder?
+30 Karsten: Wo waren wir die letzten Jahre denn im Urlaub?
+31 Vater: Urlaub ist ja ganz was anderes. Die können uns ja auch besuchen, für ein paar Tage oder Wochen...
+32 Karsten: Tun sie aber immer weniger.
+   + Weil die sich in Deutschland bald nicht mehr auf die Straße trauen!
+   + Hast Du vielleicht in Mallorca Angst gehabt?
+33 Vater: Natürlich nicht.
+   + Da haben wir ja auch in einer Pension mit einer deutschen Chefin gewohnt.
+34 Karsten: Richtig, und die Boutique, wo Du für Mutter eingekauft hast, gehörte 'ner Frau aus Bochum.
+35 Vater: Was soll das jetzt?
+36 Karsten: Da war das doch für dich ganz normal, daß Deutsche seit Jahren auf der Insel leben und arbeiten.
+37 Vater: Wir gehen auch manchmal zum Luigi Pizza essen.
+38 Karsten: Für dich ist wohl der Luigi ein guter Ausländer und der Türke von der Müllabfuhr ein schlechter?
+39 Vater: Der Luigi nimmt ja auch keinem den Arbeitsplatz weg.
+40 Karsten: Und die Türken auch nicht.
+   + Weißt Du überhaupt, wieviele Ausländer bei uns leben und welche zweitklassigen Arbeiten die meisten von denen machen?
+41 Vater: Weißt Du's denn?
+42 Karsten: Schau mal hier!
+   + Das steht alles in der Broschüre, die ich aus der Schule mitgebracht habe.
+43 Vater: Was da schon drinsteht!
+   # Auswahl 44, 45, 46
+44 ? Ein paar ziemlich wichtige Sachen!
+   # weiter bei 47
+45 ? Die Wahrheit über die Ausländer!
+   # weiter bei 49
+46 ? Na los, lies es eben einfach mal!
+   # weiter bei 51
+   # Karsten hat das schwächere Argument
+   ? Lauter Zahlen! Und Zahlen lügen nicht.
+   Vater: Zahlen? Mit Zahlen kenn ich mich aus, Junge. Ich mach jeden Monat Inventur.
+   + Da kommt immer raus, was der Chef haben will.
+   Karsten: Das ist doch was ganz anderes!
+   Vater: Ach ja? Wer hat das Heft denn bezahlt?
+   Karsten: Ähm...
+47 Vater: Ach, was?
+48 Karsten: Und zwar Sachen, die Du längst wissen würdest, wenn Du mal was anderes als nur Sport in der Zeitung lesen würdest!
+   # weiter bei 53
+49 Vater: Ich weiß genug!
+50 Karsten: Klar, von deinen dummschwätzenden Freunden vom Stammtisch, nicht wahr?
+   # weiter bei 53
+51 Vater: Was soll ich denn damit?
+52 Karsten: Typisch Vater!
+   + Was der Bauer nicht kennt...
+53 Vater: Du redest schon wie deine Mutter.
+   # Auswahl 54, 55, 56
+54 ? Zu der könntest Du auch freundlicher sein.
+   # weiter bei 57
+55 ? Die hat auch noch 'n bißchen mehr Verstand!
+   # weiter bei 57
+56 ? Scheint aber bei dir alles nichts zu fruchten!
+57 Vater: Jetzt hab ich deine Unverschämten aber satt.
+   + Und überhaupt, die Geschichte mit deinem Taschengeld!
+   + Das machst Du nicht noch mal. Und jetzt ab auf dein Zimmer.
+   + Vielleicht bist Du morgen wieder vernünftig.
+58 Karsten: Spinnst Du, oder was?
+59 Vater: * Klatsch! *
+60 Karsten: Am besten, ich fahr mit Mutti zu Tante Ellen.
+   # Ende
+
+[Gespräch 4]
+ 0 Telefon: * Rassel! *
+ 1 Karsten: Telefon?
+ 2 Telefon: * Klingel! *
+ 3 Karsten: Ich komm ja schon!
+ 4 Karsten: Karsten Wegener?
+   + Ja?
+   + Hallo, Tom!
+ 5 Karsten: Mhh...
+ 6 Karsten: Was für Probleme hast Du?
+ 7 Karsten: Mhh...
+ 8 Karsten: Das ist heftig.
+   + Klar helf ich dir, ist doch Ehrensache.
+ 9 Karsten: Mhh...
+10 Karsten: Gut, im Monopol.
+   + Heute mittag, ja?
+   + Klar, ich komme bestimmt.
+11 Karsten: Mhh...
+12 Karsten: Auf jeden Fall!
+   + Halt die Ohren steif!
+   + Tschüß!
+13 Telefon: * Klick! *
+14 Karsten: Sieht aus, als hätte Tom ganz schön Trouble mit seinen Alten!
+   # Ende
+
+[Gespräch 8]
+ 0 Telefon: * Rassel! *
+ 1 Karsten: Nerviges Geschrammel!
+ 2 Telefon: * Klingel! *
+ 3 Karsten: Bin ja schon da!
+ 4 Karsten: Karsten Wegener?
+   + Ja?
+   + Grüß dich, Jörg!
+ 5 Karsten: Mhh...
+ 6 Karsten: Was für 'ne Überraschung?
+ 7 Karsten: Mhh...
+ 8 Karsten: Ich hab dir auch was zu erzählen!
+ 9 Karsten: Mhh...
+10 Karsten: Nee, was Unangenehmes.
+   + Dann bei dir, ja?
+   + Klar, ich komme bald.
+11 Karsten: Mhh...
+12 Karsten: Bis dann...
+   + Tschüß!
+13 Telefon: * Klick! *
+   # Ende
+
+[Gespräch 9]
+ 0 Karsten: Hallo, allerseits! Stör ich euch gerade?
+ 1 Vater: Nein, komm ruhig rein!
+   + Ich war ja erst mal überrascht, als dein Freund plötzlich auftauchte...
+ 2 Mike: Aber wir unterhalten uns hier ganz gut!
+ 3 Vater: Da haben Sie völlig recht, Mike.
+   + Im übrigen habe ich das mit der alten Fabrik völlig falsch eingeschätzt!
+   + Hätte nie gedacht, daß Karsten so früh in den Ferien aufsteht. Ist sonst 'n richtiger Morgenmuffel.
+ 4 Karsten: Von wem hab ich das wohl?
+ 5 Vater: Ja, ja...
+   + Aber sag mal, wie Du auf die Idee gekommen bist, mir deinen Freund hier "auf den Hals zu hetzen"?
+   + Nichts für ungut, Mike...
+ 6 Mike: * Grins! *
+   + Hab schon verstanden.
+   # Auswahl 7, 8, 9
+ 7 ? Weil ich deine Sprüche über die Ausländer so nervig finde.
+   # weiter bei 11, einmalig
+ 8 ? Weil Du deine schlechte Laune so oft an mir und Mutti ausläßt.
+   # weiter bei 13, einmalig
+ 9 ? Weil ich das Gefühl habe, wir reden ständig aneinander vorbei.
+   # weiter bei 15, einmalig
+10 ? Weil ich gehofft habe, daß Mike uns ein wenig helfen kann...
+   # weiter bei 17
+11 Vater: Wenn Du bessere weißt, schieß los!
+   + Vielleicht kann Mike dir helfen.
+12 Mike: Eigentlich würde ich lieber Ihnen und Karsten beim Verständigen helfen.
+   + Als eine Art neutraler Beobachter.
+   # Auswahl 7, 8, 9, 10
+13 Vater: Soweit kommt's noch! Familiensachen mit vollkommen Fremden zu diskutieren!
+14 Mike: Ich will keinem zu nahe treten, aber so 'ne Riesensache scheints nicht zu sein.
+   # Auswahl 7, 8, 9, 10
+15 Vater: Wenn Du meinst, daß das hier uns helfen kann, solls mir recht sein!
+16 Mike: Beim Start helfe ich gerne. Aber den Rest schaffen Sie und Karsten ganz von allein.
+   # Auswahl 7, 8, 9, 10
+17 Vater: Okay.
+   + Dann sollten wir anfangen.
+18 Mike: Am besten sagt Karsten mal, was ihn am meisten stört.
+19 Karsten: Also, wenn ich ehrlich sein soll, daß Vati immer die dummen Sprüche nachbetet, die er abends an seinem Stammtisch hört.
+20 Mike: Wie kommst Du drauf, daß dein Vater was "nachbetet"?
+21 Karsten: Immer, wenn Mutti mich in seine Kneipe schickt, um ihn zum Abendessen zu holen, dann bekomme ich das ganze Gesülze mit.
+   # Ende
+
+[Gespräch 10]
+ 0 Telefon: * Rassel! *
+ 1 Karsten: Schon wieder Telefon!
+ 2 Telefon: * Klingel! *
+ 3 Karsten: Bin ja schon da!
+ 4 Karsten: Karsten Wegener?
+   + Wer?
+   + Frank Stauf?
+ 5 Karsten: Mhh...
+ 6 Karsten: Was willst Du von mir?
+ 7 Karsten: Mhh...
+ 8 Karsten: Willst Du mich verarschen?
+ 9 Karsten: Mhh...
+10 Karsten: Gut, aber wir treffen uns ganz offen im Monopol!
+11 Karsten: Mhh...
+12 Karsten: Ja, bis dann...
+   + Ade!
+13 Telefon: * Klick! *
+14 Karsten: Keine Ahnung, was Stauf ausgerechnet von mir will!
+   # Ende
+
+[Gespräch 11]
+ 0 Telefon: * Rassel! *
+ 1 Karsten: Wer das wieder ist?
+ 2 Telefon: * Schrill! *
+ 3 Karsten: Ja, ja!
+ 4 Karsten: Hier ist Karsten Wegener!
+ 5 Karsten: Mhh...
+ 6 Karsten: Nein, der ist momentan nicht zu sprechen!
+ 7 Karsten: Mhh...
+ 8 Karsten: Ja, versuchen Sie's dann am besten noch einmal.
+ 9 Karsten: Ja...
+10 Karsten: Auf Wiedersehen.
+11 Telefon: * Klick! *
+12 Karsten: War nur was für Vater.
+   # Ende
+
+[Gespräch 12]
+ 0 Telefon: * Rassel! *
+ 1 Karsten: Wer das wieder ist?
+ 2 Telefon: * Schrill! *
+ 3 Karsten: Komme schon!
+ 4 Karsten: Karsten Wegener?
+ 5 Karsten: Mhh...
+ 6 Karsten: Nein, hier ist bestimmt nicht {0}!
+ 7 Karsten: Mhh...
+ 8 Karsten: Ja, ist schon gut.
+ 9 Karsten: Nein, nein...
+10 Karsten: Auf Wiedersehen.
+11 Telefon: * Klick! *
+12 Karsten: Wohl verwählt.
+   # Ende
+
+[Gespräch 13]
+0 Telefon: * Rassel! *
+1 Karsten: Dieses Telefon!
+2 Telefon: * Schrill! *
+3 Karsten: Nur mit der Ruhe!
+4 Karsten: Hier Karsten Wegener!
+5 Karsten: Mhh...
+6 Karsten: Hallo?
+  + Haaallo?
+7 Telefon: * Klick! *
+8 Karsten: Hat einfach aufgelegt!
+  # Ende
+
+[Gespräch 14]
+ 0 Mike: Das ist 'ne Menge Holz, das Du da auskippst.
+   + Glaubst Du, dein Vater unterschreibt das alles?
+ 1 Karsten: Widersprochen hat er nie!
+ 2 Vater: Warum auch?
+   + Ist ja 'ne Menge Wahres dran, will ich mal sagen.
+ 3 Mike: Dann sollten wir wirklich drüber reden.
+   + Herr Wegener, wie ist das mit der Arbeit in Ihrem Betrieb.
+   + Sind da Ausländer beschäftigt?
+ 4 Vater: Sogar ziemlich viele!
+ 5 Mike: Sie sind doch Lagerverwalter?
+ 6 Vater: Ja.
+ 7 Mike: Woher kommen die Ausländer so?
+ 8 Vater: Aus Jugoslawien und der Türkei.
+ 9 Mike: Keine Deutschen?
+10 Vater: Ein paar Frauen und ein Gabelstaplerfahrer.
+11 Mike: Und arbeiten die Ausländer gut?
+12 Vater: Ja, sonst würd ich sie feuern.
+13 Mike: Sie stellen ein und feuern?
+14 Vater: Im Lager hab ich das Sagen.
+15 Mike: Und sie nehmen keine Deutschen?
+16 Vater: Für die Arbeit?
+17 Karsten: Ist wohl zu schmutzig und zu schlecht bezahlt?
+18 Vater: Sieh mal an! Woher weißt Du das denn, Du Klugscheißer?
+19 Mike: Aber Recht hat der Karsten, oder sehen Sie das anders.
+20 Vater: Na, ja...
+21 Mike: Und "Ihre" Ausländer, die nehmen keinem den Job weg?
+22 Vater: So gesehen nicht. Aber jeder weiß, hier leben 7 Millionen Ausländer.
+   + Und wir haben Millionen Arbeitslose. Das muß doch irgendwie zusammenhängen.
+23 Mike: Arbeitslose Lehrer oder Ingenieure zum Beispiel. Hätten Sie für die Arbeit?
+24 Vater: Was soll denn das. Die sind sich doch zu fein dafür.
+25 Mike: Und denen nehmen die Ausländer die Arbeitsplätze weg?
+   + Oder den arbeitslosen Piloten? Oder den Kumpels in den Gruben?
+26 Karsten: Da arbeiten doch selbst massenhaft Ausländer.
+27 Mike: Und die leiden auch darunter, wenn ein Betrieb zugemacht wird.
+28 Vater: Klingt richtig. Für die Fälle.
+29 Karsten: Was sagt denn euer Betriebsrat zu den Ausländern?
+   + Wenn ihr mehr zahlt, könntet ihr doch Deutsche anheuern.
+30 Vater: So einfach ist das nicht. Wir halten uns ja kaum über Wasser.
+   + Geld für mehr Löhne ist nicht.
+31 Mike: Sehen Sie, Herr Wegener, so einfach ist das nicht.
+32 Vater: Aber irgendjemand muß doch schuld sein, wenns so schiefläuft wie jetzt!
+33 Mike: Genau das ist der Punkt.
+   + Wenns schwierig wird, muß eben ein Sündenbock her.
+34 Vater: Da ist was dran.
+35 Mike: Sitzt eigentlich bei Ihnen in der Chefetage ein Ausländer?
+36 Vater: Bestimmt nicht.
+37 Mike: Und in der Betriebsverwaltung?
+38 Vater: Ich glaube, ein Italiener.
+   + Aber der hat ja auch eine deutsche Frau und Kinder.
+39 Karsten: Aber Du sagst doch selbst immer, "Die Ausländer nehmen uns die Frauen weg!"
+40 Vater: Der ist doch fast 'n Deutscher!
+41 Mike: Aber vorher war der ein Ausländer.
+   + Meinen Sie wirklich, ein Paß kann Menschen in zwei Kategorien teilen?
+42 Vater: So hab ich das noch gar nicht gesehen.
+   + Und ich hab ja auch nicht soviel Zeit, mich damit zu beschäftigen.
+   + Dafür sind doch die Politiker da und auch die Presse.
+43 Karsten: Du fragst doch auch keinen Politiker, wenn es um deine Arbeiter im Betrieb geht.
+44 Mike: Je mehr man übereinander weiß, desto weniger erschreckt einen, was bei anderen anders ist.
+45 Vater: Aber die Türken, das sind doch alles Moslems?
+46 Mike: Mag sein. Aber stören die Sie beim Beten?
+47 Vater: Nee, aber die andere Kultur. Die Frauen mit ihren Kopftüchern!
+   + Und dann hocken die auch immer zu vielen zusammen!
+48 Mike: Haben Sie sich nicht auch manchmal eine große Familie gewünscht?
+   + So wie das früher auch bei uns üblich war? Wo einer dem anderen hilft.
+49 Vater: Ich denke mal darüber nach.
+   + Und Karsten, Du gehst jetzt ab in die Falle.
+   + Es ist spät geworden.
+50 Mike: War keine schlechte Idee, mal über alles zu sprechen, glaub ich.
+51 Vater: Finde ich auch. Aber mit mir gehts eben auch schon mal durch. Und alles wissen kann ich auch nicht immer!
+52 Karsten: Wenn das Mutti gehört hätte.
+53 Vater: Die hab ich übrigens angerufen. Mutter ist morgen auch wieder da.
+54 Karsten: Das ist 'n Knaller.
+   + Danke Vati.
+   + Gute Nacht.
+   + Gute Nacht, Mike.
+   # Ende
+
+## Neu: Kommentare je Tag (Spiel+)
+# Der Vater ist nur an Tag 1 und Tag 2 abends ansprechbar, jeweils vor dem Gespräch.
+# Tag 3 und 4 ist das Wohnzimmer tagsüber leer: nach der Ohrfeige, dann nach dem Brand.
+
+[Vater / Betrachte / Tag 2]
+- Da sitzt er vor den Nachrichten, als wär nichts. Dabei will Mutti morgen weg.
+- Irgendwer muß mit ihm reden. Dann eben ich.
+
+[Sessel / Betrachte / Tag 3]
+- Da saß er gestern abend. Kurz bevor er mir eine gescheuert hat.
+
+[Sessel / Betrachte / Tag 4 / wenn Karsten weiß vom Lager-Computer]
+- Hier sitzt er abends und sagt nichts. Seit das mit dem Computer im Lager ist, noch weniger.
+
+[Sessel / Benutze / Tag 3-4]
+- Da setz ich mich nicht rein. Nicht nach der Backpfeife.
+
+[Fernseher / Benutze / Tag 3]
+- Nee. Das ist seine Kiste. Und auf ihn hab ich gerade überhaupt keinen Bock.
+
+[Fernseher / Benutze / Tag 4]
+- Am Ende bringen sie noch was über den Brand. Das will ich nicht sehen.
+
+## Gegenstände zeigen
+
+[Vater / Gib Broschüre]
+- Vater: Was ist das? Schulkram?
++ Jetzt nicht, Karsten. Gleich kommt das Quiz.
+
+[Vater / Gib Geld]
+- Besser nicht. Sonst fragt er, wo ich das herhab.
+
+## Szenen
+
+# Am Telefon, statt "Keinen Schimmer, wen ich jetzt anrufen könnte." Man hört nur Karsten.
+[Szene tom-anruf / Tag 3-4 / wenn Tom wartet auf den Anruf]
+Karsten: Mal sehen, ob der Tom zu Hause ist.
+Karsten: Hallo, Tom? Hier ist Karsten.
++ Dein Alter ist nicht drangegangen. Glück gehabt.
+Karsten: Mhh...
+Karsten: Ich war beim Becker. Der will dir helfen.
+! tom-angerufen
++ Der ist in den Ferien immer mal wieder in der Schule. Geh einfach hin.
+Karsten: Mhh...
+Karsten: Was heißt hier "trau ich mich nicht"?
++ Der beißt nicht. Der streicht höchstens Wände.
+Karsten: Mhh...
+Karsten: Na also.
++ Halt die Ohren steif!
++ Tschüß!
+
+# Am Ende des Abends mit Mike, nach "Gute Nacht, Mike." (Gespräch 14). Beide Antworten sind richtig.
+[Szene ohrfeige / Tag 4]
+Vater: Karsten. Noch was.
++ Das vorgestern abend. Die Hand ist mir ausgerutscht.
++ Das hätte nicht passieren dürfen.
+? Ist schon gut, Vati.
+! ohrfeige-angenommen
+Vater: Ist es nicht. Aber danke, Junge.
+? Das kann ich nicht einfach vergessen.
+! ohrfeige-offen
+Vater: Sollst Du auch nicht. Ich vergeß es auch nicht.
+--
+Mike: Ich glaub, ich geh dann mal.
+
+## Benutzen mit Dingen
+# Benutze <Gegenstand> mit <Ding>: nur Paare, die auf dem Lösungsweg vorkommen
+# (node tools/reach_give.mjs --things); sonst kommt [Standard 8].
+
+[Fernseher / Benutze Lichtorgel]
+- Quiz mit Discobeleuchtung. Vati würde mich enterben.
+
+[Fernseher / Benutze Batterie]
+- Für die Fernbedienung? Die hat Vater. Immer.
+
+[Sessel / Benutze Sprühdosen]
+- Vaters Thron in Neonpink. Das wärs mir fast wert.
+
+[Sessel / Benutze Broschüre]
+- Hinlegen, wo Vater sie findet? Nee. Wenn, dann sag ichs ihm ins Gesicht.
+
+[Schrank / Benutze Schlüsselanhänger]
+- Neben die Mallorca-Andenken? Der ist aus der Türkei, und er gehört mir.
+
+[Schrank / Benutze Werkzeugkasten]
+- An Vaters Eiche fehlt keine Schraube. Sagt er.
+
+[Telefon / Benutze Geld]
+- Fürs Telefonieren zahlt man bei uns erst, wenn die Rechnung kommt. Dann aber richtig.

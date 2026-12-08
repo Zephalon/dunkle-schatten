@@ -1,0 +1,403 @@
+# Laden (room-08)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Herr Hajem, Figur#3
+
+## Dinge
+
+[Herr Hajem / Betrachte]
+= Das ist Herr Hajem, ein türkischer Ladenbesitzer.
+- Bei ihm kriegt man Sachen, die es sonst nirgends in der Stadt gibt.
+- Er wohnt länger in dieser Stadt als ich. Viel länger.
+
+[Herr Hajem / Benutze]
+# kein eigener Text
+- Herrn Hajem benutzt man nicht. Bei Herrn Hajem kauft man ein.
+
+[Herr Hajem / Nimm]
+# kein eigener Text
+- Der gehört in seinen Laden. Ohne ihn wär hier nichts los.
+
+[Herr Hajem / Sprich mit]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Früchte#64 / Betrachte]
+= Sehen wie Feigen aus.
+- Sind wohl auch welche. Bei uns gibt's die höchstens zu Weihnachten.
+
+[Früchte#64 / Benutze]
+= Ich kann doch Herrn Hajem nicht einfach die Feigen wegfressen!
+- Mundraub ist auch Raub. Sagt jedenfalls der Becker.
+
+[Früchte#64 / Nimm]
+= Ich mag das Zeug nicht.
+- Hab ich's überhaupt schon mal probiert? Hm. Eigentlich nicht.
+
+[Früchte#64 / Sprich mit]
+# kein eigener Text
+
+[Helwa / Betrachte]
+= Das ist ein süßes Zeug aus Sesam, schmeckt unheimlich gut.
+- Hat mir Herr Hajem mal zum Probieren gegeben. Seitdem weiß ich Bescheid.
+
+[Helwa / Benutze]
+= Dazu müßte ich's erst kaufen.
+- Erst kaufen, dann essen. Die Reihenfolge ist Herrn Hajem wichtig.
+
+[Helwa / Nimm]
+= Nee, heute nicht.
+- Morgen vielleicht. Wenn das Taschengeld reicht.
+
+[Helwa / Sprich mit]
+# kein eigener Text
+
+[Regal#66 / Betrachte]
+= Da sind 'ne Menge Nahrungsmittel und so drin aufgestapelt.
+= Olivenöl, Rindfleischdosen und noch massig anderes Zeug.
+- Die Hälfte davon kenn ich nicht mal dem Namen nach.
+
+[Regal#66 / Benutze]
+= Dazu müßte ich's erst kaufen.
+- Selbstbedienung heißt nicht, daß man sich selbst bedient.
+
+[Regal#66 / Nimm]
+= Was soll ich mit dem Regal?
+- Im Jugendzentrum fehlen Regale. Aber nicht dieses.
+
+[Regal#66 / Sprich mit]
+# kein eigener Text
+
+[Regal#67 / Betrachte]
+= Ein Regal mit irgendwelchen Lebensmitteln und anderen Sachen.
+= Tomatenmark, Erbsen, Oliven, Wasserflaschen und so weiter.
+- Oliven aus Griechenland. Im türkischen Laden. Auch nicht schlecht.
+
+[Regal#67 / Benutze]
+= Dazu müßte ich's erst kaufen.
+- Anfassen und nicht kaufen? Das mag kein Ladenbesitzer.
+
+[Regal#67 / Nimm]
+= Ich sehe nichts, was ich gebrauchen könnte.
+- Erbsen jedenfalls nicht. Von Erbsen hab ich erst mal genug.
+
+[Regal#67 / Sprich mit]
+# kein eigener Text
+
+[Früchte#68 / Betrachte]
+= Sehen wie Melonen aus.
+- Sind auch welche. Bei dem Wetter wär so 'ne Melone was Feines.
+
+[Früchte#68 / Benutze]
+= Ich kann doch Herrn Hajem nicht einfach die Melonen wegfressen!
+- Und so 'ne Melone ißt man auch nicht heimlich. Das tropft.
+
+[Früchte#68 / Nimm]
+= Muß jetzt nicht sein.
+- Die schlepp ich nicht durch die halbe Stadt.
+
+[Früchte#68 / Sprich mit]
+# kein eigener Text
+
+[Wimpel / Betrachte]
+= Das ist eine türkische Fahne. Wahrscheinlich als Erinnerung.
+- Vater hat im Wohnzimmer Andenken aus Mallorca. Ist auch nichts anderes.
+
+[Wimpel / Benutze]
+= Wozu?
+- Schwenken? Ich bin doch nicht im Stadion.
+
+[Wimpel / Nimm]
+= Die gehört Herrn Hajem.
+- Und da bleibt sie auch hängen.
+
+[Wimpel / Sprich mit]
+# kein eigener Text
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Karsten: Tach, Herr Hajem!
+ 1 Herr Hajem: Guten Tag, Karsten.
+   + Wie kann ich helfen?
+ 2 Karsten: Haben Sie zufällig Nägel?
+ 3 Herr Hajem: Neegel?
+ 4 Karsten: Na, ja...
+   + Nägel für die Wand.
+   + Mit dem Hammer und so.
+ 5 Herr Hajem: Ah, Nägel.
+   + Ich hab Nägel hier. Aber nur kleine für Bilder und sowas!
+ 6 Karsten: Nee, ich bräuchte schon so richtig große Nägel.
+   + So um die fünfzehn Zentimeter!
+ 7 Herr Hajem: Füünfzeeen?
+   + Was hast Du vor, Karsten?
+ 8 Karsten: Für unser neues Jugendzentrum.
+ 9 Herr Hajem: Ah, ich weiß! Mein Sohn hat erzählt!
+   + Gut, ich kann die Nägel bestellen, für morgen!
+   + Kosten zwölf Mark.
+10 Karsten: Soviel?
+11 Herr Hajem: Sin' große Nägel!
+12 Karsten: Da haben Sie recht.
+   + (Verdammt, wie soll ich denn an das viele Geld herankommen!)
+13 Herr Hajem: Soll ich bestellen?
+14 Karsten: Ja, bitte.
+   + Sobald ich morgen das Geld habe, komme ich hier vorbei!
+15 Herr Hajem: Ist gut, Karsten.
+16 Karsten: Tschüß, Herr Hajem!
+17 Herr Hajem: Tschüß, Karsten.
+   # Ende
+
+[Gespräch 2]
+ 0 Herr Hajem: Guten Tag.
+   + Kann ich Ihnen beim Einkaufen helfen?
+ 1 Figur#3: Kaufen?
+   + Bei Türken hab ich noch nie gekauft. Wenn mir was gefällt, nehm ichs mit.
+   + Verstehste Alter!
+ 2 Herr Hajem: Was wegnehmen?
+   + In meinem Geschäft?
+ 3 Figur#3: Ist schon ein Klasse-Laden.
+   + Richtig geil. Wäre schade, wenn wir hier mal aufräumen müßten.
+ 4 Herr Hajem: Was soll das heißen?
+   + Du willst drohen?
+ 5 Figur#3: Drohen?
+   + Ich?
+   + Nee!
+   + Ich will nur Rabatt für den Schnaps hier.
+   + 100 Prozent.
+   + Und sorg dafür, daß Du bald wieder neuen Raki hast.
+ 6 Herr Hajem: Hör sofort auf.
+   + Wer bei mir kauft, bezahlt. Auch für kaputte Sachen.
+ 7 Figur#3: Bei Türken zahle ich nie. Meine Freunde auch nicht.
+   + Wir sollten dich öfter besuchen. Vielleicht wirst Du dann netter.
+ 8 Karsten: Heh, Frank, was soll der Scheiß? Bist Du verrückt geworden?
+   + Laß doch die Flaschen ganz.
+ 9 Figur#3: Du hier?
+   + Halt dich da raus!
+   + Sind doch nur Kanaken!
+10 Karsten: Da triffst Du's aber haarscharf.
+   + "Kanake" heißt "Mensch".
+   + Der Begriff stammt von Hawai, weißte? Südsee, Macker!
+   + Palmen!
+   + Aber so was geht wohl nicht in deine Birne.
+11 Figur#3: Nöl nich' rum.
+   + Die haben hier eben nichts zu suchen.
+12 Karsten: Und was suchst Du hier?
+   + Mensch, Du stinkst ja auch schon wieder nach Alkohol.
+   + Hätt ich mir denken können, wie Du rumlaberst. Hau bloß ab!
+13 Figur#3: Mann bist Du ätzend.
+   + Du trinkst wohl immer noch Kakao.
+   + Ich mach mich vom Acker.
+   + Und Du hast nichts gesehen, sonst wirds verdammt heavy für dich!
+14 Herr Hajem: Das ist ein Verbrecher!
+   + Macht alles kaputt und droht. Kennst Du den Verrückten?
+   # Auswahl 15, 16, 17
+15 ? Nee, ich bin gerade erst gekommen.
+   # weiter bei 18
+16 ? Vielleicht. Ich weiß nicht so genau.
+   # weiter bei 22
+17 ? Leider ja. Ist aber nicht mein Freund!
+   # weiter bei 45
+18 Herr Hajem: Du mußt das doch gesehen haben?
+   + Willst mich verschaukeln?
+   + Warum deckst Du den?
+19 Karsten: Ich deck den doch gar nicht.
+   + Ich hab nichts gesehen, ehrlich! Ich will nur die Nägel abholen.
+20 Herr Hajem: Und ich geb dir die Nägel nicht. Kauf woanders oder erinnere dich.
+   + Und jetzt raus!
+21 Karsten: Ich geh ja schon!
+   # Ende
+22 Herr Hajem: Was soll das heißen?
+   + Du hast mit dem Verrückten gesprochen!
+23 Karsten: Ja, aber vielleicht hab ich mich ja auch geirrt.
+24 Herr Hajem: Erzähl mir nix.
+   + Du bist jung. Du hast gute Augen. Und der hat auch mit dir gesprochen.
+25 Karsten: Man muß sich aber auch nicht in alles einmischen.
+26 Herr Hajem: Ahh?
+   + Muß man nicht?
+   + Hast Du etwa Angst?
+27 Karsten: Nein!
+   + Doch!
+   + Ach, ich weiß nicht.
+   + Tut mir leid.
+   + Ist ein ganz mieser Typ aus meiner Klasse. Zieht mit Rechtsradikalen rum.
+   + Und trinkt. Der hat immer Streß mit seinen Alten.
+28 Herr Hajem: Glaubst Du, er kommt wieder?
+29 Karsten: Nein.
+   + Der hat jetzt mächtig Schiß. Stark ist der nur mit anderen.
+   + Wollen Sie ihn anzeigen?
+30 Herr Hajem: Vielleicht hat der soviel Angst, daß er nicht wiederkommt.
+   + Ich zeig ihn nicht an, nicht diesmal, aber...
+31 Karsten: Das nächste Mal?
+32 Herr Hajem: Hier sind deine Nägel.
+33 Karsten: Danke.
+   + Im Jugendzentrum warten schon alle drauf.
+34 Herr Hajem: Können meine Söhne da auch kommen?
+35 Karsten: Warum nicht?
+   + Da kann jeder kommen. Und mithelfen kann auch jeder.
+36 Herr Hajem: Sind die Nägel so richtig?
+37 Karsten: Danke.
+   + Ich glaube schon.
+   + Sonst bring ich sie gleich wieder zurück.
+38 Herr Hajem: Gut.
+   + Siehst Du den Verrückten manchmal?
+39 Karsten: Kann sein. Wieso?
+40 Herr Hajem: Sag ihm, ich zeige ihn heute nicht an. Aber wenn er nochmal Stunk macht, gehe ich zur Polizei.
+41 Karsten: Okay!
+   + Vielleicht hilfts wirklich. Find ich riesig von Ihnen.
+   + Tut mir wirklich leid, was passiert ist.
+   + Hier, Ihr Geld.
+42 Herr Hajem: Danke.
+   + Hier, acht Mark zurück.
+43 Karsten: Danke. Bis neulich.
+44 Herr Hajem: Tschüß Karsten!
+   + Und komm ruhig mal wieder hier vorbei.
+   # Ende
+45 Herr Hajem: Und was ist das für ein Typ?
+46 Karsten: Einer aus meiner Klasse. Ziemlich mies. Läuft mit Rechtsradikalen rum. Und trinkt immer.
+   + Der hat Streß mit seinen Alten.
+47 Herr Hajem: Glaubst Du, der kommt wieder?
+48 Karsten: Nein.
+   + Der hat jetzt mächtig Schiß. Wollen Sie ihn nun anzeigen?
+49 Herr Hajem: Vielleicht hat der soviel Angst, daß er nicht mehr wiederkommt.
+   + Ich zeig ihn nicht an, nicht diesmal, aber...
+50 Karsten: Ich werds ihm ausrichten!
+   + Find ich riesig von Ihnen. Tut mir wirklich leid, was passiert ist.
+51 Herr Hajem: Hier deine Nägel, Karsten.
+52 Karsten: Hier, Ihr Geld.
+53 Herr Hajem: Ich schenke dir die Nägel, brauchst nicht zu zahlen.
+   + Ich finde, das Zentrum ist eine gute Idee von euch.
+54 Karsten: Vielen Dank!
+   + Find ich echt super von Ihnen.
+   + Tschau!
+55 Herr Hajem: Tschüß Karsten.
+   + Und komm ruhig mal wieder bei mir vorbei.
+56 Karsten: Mach ich gerne, Herr Hajem!
+   # Ende
+
+[Gespräch 3]
+ 0 Herr Hajem: Wieder da, Karsten?
+   + Jetzt was gesehen?
+ 1 Karsten: Ja.
+   + Sie haben ja Recht.
+   + Aber der ist aus meiner Klasse.
+ 2 Herr Hajem: Ist das ein Freund von dir?
+ 3 Karsten: Nein!
+   + Im Gegenteil.
+   + Ist ein ziemlich mieser Typ. Zieht auch ständig mit Rechtsradikalen rum und säuft.
+   + Hat Streß mit seinen Alten.
+ 4 Herr Hajem: Ahh, und Du hast Angst?
+   + Schaust weg, weil Du Angst hast, ja?
+   + Ich kann das verstehen.
+ 5 Karsten: Stimmt.
+   + Aber richtig ist es nicht.
+   + Tut mir leid.
+ 6 Herr Hajem: Hauptsache, Du bist ehrlich zu mir. Ist ja nicht viel passiert vorhin.
+   + Hier sind deine Nägel!
+ 7 Karsten: Danke.
+   + Im Jugendzentrum warten schon alle drauf.
+ 8 Herr Hajem: Können meine Söhne da auch kommen?
+ 9 Karsten: Warum nicht?
+   + Da kann jeder kommen. Und mithelfen kann auch jeder.
+10 Herr Hajem: Sind die Nägel so richtig?
+11 Karsten: Danke.
+   + Ich glaube schon. Sonst bring ich sie gleich zurück.
+12 Herr Hajem: Gut.
+   + Siehst Du den Verrückten manchmal?
+13 Karsten: Kann sein. Wieso?
+14 Herr Hajem: Sag ihm, ich zeige ihn heute nicht an.
+   + Aber wenn er nochmal Stunk macht, gehe ich zur Polizei.
+15 Karsten: Okay, vielleicht hilfts wirklich.
+   + Hier, ihr Geld.
+16 Herr Hajem: Hier, acht Mark zurück.
+17 Karsten: Danke.
+   + Bis neulich.
+18 Herr Hajem: Wiedersehen Karsten.
+   # Ende
+
+[Gespräch 6]
+ 0 Karsten: Guten Tag, Herr Hajem!
+   + Ich brauch ein paar türkische Süßigkeiten. Ich kenne mich aber damit nicht aus.
+ 1 Herr Hajem: Macht gar nichts, Karsten.
+   + Ich helfe gerne. Sind die für dich?
+ 2 Karsten: Nein, für Sefa, den Libero. Der liegt im Krankenhaus.
+ 3 Herr Hajem: Das ist eine böse Geschichte. Hoffentlich kommt Sefa durch.
+ 4 Karsten: Das müssen Verrückte gewesen sein.
+ 5 Herr Hajem: Viele Verrückte heute.
+   + Als ich nach Deutschland gekommen bin, hatten wir nie Angst.
+   # neue Auswahl
+   ? Warum sind Sie damals hergekommen?
+   ! hajem-geschichte
+   Herr Hajem: Wegen Arbeit. Zu Hause, bei Trabzon, gab es keine.
+   + Zwei Jahre, haben wir gesagt. Geld sparen, dann zurück.
+   Karsten: Und dann?
+   Herr Hajem: Dann kamen die Kinder. Dann der Laden. So gehen dreißig Jahre.
+   ? Wollten Sie mal zurück?
+   Herr Hajem: Jedes Jahr. Jedes Jahr sag ich: nächstes Jahr.
+   + Aber meine Söhne kennen die Türkei nur vom Urlaub.
+   + Und wer bestellt dir dann Nägel, Karsten?
+   Karsten: Stimmt auch wieder.
+   ?> Nie Angst?
+ 6 Karsten: Wann war das?
+ 7 Herr Hajem: Das war Anfang der 60er Jahre.
+   + Ich und meine Frau. Die Söhne sind dann hier in Deutschland geboren.
+ 8 Karsten: Ich weiß.
+   + Ein Freund hat neulich einen von denen ziemlich angerempelt.
+ 9 Herr Hajem: Hakan hat sich entschuldigt.
+   + Dein Freund hat nicht verstanden, was er gesagt hat.
+   # neue Auswahl
+   ? Wie gehts Hakan denn jetzt?
+   ! hakan-gefragt
+   ~ wenn Jörg war nicht bei Hakan
+   Herr Hajem: Weh tut ihm nichts mehr.
+   + Aber er fragt mich: Vater, ich hab doch Entschuldigung gesagt. Was hab ich falsch gemacht?
+   + Was soll ich da sagen, Karsten?
+   Karsten: Nichts hat er falsch gemacht. Gar nichts.
+   # Nebenstrang Jörg und Hakan
+   ? Wie gehts Hakan denn jetzt?
+   ! hakan-gefragt
+   ~ wenn Jörg war bei Hakan
+   Herr Hajem: Besser. Dein Freund war gestern hier.
+   + Stand in der Tür, ganz rot, und sagt "Özürdilerim". Ganz falsch gesagt.
+   + Hakan hat so gelacht. Dann haben sie über Fußball geredet.
+   Karsten: Der Jörg? Rot?
+   Herr Hajem: Wie Tomate. Guter Junge. Nur schnell mit der Hand.
+   ?> Das war bestimmt keine Absicht.
+10 Karsten: Der Jörg ist ziemlich spontan. Auch anderen gegenüber.
+11 Herr Hajem: Ist gut jetzt.
+   + Auch Hakan hätte besser aufpassen sollen, als er aus meinem Geschäft gelaufen ist.
+   + Hast Du den Besoffenen wieder gesehen?
+12 Karsten: Noch nicht.
+13 Herr Hajem: Kommt nicht oft vor, so was, bei deutschen Kunden.
+14 Karsten: Kaufen viele Deutsche hier?
+15 Herr Hajem: Klar.
+   + Kaufen Spezialitäten, die es nur bei mir gibt.
+16 Karsten: Eigentlich komisch, daß man solche Sachen haben will, aber nicht die Menschen, die sie herstellen.
+17 Herr Hajem: Viele haben vielleicht nur Angst vor dem Fremden.
+   + Bei uns mögen wir die Griechen nicht. Aber alle essen hier Oliven aus Griechenland - auch wir.
+18 Karsten: Mhh...
+19 Herr Hajem: Hier hab ich "Lokum"!
+   + Das ist "Türkischer Honig"!
+   + Den kannst Du für Sefa kaufen. Den essen die meisten Türken sehr gerne.
+20 Karsten: Danke, Herr Hajem.
+   + Was kostet das?
+21 Herr Hajem: Ich schenke ihn dir für Sefa.
+22 Karsten: Danke, Herr Hajem.
+   + Aber das ist ein Geschenk und dafür möchte ich auch bezahlen.
+23 Herr Hajem: So?
+   + Ich verstehe, Karsten.
+   + Da hast Du recht.
+   + Das macht vier Mark.
+24 Karsten: Bitte sehr, Herr Hajem.
+25 Herr Hajem: Danke, Karsten.
+26 Karsten: Tschau, Herr Hajem.
+27 Herr Hajem: Tschüß, Karsten.
+   # Ende
+
+## Gegenstände zeigen
+
+[Herr Hajem / Gib Broschüre]
+- Herr Hajem: Das habt ihr in der Schule? Gut.
++ Über uns steht viel in der Zeitung. Mit uns reden ist besser.
+
+[Herr Hajem / Gib Geld]
+- Erst sagen, was ich will. Dann bezahlen.

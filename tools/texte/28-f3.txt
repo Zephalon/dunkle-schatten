@@ -1,0 +1,30 @@
+# F3 (room-28)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Figur#2, Figur#3
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Figur#2: Also Leute.
+ 1 Figur#2: Ich hab euch was zu sagen.
+ 2 Figur#2: Der Karsten hier hat gerade eine Riesensache gedeichselt.
+ 3 Karsten: * Umpfh! *
+ 4 Figur#2: Diese Brüllaffen hier, die ihre Mäuler so weit aufreißen, wollten nämlich einen kleinen Beitrag zu dieser Fete leisten!
+ 5 Figur#2: Mit diesem Glas Buttersäure hier!
+ 6 Figur#3: Was?
+ 7 Figur#6: Karsten, gut gemacht!
+ 8 Figur#7: Jetzt wirds ernst!
+ 9 Figur#8: Die sollen das Zeug jetzt saufen!
+10 Figur#9: No Future für Faschos und Randalinskis!
+11 Figur#2: Seid ruhig Leute!
+12 Figur#2: Nur einen Moment.
+13 Figur#2: Dafür hat der Karsten das nicht getan. Und dafür habt ihr nicht die ganze Zeit geschuftet.
+14 Figur#3: Cool bleiben, Leute.
+15 Figur#3: So gehts nicht.
+16 Figur#3: Keine Randale, kein Terror.
+17 Figur#2: Macht doch nicht denselben Scheiß wie diese Spinner.
+18 Figur#2: Habt ihr doch gar nicht nötig.
+19 Figur#2: Und ihr Idioten da unten seid jetzt ganz friedlich!
+20 Figur#2: Sonst fliegt ihr nämlich sofort raus!
+   # Ende

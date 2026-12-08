@@ -1,0 +1,294 @@
+# Jörg (room-06)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Jörg
+
+## Dinge
+
+[Jörg / Betrachte]
+= Jörg eben.
+- Mein bester Kumpel. Auch wenn er manchmal schneller ist als sein Kopf.
+
+[Jörg / Benutze]
+# kein eigener Text
+- Jörg läßt sich nicht benutzen. Der macht sowieso, was er will.
+
+[Jörg / Nimm]
+# kein eigener Text
+- Tragen? Der wiegt mehr als ich. Behauptet er jedenfalls.
+
+[Jörg / Sprich mit]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Stereoanlage / Betrachte]
+= Jörgs ganzer Stolz.
+- Die Boxen sind größer als mein Schrank. Fast.
+- Wenn der aufdreht, wackelt im ganzen Haus das Geschirr.
+
+[Stereoanlage / Benutze]
+# kein eigener Text
+- Finger weg. Das ist Jörgs Heiligtum.
+- Und was der so hört, will ich gar nicht anmachen.
+
+[Stereoanlage / Nimm]
+= Ich beklau doch keine Kumpels!
+- Und Jörgs Anlage schon gar nicht. Das überleb ich nicht.
+
+[Stereoanlage / Sprich mit]
+# kein eigener Text
+- Leiser gehts bei dir wohl nicht, was?
+
+[Poster / Betrachte]
+= Irgendeine von Jörgs wahnsinnigen Speed-Gore-Hardcore-Splatter-Bands!
+- Je mehr Totenköpfe, desto besser. Findet Jörg.
+- Meine Musik ist das nicht. Aber das sag ich ihm nicht.
+
+[Poster / Benutze]
+# kein eigener Text
+- Ein Poster kann man angucken. Mehr gibt das nicht her.
+
+[Poster / Nimm]
+= Ich beklau doch keine Kumpels!
+- Und das Ding will ich nicht mal geschenkt.
+
+[Poster / Sprich mit]
+# kein eigener Text
+- Guckt nicht so böse. Ich hab euch nichts getan.
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Karsten: Mensch, ich glaubs nicht. Dich gibts ja tatsächlich noch.
+   + Hat deine Mutter dich wegen der Pickel nicht rausgelassen?
+ 1 Jörg: Laß den Scheiß. Sollte so 'ne Art von Trainigscamp in Sachen Erziehung sein:
+   + "Sei lieb zu deinem Nächsten, auch wenn er dich dumm anpupt."
+ 2 Karsten: Was war denn los?
+ 3 Jörg: Ich will gerade rein in den kleinen türkischen Laden...
+   + Rempelt mich doch so 'ne Minusnummer an und macht auch noch die Klappe auf.
+ 4 Karsten: Was hat er denn zu dir gesagt?
+ 5 Jörg: Weiß ich doch nicht!
+   + War irgendso 'n Kauderwelsch. Klang wie so "Özürdilerim". Muß irgend'ne Sauerei sein.
+ 6 Karsten: Du bist 'n Ochse. Und dann?
+ 7 Jörg: Dann hab ich ihm eine getitscht.
+   + Der hat gleich losgeheult.
+ 8 Karsten: Und Du?
+ 9 Jörg: Ich wollte türmen, aber der Alte aus dem Laden hat mich gekriegt!
+10 Karsten: Haste nie gehört, wenn der Mehmed beim Fußball "Özürdilerim" sagt?
+11 Jörg: Nee!
+12 Karsten: Das heißt "Entschuldige"...
+13 Jörg: Echt?
+14 Karsten: Der entschuldigt sich, und Du haust ihm dann voll eine vor 'n Koffer!
+15 Jörg: Stimmt das?
+   + Mensch, dann war das ja wirklich Bockmist.
+   + Jetzt steh ich aber blöd da! Hätt ich das bloß vorher gewußt!
+16 Karsten: Typisch!
+17 Jörg: Was heißt hier "typisch"?
+   # Auswahl 18, 19, 20
+18 ? Zuerst schießen, dann fragen.
+   # weiter bei 21
+19 ? Du und die Ausländer!
+   # weiter bei 27
+20 ? Jetzt tu nicht so entsetzt!
+   # weiter bei 33
+   # Nebenstrang Jörg und Hakan
+   ? Hast Du dich wenigstens entschuldigt?
+   ! joerg-hakan
+   Jörg: Bei dem Kleinen? Wann denn? Ich hatte Hausarrest.
+   Karsten: Der ist jetzt vorbei. Und der Laden ist um die Ecke.
+   Jörg: Und was sag ich da? Ich kann kein Türkisch.
+   Karsten: "Özürdilerim". Das kannst Du ja jetzt.
+   Jörg: Sehr witzig.
+   + Mal sehen.
+21 Jörg: Du weißt, daß ich immer spontan reagiere.
+22 Karsten: Spontan?
+   + Deine Sicherungen sind zu schwach Mann, tu was dran!
+23 Jörg: Yoga vielleicht?
+24 Karsten: Quatsch!
+   + Bleib einfach cooler.
+25 Jörg: Biggi sagt auch immer, daß ich mal richtig Ärger kriegen werde.
+26 Karsten: Bestimmt nicht mit dem Hajem!
+   # weiter bei 39
+27 Jörg: Hey, was soll das denn heißen? Da mach ich keinen Unterschied.
+28 Karsten: Weil dir egal ist, mit wem Du Zoff hast!
+29 Jörg: Na, sag ich doch.
+30 Karsten: Aber so 'n Türke hat null Chance, dir irgendetwas zu erklären.
+31 Jörg: Ja, ja...
+32 Karsten: Sei froh, daß es der Sohn vom Hajem gewesen ist, Mann.
+   # weiter bei 39
+33 Jörg: Wie meinst Du das?
+34 Karsten: Du tust ja so, als sei dir was Schlimmes passiert.
+35 Jörg: Stehst Du gern wie 'n Esel da?
+36 Karsten: Nee, aber eine ohne Grund aufs Gesicht zu bekommen, ist ja wohl noch härter.
+37 Jörg: Stimmt.
+38 Karsten: Und dann ausgerechnet den Sohn vom alten Hajem!
+39 Jörg: Kennst Du den denn so gut?
+40 Karsten: Ich hab vorhin 'ne Action erlebt, da war der Hajem total cool drauf.
+   + Der Frank war ziemlich angetörnt und hat Terror im Laden gemacht.
+41 Jörg: Der ist auch fertig, der Typ!
+   + Hängt meist allein rum. Hat aber echt geile CDs.
+42 Karsten: Triffste den öfters?
+43 Jörg: Ja, aber nur wegen der Musik! Der ist doch 'n richtiger Exot.
+44 Karsten: Wollte ja nur wissen, ob man mit dem noch reden kann.
+45 Jörg: Geht so.
+   + Wenn der nicht gerade gefrustet ist. Oder breit. Oder mit seinen Kumpels rumzieht.
+46 Karsten: Noch was anderes...
+   + Die Biggi könnte doch eigentlich mit ihrer Band bei der Fete in der Fabrik loslegen.
+47 Jörg: Ich kann sie ja mal fragen. Könnte klappen. Gib der 'n Mikro und die fetzt voll los.
+48 Karsten: Das wär gut.
+   + Ich mach mal wieder den Flattermann.
+49 Jörg: Okay, wir sehn uns.
+50 Karsten: Aber sicher.
+   # Ende
+
+[Gespräch 1]
+ 0 Karsten: Hi, Alter!
+ 1 Jörg: Hi, Karsten!
+   + Hey, was is'n los?
+   + Du siehst gar nicht gut aus!
+ 2 Karsten: Erzähl ich dir nachher.
+ 3 Jörg: Okay!
+   + Stell dir vor, wozu meine nervige Schwester gut ist!
+ 4 Karsten: Na?
+ 5 Jörg: Ich hab endlich 'ne Lehrstelle!
+ 6 Karsten: Wie das?
+ 7 Jörg: Schwesterlein hat nämlich seit kurzem einen Freund.
+ 8 Karsten: Na und?
+ 9 Jörg: Der Freund heißt Mike und ist 'n Streetworker.
+   # Auswahl 10, 11, 12
+10 ? Schafft der bei der Stadt oder was?
+   # weiter bei 13, einmalig
+11 ? Und was, bitte, is'n "Streetworker"?
+   # weiter bei 14, einmalig
+12 ? Ist das so 'ne Art Straßenarbeiter?
+   # weiter bei 15, einmalig
+13 Jörg: Ja, beim Jugendamt.
+   + Streetworker ist so was wie 'n Betreuer für Jugendliche.
+   # weiter bei 16
+14 Jörg: Der arbeitet fürs Jugendamt und kümmert sich um Jugendliche.
+   # weiter bei 16
+15 Jörg: Quatsch!
+   # weiter bei 14
+16 Karsten: Und der hat dir die Lehre besorgt?
+17 Jörg: Genau.
+   + Und zwar beim Strubick seiner Autowerkstatt.
+18 Karsten: Gar nicht schlecht.
+19 Jörg: Jetzt sag mal, was mit dir los is', Mann!
+20 Karsten: Kennst Du den Erer von unserm Kickerverein?
+21 Jörg: Den Libero?
+22 Karsten: Genau.
+   + Der liegt im Krankenhaus.
+23 Jörg: Was hat er denn?
+24 Karsten: Gestern haben so 'n paar Idioten in der Bogenstraße...
+25 Jörg: Bogenstraße?
+26 Karsten: Ja, da wohnt er.
+   + Die Verrückten haben das Haus von Erers gestern angezündet!
+27 Jörg: Eh?
+28 Karsten: Der Sefa wäre fast dabei draufgegangen.
+29 Jörg: Ach Du große Scheiße.
+30 Karsten: Gibt einem irgendwie zu denken.
+31 Jörg: Das is' wohl wahr.
+   + Ich mach zwar manchmal Witze über Türken, aber sowas...
+32 Karsten: Na ja, lassen wirs mal...
+33 Jörg: Der wird doch durchkommen?
+34 Karsten: Glaub ich schon.
+   + Ich hab aber auch noch Trouble mit meinem Alten.
+   + Mutter is' abgehauen.
+35 Jörg: Dreck!
+   + Is' nicht so dein Tag, was?
+36 Karsten: Nee, weniger.
+37 Jörg: Hey, red doch mal mit dem Mike über die Sache.
+38 Karsten: Wie komm ich denn an den ran?
+39 Jörg: Der is' heut mittag bestimmt im Monopol!
+40 Karsten: Ich werde mal sehen.
+41 Jörg: Übrigens, ich hab noch 'ne geile CD ausgeliehen.
+   + Willste mal reinhören?
+42 Karsten: Was isses denn?
+43 Jörg: So 'n komisches Teil vom Stauf.
+   + "Froidenfoier" heißt die Band und die fetzen ziemlich heftig einen ab!
+   # Auswahl 44, 45, 46
+44 ? Das ist aber 'n blöder Name.
+   # weiter bei 47
+45 ? Na, da bin ich aber gespannt!
+   # weiter bei 51
+46 ? Ich muß aber dringend fort!
+   # weiter bei 49
+47 Jörg: Ja, is' auch irgendwie nicht richtig geschrieben.
+48 Karsten: Klingt halt ungewöhnlicher!
+   # weiter bei 51
+49 Jörg: Sei kein Frosch!
+   + Dauert ja nicht lang.
+50 Karsten: Na gut, was solls!
+51 Jörg: Schaltest Du mal an?
+52 Karsten: Fetter Sound!
+53 Jörg: Hätte ich dem Stauf auch nicht zugetraut!
+54 Karsten: Da hat der sich echt mal wieder was Geiles zugelegt.
+   + Sag mal, singen die Deutsch?
+55 Jörg: Na klar.
+56 Karsten: Der Sänger grunzt ja echt wie 'n abgestochenes Schwein.
+   + Da versteht man kein Wort.
+57 Jörg: Scheißegal, Hauptsache, geht voll ab!
+58 Karsten: Kann ich mal die Hülle sehn?
+59 Jörg: Aber klar doch!
+60 Karsten: Danke.
+61 Jörg: Na?
+62 Karsten: "Froidenfoier" - "Knüppelhart!"?
+   + Echt ein doofer Name und 'n blöder Titel irgendwie.
+   + * Blätter! *
+   + Scheiße, was is'n das?
+63 Jörg: Was denn?
+64 Karsten: Haste mal die Texte gelesen?
+65 Jörg: Nö!
+66 Karsten: "Ali, laß dich doch einsalzen! Mustafa, verpiss dich schnell!"
+   + "Wir wer'n euch die Knochen falzen! Heute gehts euch schon ans Fell!"
+   + Mann, ist das übel!
+   + "Warum klaut ihr uns die Arbeit? Warum könnt ihr nicht verstehn?"
+   + "Ihr habt hier nichts mehr zu suchen! Solltet gleich nach Hause gehn!"
+   + Was is' das für 'n Dreck, Mann?
+67 Jörg: Äh, tut mir leid.
+   + Ich hab das echt nicht...
+68 Karsten: Der Stauf is' voll der Prolo!
+   + Das ist total krankes Zeug.
+69 Jörg: Reg dich doch nicht so auf!
+70 Karsten: Kapierst Du eigentlich nicht?
+   + Solange Leute solche Lieder singen, brennen bei uns die Häuser ab!
+71 Jörg: Reg dich ab, Karsten!
+   # Auswahl 72, 73, 74
+72 ? Nee, ich geh am besten gleich.
+   # weiter bei 75
+73 ? Schmeiß bloß diese Idioten-CD weg!
+   # weiter bei 77
+74 ? So 'ne geile Mucke und so Scheißtexte!
+   # weiter bei 81
+   ? Woher hat der Stauf so was überhaupt?
+   Jörg: Im Laden kriegst Du die nicht. Die hat er von seinen Kumpels.
+   + Die geht bei denen von Hand zu Hand. Und er verleiht sie weiter, an Leute wie mich.
+   Karsten: Und Leute wie Du finden den Sound geil.
+   Jörg: Ja, Mann. Genau so läuft das wohl.
+75 Jörg: Laß den Mist, Karsten.
+   + Ich find den Text ja auch total krank, Mensch.
+   + Ich werd dem Stauf die CD morgen um die Ohren hauen!
+   + Und ich hör mir die auch nicht mehr an...
+76 Karsten: Is' auch echt besser so.
+   + Schon komisch, daß Typen, die so scharfe Musik machen, dann so abgedreht sind, was?
+   # weiter bei 85
+77 Jörg: Das kann ich nicht bringen, die gehört doch dem Stauf!
+78 Karsten: Okay, hast ja Recht.
+79 Jörg: Ich schlag sie ihm morgen aber um seine Ohren, klar?
+80 Karsten: Tu das nur!
+   # weiter bei 85
+81 Jörg: Versteh ich auch nicht.
+82 Karsten: Die müssen echt krank sein.
+83 Jörg: Ja, ich werd die CD morgen gleich wieder zurückgeben.
+84 Karsten: Das wär vielleicht gar nicht schlecht.
+85 Jörg: Du, Karsten, ich muß gleich los und mich mit Mike treffen.
+86 Karsten: Ich hab auch noch was vor.
+87 Jörg: Dann bis bald, was?
+88 Karsten: Bis bald.
+89 Jörg: Hey, alles klar?
+90 Karsten: Alles klar, Jörg.
+   + Ich wünsch dir alles Gute mit der Lehrstelle.
+91 Jörg: Danke.
+   + Dann machs gut!
+92 Karsten: Machs auch gut!
+   # Ende

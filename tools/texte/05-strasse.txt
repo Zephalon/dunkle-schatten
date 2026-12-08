@@ -1,0 +1,252 @@
+# Straße (room-05)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Figur#2, Klingel#3, Klingel#4
+
+## Dinge
+
+[Klingel#100 / Betrachte]
+# kein eigener Text
+- Jörgs Klingel. Die find ich im Dunkeln.
+- Meistens macht Frau Tauber auf. Streng, aber nett.
+
+[Klingel#100 / Benutze]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Klingel#100 / Nimm]
+# kein eigener Text
+- Klingeln klaut man nicht. Man drückt drauf.
+
+[Klingel#100 / Sprich mit]
+# kein eigener Text
+
+[Klingel#64 / Betrachte]
+= Keine Ahnung, wer hier eigentlich wohnt.
+- Jörg weiß es bestimmt. Der wohnt ja nebenan.
+
+[Klingel#64 / Benutze]
+= Ich klingle doch nicht bei fremden Leuten rum!
+- Klingelstreiche? Aus dem Alter bin ich raus. Seit ungefähr einem Jahr.
+
+[Klingel#64 / Nimm]
+# kein eigener Text
+- Ich schraub doch keine fremden Klingeln ab.
+
+[Klingel#64 / Sprich mit]
+# kein eigener Text
+
+[Auto / Betrachte]
+= Toller Flitzer!
+- Sowas steht bei uns nicht vor der Tür. Unseres muß ich höchstens waschen.
+- Noch ein Jahr bis zur Lehre. Und dann noch ewig bis zum Führerschein.
+
+[Auto / Benutze]
+= Ich hab noch keinen Führerschein, Mensch.
+- Und den Schlüssel hab ich auch nicht. Zum Glück für das Auto.
+
+[Auto / Nimm]
+= Ich bin kein Autodieb.
+- Und in die Tasche paßt es auch nicht.
+
+[Auto / Sprich mit]
+# kein eigener Text
+- Nimmst Du mich mal mit? Ich sag auch keinem was.
+
+## Einzeltexte
+
+[Text 2]
+= Da ist keiner da.
+= Ich habs doch schon ein paarmal probiert!
+
+[Text 5]
+= Ich will Frau Tauber nicht auf die Nerven gehn!
+
+[Text 8]
+= Nee, ich will Frau Tauber lieber nicht wütend machen!
+
+[Text 9]
+= Jörg ist beim Knechten und nicht zu Hause im Zimmer!
+
+[Text 10]
+= Jörg ist auf Maloche und nicht zu Hause!
+
+[Text 11]
+= Ich sagte doch schon: Jörg ist nicht zu Hause!
+
+[Text 12]
+= Um die Zeit kann ich bei Jörg doch nicht auflaufen!
+
+[Text 13]
+= Ich hab schon mal gesagt, daß es zu spät ist, Jörg zu besuchen!
+
+[Text 16]
+= Hat Jörg vorhin nicht gesagt, daß er gleich zu diesem Mike will?
+
+[Text 18]
+= Jörg ist bei Mike! Ist das jetzt klar?
+
+[Text 20]
+= Ich sollte lieber mal fix ins Jugendzentrum wetzen!
+
+## Gespräche
+
+[Gespräch 0]
+0 Karsten: Mal sehen, ob einer da ist.
+1 Klingel#4: * Ring! *
+2 Karsten: Anscheinend nicht.
+3 Klingel#4: * Ring! *
+4 Karsten: Da hab ich wohl Pech gehabt.
+  # Ende
+
+[Gespräch 1]
+0 Karsten: Vielleicht ist jetzt jemand zu Hause, was?
+1 Klingel#4: * Ring! *
+2 Karsten: Scheinbar immer noch nicht.
+3 Klingel#4: * Ring! *
+4 Karsten: Vergessen wirs!
+  # Ende
+
+[Gespräch 3]
+0 Karsten: Mal sehen, ob Jörg da ist.
+1 Klingel#4: * Ring! *
+2 Klingel#3: Ach, Du bists, Karsten.
+3 Karsten: Tagchen, Frau Tauber.
+4 Klingel#3: Jörg ist zur Zeit nicht zu Hause. Soll ich ihm was von dir ausrichten?
+5 Karsten: Nein, war nichts Wichtiges.
+6 Klingel#3: Dann machs gut, Karsten.
+7 Karsten: Auf Wiedersehen, Frau Tauber.
+  # Ende
+
+[Gespräch 4]
+0 Karsten: Vielleicht ist Jörg jetzt da.
+1 Klingel#4: * Ring! *
+2 Klingel#3: Hallo, Karsten.
+3 Karsten: Tagchen, Frau Tauber.
+4 Klingel#3: Der Jörg ist immer noch nicht da.
+5 Karsten: Schade.
+6 Klingel#3: Pech gehabt, Karsten.
+7 Karsten: Danke auf jeden Fall.
+  + Auf Wiedersehen, Frau Tauber.
+  # Ende
+
+[Gespräch 6]
+0 Klingel#4: * Ring! *
+1 Klingel#3: Guten Tag, Karsten.
+2 Karsten: Guten Tag, Frau Tauber.
+  + Ist Jörg zufällig da?
+3 Klingel#3: Ja, aber der hat Hausarrest und ist jetzt nicht zu sprechen.
+4 Karsten: Dicke Luft?
+5 Klingel#3: Jawohl, der Jörg hat uns gestern unheimlich geärgert!
+6 Karsten: Dann verziehe ich mich lieber! Auf Wiedersehen, Frau Tauber.
+7 Klingel#3: Auf Wiedersehen, Karsten.
+8 Karsten: Ich merk schon, das ist nicht mein Tag.
+  + Jetzt ist auch noch der Jörg geblockt.
+  + Hätte vielleicht 'ne Idee gehabt, wie ich an die Nägel komme.
+  # Ende
+
+[Gespräch 7]
+0 Klingel#4: * Ring! *
+1 Klingel#3: Du schon wieder?
+2 Karsten: Sorry, Frau Tauber. Hausarrest vorbei?
+3 Klingel#3: Nein, und das wird sich bis morgen auch nicht ändern!
+4 Karsten: So schlimm?
+5 Klingel#3: Das kann Jörg dir morgen ja erzählen.
+6 Karsten: Dann gehe ich mal wieder. Auf Wiedersehen, Frau Tauber.
+7 Klingel#3: Auf Wiedersehen, Karsten.
+  # Ende
+
+[Gespräch 14]
+ 0 Karsten: Kann ich Ihnen helfen?
+ 1 Figur#2: Das wäre toll. Ich suche nämlich meinen Haustürschlüssel. Muß ihn verloren haben.
+ 2 Karsten: Und wo?
+ 3 Figur#2: Wenn ich das wüßte.
+   + Ich kurve schon die ganze Zeit hier rum.
+   # Auswahl 4, 5, 6
+ 4 ? Vielleicht steckt er noch in der Haustür?
+   # weiter bei 7, einmalig
+ 5 ? Was haben Sie denn heute alles so getan?
+   # weiter bei 8, einmalig
+ 6 ? Ich könnte Ihnen ja beim Suchen helfen!
+   # weiter bei 9, einmalig
+ 7 Figur#2: Da hab ich nachgeschaut. War aber leider nicht da.
+   # Auswahl 4, 5, 6
+ 8 Figur#2: Ich hab ein paar Kleinigkeiten eingekauft.
+   + Was zu essen, 'ne Zeitung und noch so ein paar Sachen.
+   # Auswahl 4, 5, 6
+ 9 Figur#2: Das wäre prima. Vier Augen sehen mehr als zwei.
+10 Karsten: Tschau.
+11 Figur#2: Bis dann. Und vielen Dank.
+   # Ende
+
+[Gespräch 15]
+0 Karsten: Hallo.
+1 Figur#2: Da bist Du ja schon wieder. Hast Du die Schlüssel?
+2 Karsten: Klar.
+  + Die lagen vor dem Kiosk. Der Typ hat sie mir gegeben. Sagt, er kennt Sie.
+3 Figur#2: Mensch, da hab ich ja 'n Riesendusel gehabt, was?
+  + Hätte sonst blaß ausgesehen, so ganz ohne Schlüssel, wo die Vermieterin in Urlaub ist.
+  + Hast Du prima gemacht.
+4 Karsten: War doch nichts.
+  + Hauptsache, Sie kommen jetzt wieder rein.
+5 Figur#2: Trotzdem. Tut nicht jeder.
+  + Vielleicht hast Du Lust, mich mal zu besuchen.
+  + Und wenn Du mal Hilfe brauchst: Kannst dich immer an mich wenden.
+  + Auch wenn ich im Rollstuhl sitze.
+6 Karsten: Ist gekauft. Ich troll mich jetzt. Tschau.
+7 Figur#2: Bis bald. Und nochmals vielen Dank.
+  # Ende
+
+[Gespräch 17]
+0 Karsten: Na ja, probieren wirs.
+1 Klingel#4: * Ring! *
+2 Klingel#3: Ach, Du bist es, Karsten.
+3 Karsten: Tagchen, Frau Tauber. Ist Jörg noch zu Hause?
+4 Klingel#3: Nein, der ist zu Mike gegangen. Wegen seiner neuen Lehrstelle.
+5 Karsten: Hatte ich ganz vergessen.
+6 Klingel#3: Dann machs gut, Karsten.
+7 Karsten: Auf Wiedersehen, Frau Tauber.
+  # Ende
+
+[Gespräch 19]
+0 Klingel#4: * Ring! *
+1 Klingel#3: Nanu, Karsten?
+2 Karsten: Tagchen, Frau Tauber. Ist Jörg noch zu Hause?
+3 Klingel#3: Nein, die sind doch alle schon im Jugendzentrum.
+4 Karsten: Verflixt! Das hab ich ganz vergessen.
+5 Klingel#3: Dann beeile dich, Karsten.
+6 Karsten: Werd ich machen, Frau Tauber.
+  # Ende
+
+[Gespräch 21]
+0 Karsten: Vielleicht hab ich jetzt ja mehr Glück.
+1 Klingel#4: * Ring! *
+2 Klingel#3: Ach, Du bist es, Karsten.
+3 Karsten: Tagchen, Frau Tauber. Ist Jörg jetzt zu sprechen?
+4 Klingel#3: Ja, komm doch rein.
+5 Karsten: Danke, Frau Tauber.
+  # Ende
+
+[Gespräch 22]
+0 Klingel#4: * Ring! *
+1 Klingel#3: Guten Tag, Karsten.
+2 Karsten: Tag, Frau Tauber. Ich möchte gerne zu Jörg.
+3 Klingel#3: Dann komm doch rein, Karsten.
+4 Karsten: Danke, Frau Tauber.
+  # Ende
+
+## Benutzen mit Dingen
+# Benutze <Gegenstand> mit <Ding>: nur Paare, die auf dem Lösungsweg vorkommen
+# (node tools/reach_give.mjs --things); sonst kommt [Standard 8].
+
+[Auto / Benutze Geld]
+- Autowaschen gegen Geld? Den Deal hab ich schon. Mit Mutti, für unser Auto.
+
+[Auto / Benutze Sprühdosen]
+- Fremde Autos ansprühen? Dann bin ich nicht besser als die an der Mauer.
+
+[Auto / Benutze Werkzeugkasten]
+- An fremden Autos schraubt man nicht. Höchstens, wenn man das gelernt hat.
+
+[Klingel#64 / Benutze Kugelschreiber]
+- Ich könnt ja dazuschreiben, wer hier wohnt. Wenn ichs wüßte.

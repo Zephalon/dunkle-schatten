@@ -1,0 +1,726 @@
+{
+ "blocks": {
+  "0": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      21
+     ],
+     "stream": [
+      {
+       "text": "Was willst Du denn mal werden?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      22
+     ],
+     "stream": [
+      {
+       "text": "Lach nicht. Tierarzt."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Dafür brauchst Du Abi. Und Noten,\nvon denen ich nachts träume."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      23
+     ],
+     "stream": [
+      {
+       "text": "Du und Tiere?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      20,
+      24
+     ],
+     "stream": [
+      {
+       "text": "Unser Hund hats mit der\nHüfte. Ich bin der einzige,\nden er an sich ranläßt."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      10
+     ],
+     "stream": [
+      {
+       "text": "Nicht so schnell aufgeben!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "next": [
+      26
+     ],
+     "stream": [
+      {
+       "text": "Ich frag den Becker und ruf dich an."
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "tom-versprochen"
+    },
+    {
+     "kind": 3,
+     "next": [
+      27
+     ],
+     "stream": [
+      {
+       "text": "Echt? Dann ruf aber nachmittags\nan. Abends geht mein Alter ran."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      28
+     ],
+     "stream": [
+      {
+       "text": "Und dann?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      25,
+      29
+     ],
+     "stream": [
+      {
+       "text": "Dann legst Du besser auf."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      19
+     ],
+     "stream": [
+      {
+       "text": "Kopf hoch, Tom."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "9": [
+     20,
+     24
+    ],
+    "18": [
+     25,
+     29
+    ]
+   }
+  },
+  "5": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      55
+     ],
+     "stream": [
+      {
+       "text": "Hast Du denn keine Angst vor denen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      56
+     ],
+     "stream": [
+      {
+       "text": "Doch. Jedes Mal."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aber unterm Tresen steht\ndas Telefon. Die Nummer von\nder Wache kann ich blind."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      57
+     ],
+     "stream": [
+      {
+       "text": "Schon mal gewählt?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      54,
+      58
+     ],
+     "stream": [
+      {
+       "text": "Zweimal. Nicht wegen denen.\nWegen ganz braven Familienvätern."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      52
+     ],
+     "stream": [
+      {
+       "text": "Dann paß auf dich auf."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "51": [
+     54,
+     58
+    ]
+   }
+  },
+  "6": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      55
+     ],
+     "stream": [
+      {
+       "text": "Hast Du denn keine Angst vor denen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      56
+     ],
+     "stream": [
+      {
+       "text": "Doch. Jedes Mal."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aber unterm Tresen steht\ndas Telefon. Die Nummer von\nder Wache kann ich blind."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      57
+     ],
+     "stream": [
+      {
+       "text": "Schon mal gewählt?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      54,
+      58
+     ],
+     "stream": [
+      {
+       "text": "Zweimal. Nicht wegen denen.\nWegen ganz braven Familienvätern."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      52
+     ],
+     "stream": [
+      {
+       "text": "Dann paß auf dich auf."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "51": [
+     54,
+     58
+    ]
+   }
+  },
+  "8": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      12
+     ],
+     "stream": [
+      {
+       "text": "Warum machst Du den Job eigentlich?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      11,
+      13
+     ],
+     "stream": [
+      {
+       "text": "Jetzt fragst Du was. In einem Satz?"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Weil ich lieber vorher komme\nals die Polizei nachher."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Und weil mir keiner sagt,\nwann Feierabend ist. Wirst\nDu heute abend merken."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      10
+     ],
+     "stream": [
+      {
+       "text": "Bis heute abend!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "9": [
+     11,
+     13
+    ]
+   }
+  },
+  "10": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      81
+     ],
+     "stream": [
+      {
+       "text": "Wie bist Du da überhaupt reingeraten?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      82
+     ],
+     "stream": [
+      {
+       "text": "Die haben gefragt, ob ich\nmitkomm. Hat sonst keiner gefragt."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      83
+     ],
+     "stream": [
+      {
+       "text": "Und die Sprüche? Die CD?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      84
+     ],
+     "stream": [
+      {
+       "text": "Gehörten halt dazu. Erst lachst\nDu mit, damit Du dabei bist."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Irgendwann grölst Du's selber.\nIch wills nicht schönreden."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      85
+     ],
+     "stream": [
+      {
+       "text": "Dem Hajem ist es egal,\nwarum Du gegrölt hast."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      12,
+      13,
+      80
+     ],
+     "stream": [
+      {
+       "text": "Weiß ich."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "next": [
+      87
+     ],
+     "stream": [
+      {
+       "text": "Weiß deine Mutter, daß Du da raus bist?"
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "frank-mutter"
+    },
+    {
+     "kind": 3,
+     "next": [
+      88
+     ],
+     "stream": [
+      {
+       "text": "Die weiß nicht mal,\ndaß ich drin war."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Die geht mittags zur Schicht.\nWenn sie heimkommt, bin ich weg."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      89
+     ],
+     "stream": [
+      {
+       "text": "Dann sags ihr doch."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      90
+     ],
+     "stream": [
+      {
+       "text": "Was denn? \"Mama, ich war bei den\nGlatzen, aber jetzt nicht mehr\"?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      91
+     ],
+     "stream": [
+      {
+       "text": "Zum Beispiel."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      28,
+      29,
+      30,
+      86
+     ],
+     "stream": [
+      {
+       "text": "Du hast leicht reden."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "next": [
+      93
+     ],
+     "stream": [
+      {
+       "text": "Und Hajem? Bringst Du das in Ordnung?"
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "frank-hajem"
+    },
+    {
+     "kind": 3,
+     "next": [
+      94
+     ],
+     "stream": [
+      {
+       "text": "Der schmeißt mich\ndoch hochkant raus."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      95
+     ],
+     "stream": [
+      {
+       "text": "Kann sein. Angezeigt\nhat er dich aber nicht."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      96
+     ],
+     "stream": [
+      {
+       "text": "Weiß ich. Versteh\nich bis heute nicht."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      97
+     ],
+     "stream": [
+      {
+       "text": "Dann frag ihn. Und bring\nGeld für die Flaschen mit."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      92,
+      98
+     ],
+     "stream": [
+      {
+       "text": "Mal sehen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      62
+     ],
+     "stream": [
+      {
+       "text": "Na, immerhin."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "11": [
+     12,
+     13,
+     80
+    ],
+    "27": [
+     28,
+     29,
+     30,
+     86
+    ],
+    "31": [
+     28,
+     29,
+     30,
+     86
+    ],
+    "32": [
+     28,
+     29,
+     30,
+     86
+    ],
+    "61": [
+     92,
+     98
+    ]
+   }
+  }
+ },
+ "scenes": {}
+}

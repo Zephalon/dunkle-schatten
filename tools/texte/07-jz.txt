@@ -1,0 +1,56 @@
+# JZ (room-07)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Klaus, Heike
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Karsten: Moin, Klaus!
+ 1 Klaus: Morgen?
+   + Wir haben Mittag!
+   # Auswahl 2, 3, 4
+ 2 ? Ich hab irgendwie verpennt!
+   # weiter bei 5
+ 3 ? Ich hab meinen Wecker überhört!
+   # weiter bei 6
+ 4 ? Ich hab den Weg nicht gefunden!
+   # weiter bei 7
+ 5 Klaus: Egal.
+   + Hauptsache, Du bist da!
+   # weiter bei 10
+ 6 Klaus: Kann am ersten Ferientag auch schon mal passieren.
+   # weiter bei 10
+ 7 Klaus: Sie haben gerade eine tolle Waschmaschine gewonnen!
+ 8 Karsten: Sehr witzig!
+ 9 Klaus: Ich hab auch schon viel originellere Ausreden gehört!
+10 Karsten: Nun gut, was solls!
+   + Ich wollte eigentlich mal fragen, ob ich euch irgendwas helfen kann!
+11 Klaus: Du, wir sind knapp an Werkzeug.
+   + Hast Du was zu Hause, was Du für 'ne Weile entbehren kannst?
+12 Karsten: Was braucht ihr denn so?
+13 Klaus: Eigentlich so ziemlich alles.
+   + Schau mal, der ganze Kram hier muß abmontiert werden.
+   # Auswahl 14, 15, 16
+14 ? No sweat!
+   + Ich schau mal nach.
+   # weiter bei 17
+15 ? Mal sehen, was sich machen läßt.
+   # weiter bei 18
+16 ? Na, ich weiß nich' so recht!
+   # weiter bei 19
+17 Klaus: Das wäre prima, Karsten!
+   # weiter bei 22
+18 Klaus: Ist ja nur für ein paar Tage!
+   # weiter bei 22
+19 Klaus: Komm schon, Schnullerbacke! Laß uns hier nicht hängen.
+20 Karsten: Auf keinen Fall!
+21 Klaus: Na, dann wäre das ja gebongt.
+22 Karsten: Und wie siehts sonst aus?
+23 Klaus: Eigentlich ganz gut.
+   + Heike hüpft irgendwo hinten in der Gegend herum und die andern sind alle hier und da am ackern!
+24 Karsten: Na, dann will ich auch nicht nachstehen!
+   + Mit dem Jugendzentrum hast Du echt 'ne geile Idee gehabt, Klaus!
+   + Ich wetz mal ab und schau mich nach dem Werkzeug um.
+25 Klaus: Ich drück die Daumen!
+   # Ende

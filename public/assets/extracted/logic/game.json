@@ -1,0 +1,1122 @@
+{
+ "verbs": [
+  "",
+  "%cBetrachte %c%s",
+  "%cSprich mit %c%s",
+  "%cNimm/Gib %c%s",
+  "%cBenutze %c%s",
+  "%cBenutze %c%s%c mit %c%s",
+  "\n**%c Optionsmenü anzeigen \n**",
+  "%cÖffne %c%s",
+  "%cSchließe %c%s",
+  "%cGib %c%s%c an %c%s%c",
+  "%cGehe durch %c%s",
+  "%cDrücke %c%s",
+  "%cNimm %c%s",
+  "%cGehe zu %c%s",
+  "%cKlingle bei %c%s"
+ ],
+ "items": [
+  {
+   "id": 1,
+   "name": "Werkzeugkasten",
+   "class": 0,
+   "icon": 2
+  },
+  {
+   "id": 2,
+   "name": "Lampe",
+   "class": 0,
+   "icon": 3
+  },
+  {
+   "id": 3,
+   "name": "Lampe",
+   "class": 0,
+   "icon": 3
+  },
+  {
+   "id": 4,
+   "name": "Gummihandschuhe",
+   "class": 0,
+   "icon": 4
+  },
+  {
+   "id": 5,
+   "name": "Schlüsselbund",
+   "class": 0,
+   "icon": 5
+  },
+  {
+   "id": 6,
+   "name": "Schlüsselanhänger",
+   "class": 0,
+   "icon": 6
+  },
+  {
+   "id": 7,
+   "name": "HiFi-Verstärker",
+   "class": 0,
+   "icon": 7
+  },
+  {
+   "id": 8,
+   "name": "Bohrmaschine",
+   "class": 0,
+   "icon": 8
+  },
+  {
+   "id": 9,
+   "name": "Batterie",
+   "class": 0,
+   "icon": 9
+  },
+  {
+   "id": 10,
+   "name": "Buttersäure",
+   "class": 0,
+   "icon": 10
+  },
+  {
+   "id": 11,
+   "name": "Geld",
+   "class": 0,
+   "icon": 11
+  },
+  {
+   "id": 12,
+   "name": "Nägel",
+   "class": 0,
+   "icon": 12
+  },
+  {
+   "id": 13,
+   "name": "Schlüssel",
+   "class": 0,
+   "icon": 13
+  },
+  {
+   "id": 14,
+   "name": "Sprühdosen",
+   "class": 0,
+   "icon": 14
+  },
+  {
+   "id": 15,
+   "name": "Lichtorgel",
+   "class": 0,
+   "icon": 15
+  },
+  {
+   "id": 16,
+   "name": "Zettel",
+   "class": 0,
+   "icon": 16
+  },
+  {
+   "id": 17,
+   "name": "Landkarte",
+   "class": 0,
+   "icon": 17
+  },
+  {
+   "id": 18,
+   "name": "Sportmagazin",
+   "class": 0,
+   "icon": 18
+  },
+  {
+   "id": 19,
+   "name": "Broschüre",
+   "class": 0,
+   "icon": 19
+  },
+  {
+   "id": 20,
+   "name": "Holzkiste",
+   "class": 0,
+   "icon": 20
+  },
+  {
+   "id": 21,
+   "name": "Kugelschreiber",
+   "class": 0,
+   "icon": 21
+  },
+  {
+   "id": 22,
+   "name": "Süßigkeiten",
+   "class": 0,
+   "icon": 22
+  }
+ ],
+ "handlers": [
+  {
+   "verb": 5,
+   "phases": 32,
+   "target": 2,
+   "second": 9,
+   "fn": "f_1586_04c7"
+  },
+  {
+   "verb": 5,
+   "phases": 32,
+   "target": 9,
+   "second": 2,
+   "fn": "f_1586_04c7"
+  },
+  {
+   "verb": 4,
+   "phases": 4,
+   "target": 2,
+   "second": 0,
+   "fn": "f_1586_04e7"
+  },
+  {
+   "verb": 4,
+   "phases": 4,
+   "target": 3,
+   "second": 0,
+   "fn": "f_1586_04e7"
+  },
+  {
+   "verb": 5,
+   "phases": 32,
+   "target": 2,
+   "second": 0,
+   "fn": "f_1586_04f7"
+  },
+  {
+   "verb": 5,
+   "phases": 32,
+   "target": 3,
+   "second": 0,
+   "fn": "f_1586_0512"
+  },
+  {
+   "verb": 9,
+   "phases": 32,
+   "target": 6,
+   "second": -3,
+   "fn": "f_1586_053f"
+  },
+  {
+   "verb": 4,
+   "phases": 4,
+   "target": 10,
+   "second": 0,
+   "fn": "f_1586_054f"
+  },
+  {
+   "verb": 5,
+   "phases": 32,
+   "target": 10,
+   "second": 0,
+   "fn": "f_1586_054f"
+  },
+  {
+   "verb": 9,
+   "phases": 32,
+   "target": 11,
+   "second": -3,
+   "fn": "f_1586_055f"
+  },
+  {
+   "verb": 5,
+   "phases": 32,
+   "target": 13,
+   "second": -2,
+   "fn": "f_1586_056f"
+  },
+  {
+   "verb": 4,
+   "phases": 4,
+   "target": 14,
+   "second": 0,
+   "fn": "f_1586_057f"
+  },
+  {
+   "verb": 5,
+   "phases": 32,
+   "target": 14,
+   "second": 0,
+   "fn": "f_1586_057f"
+  },
+  {
+   "verb": 9,
+   "phases": 32,
+   "target": 18,
+   "second": -3,
+   "fn": "f_1586_058f"
+  },
+  {
+   "verb": 4,
+   "phases": 2,
+   "target": -5,
+   "second": 0,
+   "fn": "f_1586_0620"
+  },
+  {
+   "verb": 4,
+   "phases": 2,
+   "target": -2,
+   "second": 0,
+   "fn": "f_1586_03ea"
+  },
+  {
+   "verb": 4,
+   "phases": 2,
+   "target": -4,
+   "second": 0,
+   "fn": "f_1586_03dc"
+  },
+  {
+   "verb": 0,
+   "phases": 1,
+   "target": -2,
+   "second": 0,
+   "fn": "f_1586_03ce"
+  },
+  {
+   "verb": 0,
+   "phases": 1,
+   "target": -6,
+   "second": 0,
+   "fn": "f_1586_041c"
+  },
+  {
+   "verb": 7,
+   "phases": 4,
+   "target": -1,
+   "second": 0,
+   "fn": "f_1586_0364"
+  },
+  {
+   "verb": 8,
+   "phases": 4,
+   "target": -1,
+   "second": 0,
+   "fn": "f_1586_0438"
+  },
+  {
+   "verb": 9,
+   "phases": 32,
+   "target": -1,
+   "second": -1,
+   "fn": "f_1586_00d3"
+  },
+  {
+   "verb": 1,
+   "phases": 4,
+   "target": -1,
+   "second": 0,
+   "fn": "f_1586_0125"
+  },
+  {
+   "verb": 2,
+   "phases": 4,
+   "target": -1,
+   "second": 0,
+   "fn": "f_1586_017c"
+  },
+  {
+   "verb": 12,
+   "phases": 4,
+   "target": -1,
+   "second": 0,
+   "fn": "f_1586_01cc"
+  },
+  {
+   "verb": 4,
+   "phases": 4,
+   "target": -1,
+   "second": 0,
+   "fn": "f_1586_0273"
+  },
+  {
+   "verb": 5,
+   "phases": 32,
+   "target": -1,
+   "second": -1,
+   "fn": "f_1586_02c3"
+  },
+  {
+   "verb": 10,
+   "phases": 4,
+   "target": -1,
+   "second": 0,
+   "fn": "f_1586_02e9"
+  },
+  {
+   "verb": 3,
+   "phases": 2,
+   "target": -1,
+   "second": 0,
+   "fn": "f_1586_04a3"
+  },
+  {
+   "verb": 0,
+   "phases": 1,
+   "target": -4,
+   "second": 0,
+   "fn": "f_1586_040e"
+  },
+  {
+   "verb": 0,
+   "phases": 1,
+   "target": -3,
+   "second": 0,
+   "fn": "f_1586_042a"
+  },
+  {
+   "verb": 0,
+   "phases": 1,
+   "target": -1,
+   "second": 0,
+   "fn": "f_1586_0356"
+  },
+  {
+   "verb": 6,
+   "phases": 4,
+   "target": 0,
+   "second": 0,
+   "fn": "f_0eb9_04bd"
+  }
+ ],
+ "panel": {
+  "buttons": [
+   {
+    "verb": 3,
+    "x": 6,
+    "y": 146,
+    "w": 56,
+    "h": 22
+   },
+   {
+    "verb": 4,
+    "x": 68,
+    "y": 146,
+    "w": 56,
+    "h": 22
+   },
+   {
+    "verb": 2,
+    "x": 131,
+    "y": 146,
+    "w": 56,
+    "h": 22
+   },
+   {
+    "verb": 6,
+    "x": 6,
+    "y": 173,
+    "w": 56,
+    "h": 22
+   },
+   {
+    "verb": 5,
+    "x": 68,
+    "y": 173,
+    "w": 56,
+    "h": 22
+   },
+   {
+    "verb": 1,
+    "x": 131,
+    "y": 173,
+    "w": 56,
+    "h": 22
+   }
+  ],
+  "slots": [
+   {
+    "slot": 0,
+    "x": 200,
+    "y": 146,
+    "w": 24,
+    "h": 24
+   },
+   {
+    "slot": 1,
+    "x": 227,
+    "y": 146,
+    "w": 24,
+    "h": 24
+   },
+   {
+    "slot": 2,
+    "x": 254,
+    "y": 146,
+    "w": 24,
+    "h": 24
+   },
+   {
+    "slot": 3,
+    "x": 281,
+    "y": 146,
+    "w": 24,
+    "h": 24
+   },
+   {
+    "slot": 4,
+    "x": 200,
+    "y": 173,
+    "w": 24,
+    "h": 24
+   },
+   {
+    "slot": 5,
+    "x": 227,
+    "y": 173,
+    "w": 24,
+    "h": 24
+   },
+   {
+    "slot": 6,
+    "x": 254,
+    "y": 173,
+    "w": 24,
+    "h": 24
+   },
+   {
+    "slot": 7,
+    "x": 281,
+    "y": 173,
+    "w": 24,
+    "h": 24
+   }
+  ],
+  "scroll": {
+   "up": {
+    "x": 307,
+    "y": 145,
+    "w": 11,
+    "h": 26
+   },
+   "down": {
+    "x": 307,
+    "y": 172,
+    "w": 11,
+    "h": 26
+   }
+  }
+ },
+ "textArguments": [
+  "Dummy",
+  "FAIRSTÄNDNIS"
+ ],
+ "phoneCallers": [
+  "der Kleintierzuchtverein",
+  "Familie Penzelklöt",
+  "das Amt für Denkmalschutz",
+  "der Fanclub der Roten Dosen",
+  "die Frau Klorbinger",
+  "ihre \"liebe Großmutter\"",
+  "das städtische Finanzamt",
+  "die Weihnachtsmannvermittlung"
+ ],
+ "speakerColours": [
+  [
+   0,
+   252,
+   72
+  ],
+  [
+   0,
+   252,
+   252
+  ],
+  [
+   144,
+   176,
+   252
+  ],
+  [
+   252,
+   160,
+   0
+  ],
+  [
+   252,
+   252,
+   0
+  ],
+  [
+   0,
+   252,
+   192
+  ],
+  [
+   0,
+   252,
+   252
+  ],
+  [
+   144,
+   176,
+   252
+  ],
+  [
+   252,
+   160,
+   0
+  ],
+  [
+   252,
+   252,
+   0
+  ],
+  [
+   252,
+   252,
+   252
+  ]
+ ],
+ "hintColour": [
+  252,
+  252,
+  252
+ ],
+ "sentence": {
+  "y": 128,
+  "colours": {
+   "set": [
+    252,
+    252,
+    0
+   ],
+   "pointed": [
+    252,
+    0,
+    104
+   ],
+   "missing": [
+    252,
+    160,
+    0
+   ]
+  }
+ },
+ "pointers": [
+  {
+   "x": 0,
+   "y": 0,
+   "frame": 0,
+   "frames": 1,
+   "delay": [
+    1,
+    0
+   ]
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "frame": 1,
+   "frames": 1,
+   "delay": [
+    1,
+    0
+   ]
+  },
+  {
+   "x": -5,
+   "y": -1,
+   "frame": 3,
+   "frames": 1,
+   "delay": [
+    1,
+    0
+   ]
+  },
+  {
+   "x": -6,
+   "y": -6,
+   "frame": 4,
+   "frames": 1,
+   "delay": [
+    1,
+    0
+   ]
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "frame": 5,
+   "frames": 1,
+   "delay": [
+    1,
+    0
+   ]
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "frame": 6,
+   "frames": 8,
+   "delay": [
+    3,
+    7
+   ]
+  }
+ ],
+ "sound": {
+  "samples": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "rooms": [
+   0,
+   0,
+   3,
+   0,
+   132,
+   0,
+   64,
+   0,
+   0,
+   256,
+   0,
+   0,
+   0,
+   0,
+   64,
+   0,
+   0,
+   0,
+   0,
+   0,
+   56,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "songs": [
+   -1,
+   9,
+   1,
+   10,
+   2,
+   12,
+   8,
+   10,
+   4,
+   6,
+   1,
+   8,
+   -1,
+   6,
+   8,
+   3,
+   3,
+   8,
+   13,
+   11,
+   7,
+   13,
+   15,
+   7,
+   4,
+   4,
+   4,
+   -1,
+   15,
+   15
+  ]
+ },
+ "choice": {
+  "lines": 5,
+  "x": 5,
+  "y": 132,
+  "width": 310,
+  "lineHeight": 13,
+  "text": [
+   0,
+   252,
+   72
+  ],
+  "pointed": [
+   0,
+   252,
+   72
+  ]
+ },
+ "intro": {
+  "logo": {
+   "frames": 8,
+   "x": 16
+  },
+  "menu": [
+   "Neues Spiel beginnen",
+   "Altes Spiel fortsetzen",
+   "Spiel sofort beenden"
+  ],
+  "pages": [
+   [
+    "In \"Dunkle Schatten\" übernimmst Du die Rolle von",
+    "Karsten Wegener und begleitest ihn durch die Schulferien."
+   ],
+   [
+    "Karsten hilft freiwillig beim Bau eines Jugendzentrums für",
+    "sich und seine vielen Freunde in der Stadt mit."
+   ],
+   [
+    "Aber Du und deine Freunde seid nicht allein in der Stadt.",
+    "Und es gibt welche, denen paßt nicht, was ihr machen wollt."
+   ],
+   [
+    "Schafft ihr es, das Jugendzentrum pünktlich zu eröffnen,",
+    "oder werden die gewinnen, die immer alles kaputtmachen?"
+   ],
+   [
+    "Fünf Tage hast Du Zeit, um Deinen Freunden so gut wie möglich",
+    "zu helfen. Probleme gibt es genug - wie im echten Leben!"
+   ],
+   [
+    "Aber laß Dich nicht unterkriegen!",
+    "Du wirst sehen, daß es für (fast) alles eine Lösung gibt!"
+   ]
+  ],
+  "colours": {
+   "menu": [
+    252,
+    252,
+    252
+   ],
+   "pointed": [
+    252,
+    252,
+    0
+   ],
+   "disabled": [
+    120,
+    120,
+    120
+   ],
+   "text": [
+    252,
+    252,
+    0
+   ]
+  }
+ },
+ "menu": {
+  "title": "Spieloptionen",
+  "titleColour": [
+   252,
+   252,
+   0
+  ],
+  "highlight": [
+   252,
+   252,
+   252
+  ],
+  "backgrounds": [
+   [
+    0,
+    0,
+    80
+   ],
+   [
+    128,
+    0,
+    128
+   ]
+  ],
+  "items": [
+   {
+    "y": 16,
+    "colour": [
+     0,
+     252,
+     72
+    ],
+    "background": 0,
+    "choice": 0,
+    "choices": [
+     "Musik ein",
+     "Musik aus"
+    ]
+   },
+   {
+    "y": 30,
+    "colour": [
+     0,
+     252,
+     72
+    ],
+    "background": 0,
+    "choice": 1,
+    "choices": [
+     "Maus schnell",
+     "Maus normal",
+     "Maus langsam",
+     "Maus vertikal langsam",
+     "Maus horizontal langsam"
+    ]
+   },
+   {
+    "y": 44,
+    "colour": [
+     0,
+     252,
+     72
+    ],
+    "background": 0,
+    "choice": 1,
+    "choices": [
+     "Textanzeige langsam",
+     "Textanzeige normal",
+     "Textanzeige schnell"
+    ]
+   },
+   {
+    "y": 58,
+    "colour": [
+     0,
+     252,
+     72
+    ],
+    "background": 0,
+    "choice": 1,
+    "choices": [
+     "Spielerbewegung langsam",
+     "Spielerbewegung normal",
+     "Spielerbewegung schnell",
+     "****"
+    ]
+   },
+   {
+    "y": 72,
+    "colour": [
+     0,
+     252,
+     72
+    ],
+    "background": 0,
+    "choice": 0,
+    "choices": [
+     "Spielstand speichern"
+    ]
+   },
+   {
+    "y": 86,
+    "colour": [
+     252,
+     0,
+     104
+    ],
+    "background": 0,
+    "choice": 0,
+    "choices": [
+     "Spielstand laden"
+    ]
+   },
+   {
+    "y": 100,
+    "colour": [
+     252,
+     0,
+     104
+    ],
+    "background": 0,
+    "choice": 0,
+    "choices": [
+     "Spiel beenden"
+    ]
+   },
+   {
+    "y": 115,
+    "colour": [
+     252,
+     252,
+     0
+    ],
+    "background": 1,
+    "choice": 0,
+    "choices": [
+     "Zum Spiel"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "text": "Wirklich abspeichern?",
+    "yes": "Na klar!",
+    "no": "Nein, doch nicht!"
+   },
+   {
+    "text": "Tatsächlich neu einladen?",
+    "yes": "Aber hundertprozentig!",
+    "no": "Nein, war ein Versehen!"
+   },
+   {
+    "text": "Schon aufhören?",
+    "yes": "Tja, muß leider sein!",
+    "no": "Huch, hab' mich geirrt!"
+   },
+   {
+    "text": "Vorher noch den Spielstand speichern?",
+    "yes": "Natürlich, ist doch klar!",
+    "no": "Nein!"
+   }
+  ],
+  "questionColours": {
+   "border": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     252,
+     252,
+     252
+    ]
+   ],
+   "marker": [
+    72,
+    104,
+    128
+   ],
+   "yes": [
+    0,
+    252,
+    72
+   ],
+   "no": [
+    252,
+    0,
+    104
+   ]
+  },
+  "textTimings": [
+   {
+    "min": 150,
+    "perChar": 12,
+    "per32": 16,
+    "max": 1500
+   },
+   {
+    "min": 120,
+    "perChar": 8,
+    "per32": 10,
+    "max": 1000
+   },
+   {
+    "min": 100,
+    "perChar": 4,
+    "per32": 6,
+    "max": 800
+   }
+  ],
+  "speeds": [
+   14,
+   11,
+   8
+  ]
+ },
+ "credits": {
+  "lines": [
+   "+",
+   "",
+   "/",
+   "pHerausgeber",
+   "nBundesministerium des Innern",
+   "nGraurheindorfer Straße 198",
+   "n53117 Bonn",
+   "*",
+   "*",
+   "pKonzeption und Beratung",
+   "nPlatzer Kommunikation GmbH",
+   "nNymphenburger Str. 88",
+   "n80636 München",
+   "*",
+   "pRealisierung",
+   "nThe Art Department WA GmbH",
+   "nPostfach 101905",
+   "n44719 Bochum",
+   "*",
+   "pRedaktion",
+   "nUlf Hausmanns",
+   "nThomas Scholl",
+   "*",
+   "pGesamtleitung",
+   "nMarkus Scheer",
+   "/",
+   "pProgrammierung",
+   "nNorbert Schmidt",
+   "/",
+   "pTool-Programmierung",
+   "nEkkehard Heß",
+   "/",
+   "pGrafik",
+   "nMichael Hoffmann",
+   "/",
+   "pAnimation",
+   "nThomas Andre",
+   "/",
+   "pMusik",
+   "nJochen Heß",
+   "/",
+   "pVerpackungsdesign",
+   "nMichael Bohne",
+   "/",
+   "pGrafikbearbeitung",
+   "nHakan Akbiyik",
+   "nChristian Krämer",
+   "*",
+   "cPSM 2.00 Soundsystem",
+   "cCopyright (C) 1988-1994",
+   "nNorbert Schmidt & Jochen Heß",
+   "*",
+   "*",
+   "c\"Dunkle Schatten\"",
+   "cIm Rahmen der FAIRSTÄNDNIS-Kampagne"
+  ],
+  "colours": {
+   "c": [
+    0,
+    252,
+    192
+   ],
+   "n": [
+    144,
+    176,
+    252
+   ],
+   "p": [
+    252,
+    252,
+    0
+   ]
+  }
+ },
+ "textTiming": {
+  "min": 120,
+  "perChar": 8,
+  "per32": 10,
+  "max": 1000
+ }
+}

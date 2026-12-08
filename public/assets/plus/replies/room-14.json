@@ -1,0 +1,166 @@
+{
+ "entries": [
+  {
+   "hotspot": 64,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Dafür hab ich jetzt keinen\nKopf. Da brennt ein Haus!"
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 64,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Nicht jetzt. Nicht hier."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 64,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Laß den Quatsch, Karsten."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Die Garage ist mir im\nMoment völlig egal."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Jetzt nicht. Da drüben brennt es!"
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Dafür ist jetzt\nwirklich nicht die Zeit."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

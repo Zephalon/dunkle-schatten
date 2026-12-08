@@ -1,0 +1,217 @@
+{
+ "sections": {
+  "walk": 9,
+  "anim": 237,
+  "omp": 9,
+  "dialogs": 288,
+  "hotspots": 125,
+  "gfx": 119368
+ },
+ "walk": null,
+ "anim": {
+  "entries": [
+   {
+    "object": 201,
+    "link": 195,
+    "at": 12,
+    "sequences": [
+     136,
+     167
+    ]
+   }
+  ],
+  "raw": "414e88000c00000000000000c300c90002000000000000000a140f0600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49538800a70003a700110a0f060ca70089040101000217640089060202020303011765000203c300110a0f05890f00010002030405060100020304050617660000d8000000c90000000000000000000000000000000000000600ca0000000000bb00260000010203040506"
+ },
+ "omp": null,
+ "dialogs": [
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ziemlich beschissene Sprüche\nauf dieser blöden Mauer!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Dagegen sollte man mal\nwirklich irgendwas tun!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Sieht doch schon besser aus!\nUnd ergibt auch viel mehr Sinn."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Nee!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Die Sprüche sind doch geil,\nwieso noch mal übermalen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hotspots": [
+  {
+   "id": 200,
+   "flags": 192,
+   "class": 0,
+   "rect": {
+    "x": 0,
+    "y": 100,
+    "w": 320,
+    "h": 28
+   },
+   "name": "Schulhof",
+   "label": "Schulhof",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 201,
+   "flags": 192,
+   "class": 0,
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 100
+   },
+   "name": "Mauer",
+   "label": "Mauer",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  }
+ ],
+ "scene": {
+  "size": [
+   320,
+   128
+  ],
+  "grid": [
+   20,
+   8
+  ],
+  "sprites": 171,
+  "layers": [
+   {
+    "tilemapAt": 118337,
+    "objects": [
+     {
+      "id": 201,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 106,
+      "y": 38,
+      "sprite": 1,
+      "spriteB": 1,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "020000006a0026000000010001000000000000c9000100000000000000000000"
+     },
+     {
+      "id": 202,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 187,
+      "y": 38,
+      "sprite": 2,
+      "spriteB": 2,
+      "frame": 0,
+      "frames": 7,
+      "mode": 1,
+      "delay": 30,
+      "raw": "02000000bb0026000000020002000000000001ca1e0700000000000000000000"
+     },
+     {
+      "id": 200,
+      "type": 1,
+      "typeName": "switch",
+      "flags": 0,
+      "x": 0,
+      "y": 0,
+      "sprite": 9,
+      "spriteB": 9,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "01000000000000000000090009000000000000c8000100000000000000000000"
+     },
+     {
+      "id": 203,
+      "type": 0,
+      "typeName": "item",
+      "flags": 0,
+      "x": 160,
+      "y": 0,
+      "sprite": 10,
+      "spriteB": 10,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "00000000a000000000000a000a000000000000cb000100000000000000000000"
+     }
+    ]
+   }
+  ],
+  "actors": [],
+  "palette": "00fc00fcfcfc8c9480788470687864546854485c4c3c5044fcfc6cfcf45cfcec4cfce03cfcd42cfcc81cfcb80cfca800dca844bca47c9c9c9c402c243824202c201c2418181c1414d8a084cc987cc49074bc886cb48068ac7860a47058986c5490644c885c4880544078503c7048346440305c3c2c5434244c302044281c382418301c1428181020100c180c08100804dcfcfcd0f8fcc8f4fcb8e8f0acd8e0a0c4d494b4c488a8b87c98a870889c64788c586c7c50606c44505c38444c30383cdc4400b45428905c4468544c44444468945c60884c5880405078304c6c2848641c445c1440540c3c48043c4000383800dc4c30d05418c86434c07450b48064ac8878a4948c9c9c9ca8d8f0dc4400985c40884c2c842c006c2c105c2004444444f4f4f4ececece4e4e4dcdcdcd4d4d4ccccccc8c8c8c0c0c0b8b8b8b0b0b0a8a8a8a0a0a09c9c9c9494948c8c8c8484847c7c7c7474747070706868686060605858585050504848484040403c3c3c3434342c2c2c2424241c1c1c141414101010"
+ }
+}

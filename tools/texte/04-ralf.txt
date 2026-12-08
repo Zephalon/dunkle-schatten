@@ -1,0 +1,236 @@
+# Ralf (room-04)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Ralf
+
+## Dinge
+
+[Ralf / Betrachte]
+= Ralf eben.
+- Der hat mir gleich das Du angeboten. Guter Typ.
+- Mit dem kann man reden. Über alles, glaub ich.
+
+[Ralf / Benutze]
+# kein eigener Text
+- Ralf ist ein Kumpel und kein Werkzeug.
+
+[Ralf / Nimm]
+# kein eigener Text
+- Ralf kommt mit, wenn er will. Nicht, wenn ich will.
+
+[Ralf / Sprich mit]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Fotos / Betrachte]
+= Das sind irgendwelche Fotos von Motorrad-Treffs und so.
+- Ralf auf seiner Maschine. Das war vor dem Unfall.
+- Ob er die Kumpels von damals noch sieht? Ich frag lieber nicht.
+
+[Fotos / Benutze]
+= Ich guck ja schon.
+- Mehr als gucken ist nicht drin. Die hängen da für Ralf.
+
+[Fotos / Nimm]
+= Ich beklau doch keinen Kumpel!
+- Und Erinnerungen schon gar nicht.
+
+[Fotos / Sprich mit]
+# kein eigener Text
+
+[Poster / Betrachte]
+= Wow - was für 'ne Rakete!
+- So eine will ich auch mal. Mutti kriegt die Krise.
+- Erst die Lehre, dann der Führerschein, dann die Rakete. So ungefähr.
+
+[Poster / Benutze]
+= Das Motorrad ist nicht echt, das ist nur'n Bild an der Wand!
+- Draufsetzen geht nicht. Hab ich doch gesagt.
+
+[Poster / Nimm]
+= Ich beklau doch keinen Kumpel!
+- Über meinem Bett hängt schon eins. Mit Band statt Motorrad.
+
+[Poster / Sprich mit]
+# kein eigener Text
+
+[Plakat / Betrachte]
+= Ein FAIRSTÄNDNIS-Plakat.
+- Fair und Verständnis in einem Wort. Gar nicht so blöd.
+- Ralf hat das nicht zur Deko aufgehängt. Der weiß, wie es ohne ist.
+
+[Plakat / Benutze]
+= Wozu?
+- So ein Plakat benutzt man mit dem Kopf.
+
+[Plakat / Nimm]
+= Ich beklau doch keinen Kumpel!
+- Aber fürs Jugendzentrum könnten wir auch so eins gebrauchen.
+
+[Plakat / Sprich mit]
+# kein eigener Text
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Karsten: Hallo!
+ 1 Ralf: Hallo Karsten. Ich hätte nicht gedacht, daß Du dich so bald meldest.
+   + Hast Du was auf dem Herzen?
+ 2 Karsten: Tja, ich hab mir gedacht, wo Sie früher doch Motorrad gefahren sind, haben Sie selbst viel an Ihrer Maschine gebastelt.
+ 3 Ralf: Stimmt. War auch ganz einfach für mich. Ich hab früher als Elektriker gearbeitet.
+   + Hab sogar den Meister gemacht. Und im übrigen kannst Du mich ruhig duzen.
+ 4 Karsten: Wird gemacht, Meister.
+ 5 Ralf: Und wie kann ich dir helfen?
+ 6 Karsten: Wir bauen doch die Fabrik zum Jugendzentrum aus, und...
+ 7 Ralf: Davon hab ich gehört. Wollten wir früher auch schon mal angehen.
+   + Da hat aber keiner mitgemacht.
+ 8 Karsten: Wußte ich gar nicht. Bei uns klappts jedenfalls.
+   + Nur an Werkzeug sind wir knapp.
+ 9 Ralf: Was braucht ihr denn?
+10 Karsten: Vor allem eine Bohrmaschine.
+11 Ralf: So ein Pech!
+   + Die hab ich einem Freund ausgeliehen.
+   + Dem Sefa Erer. Wenn Du dich für Fußball interessierst, müßtest Du den kennen.
+12 Karsten: Klar doch. Der ist doch der Libero von unserem Club.
+   + Viele von uns gehen nur zum FC, um den zu sehen. Dufter Typ und immer gut drauf.
+13 Ralf: Ich kann ihn ja einfach mal anrufen und sagen, daß Du die Maschine holst.
+14 Karsten: Das wäre super, Meister! Ich geh gleich mal los.
+15 Ralf: Weißt Du denn, wo der Sefa wohnt?
+16 Karsten: Huch, hab ich ganz vergessen.
+17 Ralf: In der Bogenstraße 14.
+18 Karsten: Danke Ralf.
+   + Vielleicht kommst Du ja auch mal in der Fabrik vorbei.
+   + Jemand wie dich mit Durchblick könnten wir noch ganz gut brauchen.
+   + Machs gut!
+19 Ralf: Du auch!
+   # Ende
+
+[Gespräch 1]
+ 0 Karsten: Hallo, Ralf!
+ 1 Ralf: Hallo, Karsten.
+   + Mit Sefa das hat geklappt?
+ 2 Karsten: Ja!
+   + Woher kennst Du den eigentlich?
+ 3 Ralf: Ein Bruder von Sefa hat in dem Betrieb gelernt, in dem ich Jungmeister war.
+   + Der hat mich mal zu einem Familienfest nach Hause genommen.
+   + Seitdem bin ich mit Sefa befreundet. Das war, bevor ich den Unfall hatte.
+ 4 Karsten: Wie is'n das passiert?
+ 5 Ralf: Auch wenns komisch klingt: Früher war ich so 'n richtig harter Kerl, wenn ich aus dem Blaumann gestiegen bin.
+ 6 Karsten: Das heißt?
+ 7 Ralf: Schwere Maschinen, jede Menge Mütter und häufig unter Strom.
+   + Gab mächtig Randale, wenn wir gut drauf waren.
+ 8 Karsten: Danach siehst Du aber gar nicht aus.
+ 9 Ralf: Damals schon.
+   + Wollte anders sein als die andern. Selbst als die Kumpels.
+10 Karsten: Zum Bleistift?
+11 Ralf: Die fanden es beknackt, daß ich mit Sefa befreundet war.
+   + Na ja, und dann hat's mich mit der Maschine von der Straße gehauen.
+   # Auswahl 12, 13, 14
+12 ? Ist das lange her?
+   # weiter bei 15
+13 ? Wie ist das passiert?
+   # weiter bei 16
+14 ? Warst Du da alleine?
+   # weiter bei 17
+15 Ralf: Jetzt drei Jahre.
+   # weiter bei 19
+16 Ralf: Keine Ahnung!
+   + War 'n bißchen naß auf der Straße und plötzlich ist es geschehen.
+   # weiter bei 18
+17 Ralf: Nein, aber der Braut ist zum Glück nichts geschehen.
+18 Karsten: Und dann?
+19 Ralf: Zuerst dachte ich, das wird wieder. Mit einer Querschnittslähmung!
+20 Karsten: Und dann?
+21 Ralf: Als es dann doch nicht klappte, war ich für meine Kumpel der Krüppel.
+   + Die sind dann nicht mehr gekommen. Aber der Sefa!
+   + Obwohl ich eigentlich nichts mehr wollte, nur noch Schluß machen!
+22 Karsten: Mensch Ralf, und heute biste so 'n bäriger Typ.
+23 Ralf: War 'ne harte Zeit.
+   + Der Sefa hat mir gezeigt, daß man mit Training auch aus so einem kaputten Körper noch 'ne Menge herausholen kann.
+   + Und vergessen hab ich auch nicht, was ich gelernt hab. Ich mach zur Zeit nämlich gerade 'ne Umschulung.
+   # neue Auswahl
+   ? Was ist das denn für 'ne Umschulung?
+   Ralf: Technischer Zeichner. Schaltpläne und so.
+   + Früher hab ich die Leitungen gelegt. Jetzt zeichne ich sie für die, die noch auf die Leiter kommen.
+   Karsten: Fehlt dir die Leiter?
+   Ralf: Die Leiter? Nee. Die Baustelle schon. Da war immer was los.
+   ?> Stark, Meister.
+24 Karsten: Und deine Freunde?
+25 Ralf: Das ist so 'ne Sache.
+   + Sind fast alles neue Freunde. Liegt aber auch an mir.
+   + Mir machen jetzt andere Sachen Spaß. Nur das mit den Maschinen hat nicht aufgehört.
+26 Karsten: Ich seh's. Hast da ja ein starkes Poster.
+27 Ralf: So 'n Bock wie den hatte ich früher.
+28 Karsten: Und was bedeutet das andere Poster?
+29 Ralf: FAIRSTÄNDNIS?
+   + Das ist so 'ne Aktion: Für die Menschenwürde und gegen Fremdenhaß.
+   + Normal hab ich mit Politik ja nichts am Hut. Aber das Ding da ist okay.
+30 Karsten: Hat das nicht auch was mit den Lichter- ketten zu tun und den Trikots der Fußbal- ler mit "Mein Freund ist ein Ausländer"?
+31 Ralf: Irgendwie schon. Da machen viele mit. Auch Schulen und Betriebe.
+   + Geht auch um mehr als um die Sache mit den Ausländern.
+   + Wenn Du beispielsweise siehst, wie oft ich von irgendwelchen Idioten angemacht werde.
+32 Karsten: Und was wollen die von dir?
+33 Ralf: Die stinken einen einfach an:
+   + "Scheißkrüppel, dich müßte man klatschen."
+   + Und mit Schwulen und den Pennern machen die's genauso.
+   # Auswahl 34, 35, 36
+34 ? Das ist ja wirklich bescheuert!
+   # weiter bei 37
+35 ? Und das läßt Du mit dir machen?
+   # weiter bei 39
+36 ? Aber Du warst doch früher ganz normal!
+   # weiter bei 43
+37 Ralf: Ist eben so.
+38 Karsten: Und was machst Du, wenn die dich mal anmachen?
+   # weiter bei 47
+39 Ralf: Früher hätte ich solchen Typen einfach eins in die Fresse gehauen.
+   + Aber eins hab ich gelernt...
+40 Karsten: Und das wäre?
+41 Ralf: Frust, Zoff und Alkohol - und schon geht was schief.
+   + Außerdem...
+42 Karsten: Was?
+   # weiter bei 47
+43 Ralf: Ja, und?
+   + Meinst Du denn, es macht einen Unterschied, ob einer von Geburt an gelähmt ist oder durch Unfall?
+44 Karsten: Nee, natürlich nicht.
+45 Ralf: Das meine ich doch auch!
+46 Karsten: Aber was willst Du gegen solche Typen unternehmen?
+47 Ralf: Weißt Du Karsten. Ich kann mich ja ganz gut wehren.
+   + Bin ja auch noch ganz gut in Form.
+   + Aber bei uns in der Selbsthilfegruppe gibts eben auch Ältere und Schwächere.
+48 Karsten: Und was machen die?
+49 Ralf: Die hoffen immer, daß ihnen jemand hilft.
+   + Aber die meisten schauen weg.
+   # neue Auswahl (Nebenstrang Ralfs Gruppe)
+   ? Kommt doch alle zur Einweihung!
+   ! gruppe-eingeladen
+   Ralf: Die ganze Truppe? Wir sind neun, und vier davon rollen.
+   + Habt ihr Stufen am Eingang?
+   Karsten: Ähm. Zwei. Glaub ich.
+   Ralf: Siehst Du. Daran denkt keiner, der laufen kann. Ist kein Vorwurf.
+   + Sag deinem Klaus, er soll zwei Bretter hinlegen. Dann kommen wir.
+   Karsten: Wird gemacht, Meister.
+   ?> Die schauen einfach weg?
+50 Karsten: Ist ja 'ne Riesensauerei. Wußte ich gar nicht so.
+   + Vielleicht sollten wir im Jugendtreff mal drüber sprechen.
+51 Ralf: Keine schlechte Idee. Reden hilft schon viel.
+52 Karsten: Das stimmt.
+   + Ralf, ich muß jetzt weiter. Also, machs mal weiterhin gut!
+53 Ralf: Aber nicht ohne die Lichtorgel. Die hab ich früher mal gebaut.
+   + Könnt ihr doch sicher für die Fabrik gebrauchen.
+54 Karsten: Mensch, danke!
+   + Ist ja ein affengeiles Gerät.
+   + Und komm wirklich mal bei uns vorbei.
+55 Ralf: Ich werd mirs überlegen!
+   + Tschau, Karsten!
+56 Karsten: Kopf hoch, Meister!
+   # Ende
+
+## Gegenstände zeigen
+
+[Ralf / Gib Broschüre]
+- Ralf: Laß mal sehen. Zahlen und Fakten, nicht schlecht.
++ Aber die, die es lesen müßten, lesen sowas nicht.
+
+[Ralf / Gib Geld]
+- Ralf will kein Geld von mir. Der hilft einfach so.

@@ -1,0 +1,349 @@
+{
+ "entries": [
+  {
+   "hotspot": 129,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Mein bester Kumpel. Auch\nwenn er manchmal schneller\nist als sein Kopf."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 129,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Jörg läßt sich nicht benutzen.\nDer macht sowieso, was er will."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 129,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Tragen? Der wiegt mehr als\nich. Behauptet er jedenfalls."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Die Boxen sind größer\nals mein Schrank. Fast."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Wenn der aufdreht, wackelt\nim ganzen Haus das Geschirr."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Finger weg. Das ist Jörgs Heiligtum."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Und was der so hört, will\nich gar nicht anmachen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Und Jörgs Anlage schon gar\nnicht. Das überleb ich nicht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "talk",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Leiser gehts bei\ndir wohl nicht, was?"
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Je mehr Totenköpfe, desto\nbesser. Findet Jörg."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Meine Musik ist das nicht.\nAber das sag ich ihm nicht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Ein Poster kann man angucken.\nMehr gibt das nicht her."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Und das Ding will ich\nnicht mal geschenkt."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "talk",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Guckt nicht so böse. Ich\nhab euch nichts getan."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

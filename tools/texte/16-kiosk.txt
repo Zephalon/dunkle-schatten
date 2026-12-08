@@ -1,0 +1,282 @@
+# Kiosk (room-16)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Karl, Erich
+
+## Dinge
+
+[Kiosk / Betrachte]
+# kein eigener Text
+- Zeitungen, Zigaretten, Süßkram. Was man an so einer Ecke eben braucht.
+- Hier erfährt man alles. Ob man will oder nicht.
+
+[Kiosk / Benutze]
+# kein eigener Text
+- So ein Kiosk ist zum Kaufen da. Und Kaufen kostet.
+
+[Kiosk / Nimm]
+# kein eigener Text
+- Der ist festgewachsen. Wie Karl.
+
+[Kiosk / Sprich mit]
+# kein eigener Text
+
+[Karl / Betrachte]
+= Das ist anscheinend Karl, der Besitzer des Kiosks.
+- Steht den ganzen Tag in seiner Bude und kennt jeden.
+- Bei dem weiß ich nie, woran ich bin.
+
+[Karl / Benutze]
+# kein eigener Text
+- Karl verkauft. Benutzen läßt er sich nicht.
+
+[Karl / Nimm]
+# kein eigener Text
+- Ohne Karl kein Kiosk. Der bleibt.
+
+[Karl / Sprich mit]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+## Einzeltexte
+
+[Text 0]
+= Wozu denn?
+= Ich hab doch zur Zeit sowieso keine Knete!
+
+[Text 2]
+= Ich sollte lieber mal bei Herrn Hajem nach den Nägeln fragen.
+= Und auf Zeitschriften und so hab ich zur Zeit keinen Bock.
+
+[Text 3]
+= Der Kiosk ist geschlossen! Vielleicht ein andermal.
+
+[Text 5]
+= Ich sollte den Schlüssel lieber mal zurückbringen, anstatt hier noch stundenlang rumzuquatschen!
+
+[Text 6]
+= Ich weiß nicht, was ich momentan kaufen könnte.
+
+[Text 7]
+= Ich will mein Taschengeld nicht für irgendwelches Zeug verplempern!
+
+[Text 8]
+= Ich sehe nichts, was mich zur Zeit interessiert!
+
+[Text 10]
+= Ich hab das Magazin doch.
+= Was sollte ich denn jetzt noch kaufen?
+
+[Text 12]
+= Ich sollte mich mal lieber schnell auf den Weg zum Schuppen machen!
+
+## Gespräche
+
+[Gespräch 1]
+ 0 Karsten: Tschuldigung!
+ 1 Karl: Was solls denn sein?
+ 2 Karsten: Hamm' Sie zufällig Nägel?
+ 3 Karl: Nägel?
+   + Ich bin 'n Zeitungskiosk und kein Eisengroßhandel!
+ 4 Karsten: Mist, jetzt muß ich in die Stadt latschen!
+ 5 Karl: Du kannst's auch mal beim Türken probieren.
+   + Der verkauft doch alles Mögliche!
+ 6 Karsten: Na, klar!
+   + Da hätte ich ja auch von selbst drauf kommen können!
+ 7 Karl: Auf was?
+ 8 Karsten: Na, auf Herrn Hajem!
+   + So heißt der "Türke" nämlich!
+ 9 Karl: Ach, nee!
+   + Kennst Du denn vielleicht?
+10 Karsten: Klar - sein Sohn ist bei mir in der Schule.
+   + Und ich kauf da schon ab und zu mal ein, weil der hier so in der Nähe ist.
+11 Karl: Na, dann versuch mal dein Glück dort.
+   # Ende
+
+[Gespräch 4]
+0 Karsten: Haben Sie vielleicht einen Schlüsselbund gefunden.
+1 Karl: Hast Du einen verloren?
+2 Karsten: Ich nicht, aber ein Rollstuhlfahrer. Der hat mich gebeten mitzusuchen.
+3 Karl: Den kenne ich. Der war früher so 'n richtiger Motorradrocker.
+  + Mit Fahren und Schrauben ist es vorbei. Der holt hier täglich seine Zeitung. Heute auch.
+4 Karsten: Und?
+5 Karl: Du hast Glück.
+  + Eben hat ein Kunde die Schlüssel gefunden. Direkt vor dem Kiosk. Müssen beim Bezahlen einfach rausgefallen sein. Hier hast Du sie.
+6 Karsten: Danke schön.
+  + Ich bring sie ihm sofort zurück. Der sucht schon die ganze Zeit.
+7 Karl: Schönen Tag auch.
+  # Ende
+
+[Gespräch 9]
+ 0 Karsten: Tagchen.
+   + Ich hätte gerne das neue Fußball-Magazin.
+ 1 Karl: Hier, bitte.
+ 2 Karsten: Danke.
+ 3 Karl: Das macht zwei fuffzig.
+ 4 Karsten: Ich habs sogar klein.
+ 5 Karl: Okay.
+ 6 Karsten: Auf Wiederse...
+ 7 Karl: Übrigens, in der Bogenstraße ist gestern ein Haus abgebrannt!
+ 8 Karsten: Ich weiß!
+ 9 Karl: War so 'n Türkenhaus.
+10 Karsten: Aha, ein "Türkenhaus"?
+11 Karl: Klar, wohnte 'ne ganze Familie drin. Sind jetzt aber in Urlaub!
+12 Karsten: Nicht alle.
+13 Karl: Häh?
+14 Karsten: Der älteste Sohn von der Familie wäre gestern fast im Haus erstickt!
+15 Karl: Woher weißt 'n das?
+16 Karsten: Der ist mein Freund.
+   + Ich besuch ihn heute noch im Krankenhaus.
+17 Karl: Oh, das hab ich nicht gewußt.
+   + Ich wünsch ihm gute Besserung!
+18 Karsten: Danke, ich werds ausrichten.
+19 Karl: Das tut mir wirklich leid.
+   # Ende
+
+[Gespräch 11]
+ 0 Karsten: Entschuldigung, darf ich mal ganz kurz stören?
+ 1 Karl: Moment, Erich.
+ 2 Erich: Aber klar doch.
+ 3 Karl: Was darfs denn sein?
+ 4 Karsten: Ich weiß, ist 'ne dumme Frage, aber haben Sie Batterien?
+ 5 Karl: Hab ich zufällig.
+   + Willst Du die großen?
+ 6 Karsten: Ja, eine bitte.
+ 7 Karl: Hier, Meister!
+ 8 Karsten: Danke!
+   + Hier ist das Geld.
+ 9 Karl: Danke.
+   + Sag mal, Du bist doch der Freund von dem Türken?
+10 Karsten: Sie meinen den Sefa Erer?
+11 Karl: Ja, den meine ich.
+   + Mein Freund Erich hier ist bei der Kriminalpolizei oder so...
+12 Erich: Du kennst Herrn Erer?
+13 Karsten: Eigentlich erst seit kurzem.
+14 Erich: Mhhh...
+   + Dann kannst Du mir also nichts Näheres erzählen?
+   + Beispielsweise, ob Herr Erer in der Vergangenheit bereits bedroht wurde?
+15 Karsten: Dazu kann ich Ihnen leider nichts sagen.
+   + Wissen Sie denn schon, wer das mit dem Haus war?
+16 Erich: Anscheinend eine Bande von professionellen Randalemachern.
+17 Karsten: Professionell?
+18 Erich: Einschlägig bekannte Leute.
+19 Karsten: Ach, so...
+   + Und was passiert jetzt?
+20 Erich: Das darf ich dir nicht sagen, weil das laufende Ermittlungen sind.
+   + Aber wenn alles klappt, kannst Du's bald in der Zeitung lesen.
+   # Auswahl 21, 22, 23
+21 ? Ich hoffe, die wandern ins Kittchen!
+   # weiter bei 24, einmalig
+22 ? Die gehören einfach weg von der Straße!
+   # weiter bei 25, einmalig
+23 ? Sind die eigentlich von hier?
+   # weiter bei 26, einmalig
+   # Nebenstrang Karl: Karl muß vor Erich Farbe bekennen
+   ? Sie sitzen doch auch am Stammtisch?
+   ! karl-stammtisch
+   Karl: Na und? Da sitzt die halbe Stadt.
+   Karsten: Mein Vater bringt von da Sprüche mit: Die Türken sollen alle raus.
+   + Nicken Sie da auch?
+   Karl: Da redet man halt so. Das meint doch keiner.
+   Karsten: Den Sefa hats aber erwischt. Und dem haben Sie gute Besserung gewünscht.
+   Karl: Hab ich. Und das hab ich auch so gemeint.
+   Erich: Ich glaub, der Junge will wissen, was von beidem gilt, Karl.
+   Karl: Jetzt fang Du nicht auch noch an, Erich.
+24 Erich: Dazu kann ich nichts sagen.
+   + Aber wenn wir Beweise haben, gibts auf jeden Fall einen Prozeß!
+   # Auswahl 21, 22, 23
+25 Erich: Das muß dann das Gericht entscheiden, was dort im einzelnen zu tun ist.
+   # Auswahl 21, 22, 23
+26 Erich: Na, soviel kann ich dir gerade noch verraten...
+   + Die Täter sind wahrscheinlich nicht hier aus der Stadt.
+27 Karsten: Wenigstens etwas!
+28 Erich: Tja, Karl, langsam wirds auch wieder Zeit.
+29 Karsten: Danke für die Auskunft!
+30 Erich: Gern geschehen.
+   + Ich hoffe, der Herr Erer hat die Sache gut überstanden!
+31 Karsten: Hat er wohl.
+   + Auf Wiedersehen!
+   # Ende
+
+## Gegenstände zeigen
+
+[Karl / Gib Broschüre]
+- Karl: Ausländer in Deutschland? Laß mal stecken, Junge.
++ Ich verkauf Zeitungen. Lesen muß ich die nicht auch noch.
+
+[Karl / Gib Werkzeugkasten]
+- Karl: Willst Du mir was reparieren? Ach so, das Jugendzentrum.
+
+[Karl / Gib Schlüsselbund]
+- Karl: Den hab ich dir doch gerade gegeben!
++ Bring ihn lieber dem zurück, dem er gehört.
+
+[Karl / Gib Nägel]
+- Karl: Nägel verkauf ich nicht. Und kaufen tu ich auch keine.
+
+[Karl / Gib Bohrmaschine]
+- Karl: Willst Du mir die Bude umbauen? Laß mal.
+
+[Karl / Gib Geld]
+- Nee, die Kohle ist verplant. Dafür gibt's jetzt keine Comics.
+
+[Karl / Gib Lichtorgel]
+- Karl: Was blinkt denn da? Selbstgebaut?
++ Zu meiner Zeit hat eine Glühbirne gereicht.
+
+[Karl / Gib Süßigkeiten]
+- Karl: Türkischer Honig? Sowas führ ich nicht.
++ Zum Verschenken? Na, der wird sich freuen.
+
+[Karl / Gib Sportmagazin]
+- Karl: Das hast Du gerade bei mir gekauft. Umtausch gibt's nicht.
+
+[Karl / Gib HiFi-Verstärker]
+- Karl: Radios reparier ich nicht.
++ Für euer Jugendzentrum? Na, dann wird's ja laut.
+
+[Karl / Gib Holzkiste]
+- Karl: Was schleppst Du denn da an? Flugblätter?
++ Damit will ich nichts zu tun haben. Pack das weg.
+
+[Karl / Gib Landkarte]
+- Karl: Im Wald hinter der Ruine? Da geht doch keiner freiwillig hin.
+
+[Karl / Gib Lampe#2]
+- Karl: Geht nicht? Dann sind wohl die Batterien leer.
+
+[Karl / Gib Gummihandschuhe]
+- Karl: Gehst Du putzen? Brav, brav.
+
+[Karl / Gib Batterie]
+- Karl: Gekauft ist gekauft. Die paßt schon.
+
+[Karl / Gib Buttersäure]
+- Karl: Was ist das denn? Laß das Glas bloß zu, Junge!
+
+## Benutzen mit Figuren
+
+[Karl / Benutze Sprühdosen]
+- Karl: Junge, wenn Du mich ansprühst, ruf ich den Erich. Der ist bei der Polizei. Oder so.
+
+[Karl / Benutze Geld]
+- Eines Tages zahlt man bestimmt nur noch mit Karte. Bei Karl? Der zählt das Wechselgeld mit dem Daumen.
+
+[Karl / Benutze Landkarte]
+- Karl kennt den Wald bestimmt. Aber dann fragt er, was ich da will. Und erzählt es Erich.
+
+## Benutzen mit Dingen
+# Benutze <Gegenstand> mit <Ding>: nur Paare, die auf dem Lösungsweg vorkommen
+# (node tools/reach_give.mjs --things); sonst kommt [Standard 8].
+
+[Kiosk / Benutze Geld]
+- Einfach Geld hinlegen bringt nichts. Ich muß schon Karl sagen, was ich will.
+
+[Kiosk / Benutze Sportmagazin]
+- Gekauft ist gekauft. Und Sefa freut sich bestimmt.
+
+[Kiosk / Benutze Zettel]
+- Das ist keine Einkaufsliste. Da steht nur Erbsensuppe drauf.
+
+[Kiosk / Benutze Batterie]
+- Die hab ich ja schon. Jetzt fehlt nur noch, wo sie reinkommt.

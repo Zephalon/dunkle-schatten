@@ -1,0 +1,878 @@
+{
+ "entries": [
+  {
+   "hotspot": 200,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Zeitungen, Zigaretten, Süßkram. Was\nman an so einer Ecke eben braucht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Hier erfährt man alles.\nOb man will oder nicht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "So ein Kiosk ist zum Kaufen\nda. Und Kaufen kostet."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Der ist festgewachsen. Wie Karl."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Steht den ganzen Tag in\nseiner Bude und kennt jeden."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Bei dem weiß ich nie, woran ich bin."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Karl verkauft. Benutzen\nläßt er sich nicht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Ohne Karl kein Kiosk. Der bleibt."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 19,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Ausländer in Deutschland?\nLaß mal stecken, Junge."
+        },
+        {
+         "page": true
+        },
+        {
+         "text": "Ich verkauf Zeitungen. Lesen\nmuß ich die nicht auch noch."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 1,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Willst Du mir was reparieren?\nAch so, das Jugendzentrum."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 5,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Den hab ich dir doch gerade gegeben!"
+        },
+        {
+         "page": true
+        },
+        {
+         "text": "Bring ihn lieber dem\nzurück, dem er gehört."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 12,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Nägel verkauf ich nicht. Und\nkaufen tu ich auch keine."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 8,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Willst Du mir die\nBude umbauen? Laß mal."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 11,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Nee, die Kohle ist verplant.\nDafür gibt's jetzt keine Comics."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 15,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Was blinkt denn da? Selbstgebaut?"
+        },
+        {
+         "page": true
+        },
+        {
+         "text": "Zu meiner Zeit hat eine\nGlühbirne gereicht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 22,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Türkischer Honig?\nSowas führ ich nicht."
+        },
+        {
+         "page": true
+        },
+        {
+         "text": "Zum Verschenken? Na,\nder wird sich freuen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 18,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Das hast Du gerade bei mir\ngekauft. Umtausch gibt's nicht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 7,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Radios reparier ich nicht."
+        },
+        {
+         "page": true
+        },
+        {
+         "text": "Für euer Jugendzentrum?\nNa, dann wird's ja laut."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 20,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Was schleppst Du denn\nda an? Flugblätter?"
+        },
+        {
+         "page": true
+        },
+        {
+         "text": "Damit will ich nichts zu\ntun haben. Pack das weg."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 17,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Im Wald hinter der Ruine? Da\ngeht doch keiner freiwillig hin."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 2,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Geht nicht? Dann sind\nwohl die Batterien leer."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 4,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Gehst Du putzen? Brav, brav."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 9,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Gekauft ist gekauft. Die paßt schon."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "give",
+   "item": 10,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Was ist das denn? Laß\ndas Glas bloß zu, Junge!"
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "useWith",
+   "item": 14,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Junge, wenn Du mich ansprühst,\nruf ich den Erich. Der ist\nbei der Polizei. Oder so."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "useWith",
+   "item": 11,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Eines Tages zahlt man bestimmt nur\nnoch mit Karte. Bei Karl? Der zählt\ndas Wechselgeld mit dem Daumen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "useWith",
+   "item": 17,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Karl kennt den Wald bestimmt.\nAber dann fragt er, was ich\nda will. Und erzählt es Erich."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "useWith",
+   "item": 11,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Einfach Geld hinlegen\nbringt nichts. Ich muß schon\nKarl sagen, was ich will."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "useWith",
+   "item": 18,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Gekauft ist gekauft. Und\nSefa freut sich bestimmt."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "useWith",
+   "item": 16,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Das ist keine Einkaufsliste.\nDa steht nur Erbsensuppe drauf."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "useWith",
+   "item": 9,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Die hab ich ja schon. Jetzt\nfehlt nur noch, wo sie reinkommt."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

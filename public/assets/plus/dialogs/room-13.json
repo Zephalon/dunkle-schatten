@@ -1,0 +1,190 @@
+{
+ "blocks": {
+  "0": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      69
+     ],
+     "stream": [
+      {
+       "text": "Und im Verein? Bist Du da der Türke?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      70
+     ],
+     "stream": [
+      {
+       "text": "Auf dem Platz bin ich der Libero."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Auswärts ruft schon mal\neiner was von der Tribüne."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Dann gewinnen wir halt.\nDas ist die beste Antwort."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      71
+     ],
+     "stream": [
+      {
+       "text": "Und wenn ihr verliert?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      18,
+      19,
+      20,
+      68
+     ],
+     "stream": [
+      {
+       "text": "* Grins! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Dann hab ich schlecht gespielt, und\nder Idiot ist immer noch ein Idiot."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "next": [
+      73
+     ],
+     "stream": [
+      {
+       "text": "Was machst Du eigentlich beruflich?"
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "sefa-beruf"
+    },
+    {
+     "kind": 2,
+     "next": [
+      74
+     ],
+     "stream": [
+      {
+       "text": "Gas- und\nWasserinstallateur. Geselle."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Wenn bei euch mal die Heizung\nstreikt, komm vielleicht ich."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      75
+     ],
+     "stream": [
+      {
+       "text": "Und der Fußball?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      42,
+      43,
+      44,
+      72
+     ],
+     "stream": [
+      {
+       "text": "Der kommt nach Feierabend. Leben\nkann davon bei uns im Verein keiner."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "17": [
+     18,
+     19,
+     20,
+     68
+    ],
+    "25": [
+     18,
+     19,
+     20,
+     68
+    ],
+    "30": [
+     18,
+     19,
+     20,
+     68
+    ],
+    "41": [
+     42,
+     43,
+     44,
+     72
+    ],
+    "53": [
+     42,
+     43,
+     44,
+     72
+    ],
+    "58": [
+     42,
+     43,
+     44,
+     72
+    ]
+   }
+  }
+ },
+ "scenes": {}
+}

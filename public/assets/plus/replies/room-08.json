@@ -1,0 +1,649 @@
+{
+ "entries": [
+  {
+   "hotspot": 200,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Bei ihm kriegt man Sachen, die es\nsonst nirgends in der Stadt gibt."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Er wohnt länger in dieser\nStadt als ich. Viel länger."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Herrn Hajem benutzt man nicht.\nBei Herrn Hajem kauft man ein."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Der gehört in seinen Laden.\nOhne ihn wär hier nichts los."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 64,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Sind wohl auch welche. Bei uns\ngibt's die höchstens zu Weihnachten."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 64,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Mundraub ist auch Raub.\nSagt jedenfalls der Becker."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 64,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Hab ich's überhaupt schon mal\nprobiert? Hm. Eigentlich nicht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Hat mir Herr Hajem mal zum Probieren\ngegeben. Seitdem weiß ich Bescheid."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Erst kaufen, dann essen. Die\nReihenfolge ist Herrn Hajem wichtig."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 65,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Morgen vielleicht. Wenn\ndas Taschengeld reicht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 66,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Die Hälfte davon kenn ich\nnicht mal dem Namen nach."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 66,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Selbstbedienung heißt nicht,\ndaß man sich selbst bedient."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 66,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Im Jugendzentrum fehlen\nRegale. Aber nicht dieses."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 67,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Oliven aus Griechenland.\nIm türkischen Laden.\nAuch nicht schlecht."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 67,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Anfassen und nicht kaufen?\nDas mag kein Ladenbesitzer."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 67,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Erbsen jedenfalls nicht. Von\nErbsen hab ich erst mal genug."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 68,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Sind auch welche. Bei dem Wetter\nwär so 'ne Melone was Feines."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 68,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Und so 'ne Melone ißt man auch\nnicht heimlich. Das tropft."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 68,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Die schlepp ich nicht\ndurch die halbe Stadt."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 69,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Vater hat im Wohnzimmer Andenken aus\nMallorca. Ist auch nichts anderes."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 69,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Schwenken? Ich bin\ndoch nicht im Stadion."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 69,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "reply"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Und da bleibt sie auch hängen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "give",
+   "item": 19,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Das habt ihr in der Schule? Gut."
+        },
+        {
+         "page": true
+        },
+        {
+         "text": "Über uns steht viel in der\nZeitung. Mit uns reden ist besser."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "give",
+   "item": 11,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Erst sagen, was ich\nwill. Dann bezahlen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

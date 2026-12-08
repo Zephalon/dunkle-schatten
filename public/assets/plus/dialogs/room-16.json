@@ -1,0 +1,151 @@
+{
+ "blocks": {
+  "11": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      33
+     ],
+     "stream": [
+      {
+       "text": "Sie sitzen doch auch am Stammtisch?"
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "karl-stammtisch"
+    },
+    {
+     "kind": 2,
+     "next": [
+      34
+     ],
+     "stream": [
+      {
+       "text": "Na und? Da sitzt die halbe Stadt."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      35
+     ],
+     "stream": [
+      {
+       "text": "Mein Vater bringt von da Sprüche\nmit: Die Türken sollen alle raus."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Nicken Sie da auch?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      36
+     ],
+     "stream": [
+      {
+       "text": "Da redet man halt so.\nDas meint doch keiner."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      37
+     ],
+     "stream": [
+      {
+       "text": "Den Sefa hats aber erwischt. Und dem\nhaben Sie gute Besserung gewünscht."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      38
+     ],
+     "stream": [
+      {
+       "text": "Hab ich. Und das hab\nich auch so gemeint."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      39
+     ],
+     "stream": [
+      {
+       "text": "Ich glaub, der Junge will wissen,\nwas von beidem gilt, Karl."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      21,
+      22,
+      23,
+      32
+     ],
+     "stream": [
+      {
+       "text": "Jetzt fang Du nicht\nauch noch an, Erich."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "20": [
+     21,
+     22,
+     23,
+     32
+    ],
+    "24": [
+     21,
+     22,
+     23,
+     32
+    ],
+    "25": [
+     21,
+     22,
+     23,
+     32
+    ]
+   }
+  }
+ },
+ "scenes": {}
+}

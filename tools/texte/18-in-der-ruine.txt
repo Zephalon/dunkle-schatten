@@ -1,0 +1,117 @@
+# In der Ruine (room-18)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten
+
+## Dinge
+
+[Kiste / Betrachte]
+= Da sind irgendwelche komischen Broschüren und Flugblätter drin!
+= "Ich bin stolz, ein Deutscher zu sein!"
+= So wie's bei denen aussieht? Ob die anderen Deutschen auch stolz auf diese Typen sind?
+= Was steht denn da: "Deutschland den Deutschen!"
+= Klingt ziemlich blöd. Bayern den Bayern. Sachsen den Sachsen. Disneyland den Mickeymäusen.
+= Und hier: "Das III. Reich lebt!"
+= Und Millionen Menschen sind tot.
+= Am besten, ich nehm die Kiste mal mit. Muß ich dem Becker zeigen.
+
+[Kiste / Benutze]
+= Ich sollte sie nehmen.
+- Lesen kann ich das Zeug später. Erst mal raus damit.
+
+[Kiste / Nimm]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Kiste / Sprich mit]
+# kein eigener Text
+
+[Dosen / Betrachte]
+= Die müssen ja saufen wie die Blöden.
+= Anders läßt sich das Chaos hier auch nicht ertragen.
+- Erst saufen, dann grölen, dann zuschlagen. Die Reihenfolge kenn ich inzwischen.
+
+[Dosen / Benutze]
+# kein eigener Text
+- Die sind alle leer. Und wenn nicht, will ich's nicht wissen.
+
+[Dosen / Nimm]
+= Pfui Deibel!
+- Den Müll sollen die selber wegbringen.
+
+[Dosen / Sprich mit]
+# kein eigener Text
+
+[Baseballschläger / Betrachte]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Baseballschläger / Benutze]
+# kein eigener Text
+- Die spielen damit kein Baseball. Und ich faß sowas nicht an.
+
+[Baseballschläger / Nimm]
+= Nee, die faß ich nicht an.
+- Ohne Gewalt kommen wir weiter. Das gilt auch für mich.
+
+[Baseballschläger / Sprich mit]
+# kein eigener Text
+
+[Hakenkreuz / Betrachte]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Hakenkreuz / Benutze]
+# kein eigener Text
+- Mit dem Ding will ich nichts zu tun haben.
+
+[Hakenkreuz / Nimm]
+= Würd ich am liebsten von der Wand abkratzen.
+- Abkratzen reicht nicht. Das sitzt bei denen im Kopf.
+
+[Hakenkreuz / Sprich mit]
+# kein eigener Text
+- Mit dir red ich nicht.
+
+[Besen / Betrachte]
+= Hui, unsere "ordentlichen Deutschen" haben 'nen Besen!
+= Aber nie benutzt!
+- Ordnung predigen und im Dreck hausen. Paßt.
+
+[Besen / Benutze]
+= Die sollen ihren Dreck hier selber wegfegen!
+- Ich bin doch nicht deren Putzfrau.
+
+[Besen / Nimm]
+= Nee, der ist total dreckig.
+- Und fürs Jugendzentrum haben wir eigene.
+
+[Besen / Sprich mit]
+# kein eigener Text
+
+[Loch / Betrachte]
+= Mensch, was für ne Bruchbude.
+= Gottseidank kann ich genug sehen. Das ist ja das reinste Rattennest.
+- Durch das Loch kommt wenigstens Licht rein. Und frische Luft.
+
+[Loch / Benutze]
+# kein eigener Text
+- Durchklettern? Ich nehm lieber den Weg, den ich gekommen bin.
+
+[Loch / Nimm]
+# kein eigener Text
+- Ein Loch mitnehmen. Diese Programmierer mal wieder!
+
+[Loch / Sprich mit]
+# kein eigener Text
+
+## Gespräche
+
+[Gespräch 1]
+0 Figur#11: NAZI-EMBLEME UND NAZI-GRUSS STRAFBAR. Das Herstellen, Einführen und Verbreiten - künftig auch das Ausführen - von Propagandamaterial von Parteien und Vereinigungen, die wegen Verfassungswidrigkeit verboten sind, ist strafbar! Das Strafmaß: Freiheitsstrafe bis zu drei Jahren. Das gilt ebenfalls für die Verwendung und Verbreitung von Kennzeichen verfassungswidriger Organisa- tionen wie für das Hakenkreuz oder den Hitlergruß, künftig auch für andere Kennzeichen, die diesen sehr stark ähneln.
+1 Figur#11: VOLKSVERHETZUNG IST STRAFBAR. Wer zum Haß gegen Teile der Bevölkerung, zum Beispiel gegen Türken, aufstachelt oder zu Gewaltmaßnahmen gegen sie auf- fordert, dem droht eine Freiheitsstrafe von drei Monaten bis zu fünf Jahren. Das gilt auch für den, der die Menschenwürde anderer dadurch angreift, daß er Bevölkerungsteile beschimpft, verächtlich macht und verleumdet. Auch das öffentliche Billigen, Leugnen oder Verharmlosen des nationalsozialistischen Völker- mordes, die "Auschwitzlüge", ist strafbar.
+  # Ende
+
+[Gespräch 2]
+0 Figur#11: FREMDENFEINDLICH MOTIVIERTE GEWALTTATEN 1993. 1993 wurden 1.609 fremdenfeindlich motivierte Gewalttaten bekannt: 20 Tötungsdelikte, 3 Sprengstoffanschläge, 284 Brandanschläge, 36 Landfriedensbrüche, 727 Körperver- letzungen, 539 Sachbeschädigungen mit Gewaltanwendung. Bei den Tätern handelt es sich vorwiegend um männliche Jugendliche unter 20 Jahren. (Aus dem Verfassungsschutzbericht 1993.)
+  # Ende

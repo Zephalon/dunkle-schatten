@@ -1,0 +1,2433 @@
+{
+ "sections": {
+  "walk": 384,
+  "anim": 1914,
+  "omp": 9,
+  "dialogs": 5132,
+  "hotspots": 9,
+  "gfx": 68564
+ },
+ "walk": [
+  {
+   "nodes": [
+    {
+     "x": 261,
+     "y": 103,
+     "scale": 172,
+     "layer": 0,
+     "id": 109,
+     "firstEdge": 6
+    },
+    {
+     "x": 163,
+     "y": 126,
+     "scale": 228,
+     "layer": 1,
+     "id": 200,
+     "firstEdge": 3
+    },
+    {
+     "x": 152,
+     "y": 114,
+     "scale": 198,
+     "layer": 1,
+     "id": 207,
+     "firstEdge": 1
+    },
+    {
+     "x": 158,
+     "y": 120,
+     "scale": 213,
+     "layer": 1,
+     "id": 3000,
+     "firstEdge": 2
+    },
+    {
+     "x": 229,
+     "y": 106,
+     "scale": 179,
+     "layer": 1,
+     "id": 3002,
+     "firstEdge": 0
+    },
+    {
+     "x": 227,
+     "y": 113,
+     "scale": 195,
+     "layer": 1,
+     "id": 3001,
+     "firstEdge": 0
+    }
+   ],
+   "edges": [
+    {
+     "a": 5,
+     "b": 4,
+     "nextA": 3,
+     "nextB": 6,
+     "blocked": 0,
+     "length": 14,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 5,
+     "b": 2,
+     "nextA": 0,
+     "nextB": 5,
+     "blocked": 0,
+     "length": 97,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 5,
+     "b": 3,
+     "nextA": 1,
+     "nextB": 5,
+     "blocked": 0,
+     "length": 89,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 5,
+     "b": 1,
+     "nextA": 2,
+     "nextB": 4,
+     "blocked": 0,
+     "length": 83,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 1,
+     "b": 3,
+     "nextA": 3,
+     "nextB": 2,
+     "blocked": 0,
+     "length": 11,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 3,
+     "b": 2,
+     "nextA": 4,
+     "nextB": 1,
+     "blocked": 0,
+     "length": 12,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 4,
+     "b": 0,
+     "nextA": 0,
+     "nextB": 6,
+     "blocked": 0,
+     "length": 47,
+     "vertical": 0,
+     "layer": 0
+    }
+   ]
+  },
+  {
+   "nodes": [
+    {
+     "x": 52,
+     "y": 103,
+     "scale": 172,
+     "layer": 0,
+     "id": 301,
+     "firstEdge": 1
+    },
+    {
+     "x": 207,
+     "y": 112,
+     "scale": 193,
+     "layer": 0,
+     "id": -2,
+     "firstEdge": 0
+    },
+    {
+     "x": 261,
+     "y": 100,
+     "scale": 165,
+     "layer": 0,
+     "id": 300,
+     "firstEdge": 0
+    }
+   ],
+   "edges": [
+    {
+     "a": 2,
+     "b": 1,
+     "nextA": 0,
+     "nextB": 1,
+     "blocked": 0,
+     "length": 83,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 1,
+     "b": 0,
+     "nextA": 0,
+     "nextB": 1,
+     "blocked": 0,
+     "length": 221,
+     "vertical": 0,
+     "layer": 0
+    }
+   ]
+  }
+ ],
+ "anim": {
+  "entries": [
+   {
+    "object": 200,
+    "link": 1672,
+    "at": 44,
+    "sequences": [
+     1160,
+     1210,
+     1249,
+     1279,
+     1312,
+     1336
+    ]
+   },
+   {
+    "object": 207,
+    "link": 1762,
+    "at": 176,
+    "sequences": [
+     1379,
+     1428,
+     1428,
+     1437,
+     1475
+    ]
+   },
+   {
+    "object": 203,
+    "link": 1818,
+    "at": 306,
+    "sequences": [
+     1499
+    ]
+   },
+   {
+    "object": 210,
+    "link": 1862,
+    "at": 428,
+    "sequences": [
+     1534
+    ]
+   },
+   {
+    "object": 205,
+    "link": 0,
+    "at": 550,
+    "sequences": [
+     1581
+    ]
+   },
+   {
+    "object": 206,
+    "link": 0,
+    "at": 672,
+    "sequences": [
+     1595
+    ]
+   },
+   {
+    "object": 209,
+    "link": 0,
+    "at": 794,
+    "sequences": [
+     1614
+    ]
+   },
+   {
+    "object": 212,
+    "link": 0,
+    "at": 916,
+    "sequences": [
+     1630
+    ]
+   },
+   {
+    "object": 213,
+    "link": 0,
+    "at": 1038,
+    "sequences": [
+     1649
+    ]
+   }
+  ],
+  "raw": "414e88042c000000b000000032010000ac01000026020000a00200001a030000940300000e040000000000008806c80006000000000000000a140f1e00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49538804ba04e104ff0420053805e206cf0005000000000000000a140f0d00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49536305940594059d05c3051a07cb0001000000000000000a140f0700000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e4953db054607d20001000000000000000a140f0b00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e4953fe050000cd0001000000000000000a140f0200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49532d060000ce0001000000000000000a140f0100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49533b060000d10001000000000000000a140f0100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49534e060000d40001000000000000000a140f0100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49535e060000d50001000000000000000a140f0100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e4953710603ba04060cba049b325a26000102030405060708080d0d0e0e0f0f0c0c000204060808010305070c0c0d0d0e0e0f0f08080203e104060ce1049b1e3c1b0001020304050607080002040608010305070003060104070205080203ff04060cff049b141e120009010a020b0309040a050b0609070a080b02032005060c20059b1e3c15080d0e0f0e0d0c0d0e0f08000c0d08010c0e08020c02033805058b0f19031011121764008b0f19031314150de104036305058b14190b161718191a1b1c0e1c1d1e060b0360059b141e0b161718191a1b1c0e1c1d1e020de10403940511283c060c9405992400000101020203030404050500000202040401010303050500000303010104040202050502039d05111e280d690503c305060cc3059b141e1a00060107020803090b0c040605070008010902060307040805090203db05058b1419040a0c0b0c1765008b1419020d0c0d9d0503fe050cfe059b14321800010203040506070001060702030405000502070401060202032d060c2d069b143224000102030405060708090a0b000106070809020304050a0b00050a03040902070801060b02033b060c3b06a314320300010202034e060c4e069b143208000100010000010102035e060c5e069b1428050001000101020371060c71069b1428080001000100000101020388060c88069b28500c00010000010100000001010102b5060000c80000000000000000000003050003050003010404040102020200050403040000030405040102010400000100c900000000000000000000000001000003000000010303000103030404040300010202020202020201fe060000cf000000000000000000000103000103020402040002030400000100d0000000000000000000000000020202020200000101010130070000cb000000000000000000000102030001020300000100cc000000000000000000000000000101010160070000d200000000000000000000010203000102030001020300000100d3000000000000000000000000000101010102020202"
+ },
+ "omp": null,
+ "dialogs": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Hallo, Heike!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Hallo, Karsten."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Was läuft?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Ich versuche einen Bohrer\nfür uns hier aufzutreiben."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Hab aber bisher\neher Pech gehabt!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Und jetzt?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Aber ich werd nicht\nso einfach aufgeben!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Das finde ich toll, daß Du\ndich hier so engagierst, Karsten!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Hey, ist doch für uns alle!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "text": "Okay, machs gut!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 129
+      },
+      {
+       "text": "Machs besser!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Ein Bohrer für die Damen\nund Herren vom Jugendzentrum!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 57
+      },
+      {
+       "op": 3,
+       "arg": 106
+      },
+      {
+       "op": 3,
+       "arg": 12
+      },
+      {
+       "text": "Spitze!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Wie hast Du denn\ndas nur hingekriegt?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Irre Story!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich sag nur, daß ein vergeßlicher\nRollstuhlfahrer und ein türkischer\nFußballspieler mitgemacht haben..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Upps!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Hört sich wild an!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Ich werds dir irgendwann\nmal etwas genauer erzählen!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich muß jetzt nämlich heim!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Okay und danke nochmals!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Wir sehen uns morgen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Aber sicher!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "text": "Dann machs mal gut, Karsten!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      9
+     ],
+     "stream": [
+      {
+       "text": "Machs besser, Heike."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Und grüß den Klaus!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 129
+      },
+      {
+       "text": "Aber klar, Karsten."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Surprise, surprise!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Hallo, Karsten."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Was ist denn los?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Schau und staune!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 106
+      },
+      {
+       "op": 3,
+       "arg": 56
+      },
+      {
+       "op": 3,
+       "arg": 13
+      },
+      {
+       "text": "Das ist ja eine Lichtorgel!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Das geilste Techno-Teil\nweit und breit, mein Lieber!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Jetzt bin ich aber platt!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 17
+      },
+      {
+       "text": "Hast Du 'ne Disco ausgeräumt?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Nee, hab ich von Ralf, dem\nRollstuhlfahrer mit dem Bohrer!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "text": "Heiße Sache!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich hoffe, Du hast diesen\nRalf auch zu uns eingeladen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      9
+     ],
+     "stream": [
+      {
+       "text": "Klar doch."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Er meinte, wenn er Zeit hat,\ndann rollt er mal hier vorbei!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      10
+     ],
+     "stream": [
+      {
+       "text": "Scheint ein toller Typ zu sein."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      11
+     ],
+     "stream": [
+      {
+       "text": "Braucht ihr noch Hilfe?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      12
+     ],
+     "stream": [
+      {
+       "text": "Nee, wir kommen gut voran."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      13
+     ],
+     "stream": [
+      {
+       "text": "Man siehts auch!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      14
+     ],
+     "stream": [
+      {
+       "text": "So, ich werd die Lichtorgel\nmal gleich nach hinten bringen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      15
+     ],
+     "stream": [
+      {
+       "text": "Tu das mal, Klaus."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich verdrück mich dann mal!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      16
+     ],
+     "stream": [
+      {
+       "text": "Machs gut, Mann mit dem\ngoldenen Organisationshändchen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 110
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Grins! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 129
+      },
+      {
+       "text": "Machs mal besser, Klaus!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Hallöchen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Hallo, Karsten."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Na, was steht an?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Braucht ihr noch Hilfe?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Eigentlich nicht."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Wir kommen zur Zeit\nziemlich gut voran."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Sieht mir auch so aus."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Dann schwirr ich ab!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Machs gut, Karsten."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 129
+      },
+      {
+       "text": "Machs besser, Klaus!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Na, wie läuft der Laden?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 17
+      },
+      {
+       "text": "Könnte nicht besser sein!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Dann kann ich wohl\nnix für euch tun, was?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Absolut nichts."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aber danke fürs Angebot!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Just call..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Ich werds mir merken, wenn\nwas Dringendes anfällt!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Dann troll ich mich mal!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "text": "Machs gut!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 129
+      },
+      {
+       "text": "Machs besser!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Tagchen, Leute!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "text": "Hallo, Karsten."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Ich hab gerade nichts zu tun und\nwollte mal fragen, wie's so aussieht?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Sehr gut!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Also braucht ihr meine\nHilfe momentan nicht?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Nein, nicht nötig."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Okay, dann werde ich mich mal\nwieder auf die Socken machen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "text": "Machs gut!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 129
+      },
+      {
+       "text": "Machts besser, Leute."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Hallo, Klaus!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Hallo, Karsten!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Ihr kommt wohl gut voran?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Klar."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Helfen auch alle mit."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Braucht ihr noch was?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Zur Zeit ist alles da."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Dann geh ich mal wieder."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "text": "Machs gut, Karsten."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 129
+      },
+      {
+       "text": "Machs besser, Klaus."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "text": "Hallöchen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Hallo, Karsten."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Na, was steht an?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Braucht ihr noch Hilfe?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Eigentlich nicht."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Wir kommen zur Zeit\nziemlich gut voran."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Sieht mir auch so aus."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Dann schwirr ich ab!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Machs gut, Karsten."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 129
+      },
+      {
+       "text": "Machs besser, Heike!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Na, wie läuft der Laden?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 17
+      },
+      {
+       "text": "Könnte nicht besser sein!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Dann kann ich wohl\nnix für euch tun, was?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Absolut nichts."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aber danke für's Angebot!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Just call..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Ich werds mir merken, wenn\nwas Dringendes anfällt!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Dann troll ich mich mal!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "text": "Machs gut!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 129
+      },
+      {
+       "text": "Machs besser!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Tagchen, Heike!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Hallo, Karsten."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Ich hab gerade nichts zu tun und\nwollte mal fragen, wie's so ausieht?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Sehr gut!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Also braucht ihr meine\nHilfe momentan nicht?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Nein, nicht nötig."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Okay, dann werde ich mich mal\nwieder auf die Socken machen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "text": "Machs gut!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 129
+      },
+      {
+       "text": "Machts besser, Leute."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Hallo, Heike!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Hallo, Karsten!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Ihr kommt wohl gut voran?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Klar."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Helfen auch alle mit."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Braucht ihr noch was?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Zur Zeit ist alles da."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Dann geh ich mal wieder."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "text": "Machs gut, Karsten."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 129
+      },
+      {
+       "text": "Machs besser, Heike."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hotspots": [],
+ "scene": {
+  "size": [
+   320,
+   128
+  ],
+  "grid": [
+   20,
+   8
+  ],
+  "sprites": 218,
+  "layers": [
+   {
+    "tilemapAt": 53643,
+    "objects": [
+     {
+      "id": 213,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 127,
+      "y": 22,
+      "sprite": 8,
+      "spriteB": 8,
+      "frame": 0,
+      "frames": 2,
+      "mode": 3,
+      "delay": 30,
+      "raw": "020001007f0016000000080008000000000003d51e0200000000000000000000"
+     },
+     {
+      "id": 212,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 95,
+      "y": 68,
+      "sprite": 10,
+      "spriteB": 10,
+      "frame": 0,
+      "frames": 2,
+      "mode": 3,
+      "delay": 30,
+      "raw": "020001005f00440000000a000a000000000003d41e0200000000000000000000"
+     },
+     {
+      "id": 210,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 136,
+      "y": 69,
+      "sprite": 12,
+      "spriteB": 12,
+      "frame": 0,
+      "frames": 4,
+      "mode": 0,
+      "delay": 0,
+      "raw": "020001008800450000000c000c000000000000d2000400000000000000000000"
+     },
+     {
+      "id": 211,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 136,
+      "y": 76,
+      "sprite": 16,
+      "spriteB": 16,
+      "frame": 0,
+      "frames": 3,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0200010088004c000000100010000000000000d3000300000000000000000000"
+     }
+    ]
+   },
+   {
+    "tilemapAt": 57968,
+    "objects": [
+     {
+      "id": 203,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 262,
+      "y": 83,
+      "sprite": 179,
+      "spriteB": 179,
+      "frame": 0,
+      "frames": 4,
+      "mode": 0,
+      "delay": 0,
+      "raw": "02000100060153000000b300b3000000000000cb000400000000000000000000"
+     },
+     {
+      "id": 204,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 262,
+      "y": 89,
+      "sprite": 183,
+      "spriteB": 183,
+      "frame": 0,
+      "frames": 2,
+      "mode": 0,
+      "delay": 0,
+      "raw": "02000100060159000000b700b7000000000000cc000200000000000000000000"
+     },
+     {
+      "id": 205,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 242,
+      "y": 87,
+      "sprite": 185,
+      "spriteB": 185,
+      "frame": 0,
+      "frames": 3,
+      "mode": 3,
+      "delay": 23,
+      "raw": "02000100f20057000000b900b9000000000003cd170300000000000000000000"
+     }
+    ]
+   },
+   {
+    "tilemapAt": 0,
+    "objects": [
+     {
+      "id": 216,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 0,
+      "y": 60,
+      "sprite": 198,
+      "spriteB": 198,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0200010000003c000000c600c6000000000000d8000100000000000000000000"
+     },
+     {
+      "id": 207,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 125,
+      "y": 79,
+      "sprite": 199,
+      "spriteB": 199,
+      "frame": 0,
+      "frames": 5,
+      "mode": 0,
+      "delay": 0,
+      "raw": "020000007d004f000000c700c7000000000000cf000500000000000000000000"
+     },
+     {
+      "id": 208,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 125,
+      "y": 86,
+      "sprite": 204,
+      "spriteB": 204,
+      "frame": 0,
+      "frames": 3,
+      "mode": 0,
+      "delay": 0,
+      "raw": "020000007d0056000000cc00cc000000000000d0000300000000000000000000"
+     },
+     {
+      "id": 200,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 130,
+      "y": 83,
+      "sprite": 207,
+      "spriteB": 207,
+      "frame": 0,
+      "frames": 6,
+      "mode": 0,
+      "delay": 0,
+      "raw": "02000000820053000000cf00cf000000000000c8000600000000000000000000"
+     },
+     {
+      "id": 201,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 130,
+      "y": 92,
+      "sprite": 213,
+      "spriteB": 213,
+      "frame": 0,
+      "frames": 5,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0200000082005c000000d500d5000000000000c9000500000000000000000000"
+     }
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "id": 202,
+    "type": 6,
+    "flags": 0,
+    "x": 87,
+    "y": 69,
+    "sprite": 1,
+    "frames": 7,
+    "mode": 0,
+    "speed": 17,
+    "raw": "06000002570045000000010001000001000100ca11070000000000000000000000000000000000000000000000000000"
+   }
+  ],
+  "palette": "000000fcfcfcecd0b4e0c4a8d8b89cccb094c4a488bc987cb09074a8846ca07c609474588c68508060487858407050386448345c3c2c5438244830204028183420142c181024140ca88458a07c5098744c906c448c64408460387c5834745030704c2c6844246040205c381c5434184c2c1444281040241038200c341c083018042c1404281000240c002008001c0800f4fcfce0f8fcd0f4fcbcf0fcace8fca07c00946c00885c007c5000704000643800582c00502400401c00301400200c00a48c709880688c746080685478604c6c5444604c405440384c3830f8cc74b4ac009c9c008484006868004c4c00303000f4f4f4ececece4e4e4dcdcdcd4d4d4ccccccc8c8c8c0c0c0b8b8b8b0b0b0a8a8a8a0a0a09c9c9c9494948c8c8c8484847c7c7c7474747070706868686060605858585050504848484040403c3c3c3434342c2c2c2424241c1c1c141414101010ecdcd8dcccc8d0bcb8c0aca8b4a098a8908c98847c8c78707c6860705c5464504854443c483830382c282c201c201814"
+ }
+}

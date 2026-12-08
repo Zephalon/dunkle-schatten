@@ -1,0 +1,480 @@
+{
+ "entries": [
+  {
+   "hotspot": 200,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Drüberklettern? In den Ferien\nwill ich hier nicht mal rein."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 200,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Stein für Stein? Da bin ich\nbis zur Rente beschäftigt."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 201,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Die Schultür bleibt,\nwo sie ist. Leider."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "look",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Herr Becker. Sogar in den Ferien in\nder Schule. Der kann nicht anders."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Einer von den Lehrern,\ndie man was fragen kann."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "use",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Lehrer benutzt man\nnicht. Man fragt sie was."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "take",
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Der Becker gehört zur\nSchule wie die Tafel."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "give",
+   "item": 11,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Lehrer bestechen? In den Ferien\nlohnt sich das nicht mal."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "give",
+   "item": 22,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Lokum? Danke, aber das ist\ndoch sicher für jemand anderen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "give",
+   "item": 6,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Aus der Türkei? Ein schönes Stück."
+        },
+        {
+         "page": true
+        },
+        {
+         "text": "Geschenkt bekommen?\nDann heb es gut auf."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "give",
+   "item": 14,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Sprühdosen in Schülerhand.\nDiesmal hab ich nichts dagegen."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "give",
+   "item": 7,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Den hab ich Dir doch gerade gegeben.\nAb damit in die Fabrikhalle!"
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "give",
+   "item": 17,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Eine Schatzkarte? In deinem Alter?"
+        },
+        {
+         "page": true
+        },
+        {
+         "text": "Im Ernst, Karsten: Paß auf dich auf."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "give",
+   "item": 4,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Gummihandschuhe? Du hast\ndoch was vor, Karsten."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "give",
+   "item": 10,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Um Himmels willen, mach\ndas bloß nicht auf!"
+        },
+        {
+         "page": true
+        },
+        {
+         "text": "Das fehlt bei uns in\nder Chemiesammlung.\nDarüber reden wir noch."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "useWith",
+   "item": 14,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 2,
+       "next": [],
+       "stream": [
+        {
+         "text": "Die Mauer, Karsten. Nicht ich."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hotspot": 202,
+   "verb": "useWith",
+   "item": 7,
+   "mode": "escalate",
+   "perDay": false,
+   "original": {
+    "source": "none"
+   },
+   "stages": [
+    {
+     "segments": [
+      {
+       "kind": 1,
+       "next": [],
+       "stream": [
+        {
+         "text": "Den hat er mir gerade geschenkt. Ins\nMusikzimmer kommt der nicht zurück."
+        },
+        {
+         "page": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

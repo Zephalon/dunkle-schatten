@@ -1,0 +1,4768 @@
+[
+ {
+  "index": 1,
+  "chunk": 0,
+  "type": 1,
+  "baseChunk": null,
+  "name": "Karte",
+  "exits": [
+   {
+    "hotspot": 203,
+    "room": 3
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 203,
+    "room": 3
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   200
+  ],
+  "main": "f_0060_008e",
+  "callback": "f_0060_01c6",
+  "hook": null,
+  "handlers": [
+   {
+    "verb": 13,
+    "phases": 4,
+    "target": 0,
+    "second": 0,
+    "fn": "f_0060_000a"
+   },
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 202,
+    "second": 0,
+    "fn": "f_0060_007e"
+   },
+   {
+    "verb": 4,
+    "phases": 2,
+    "target": -4,
+    "second": 0,
+    "fn": "f_0060_0062"
+   },
+   {
+    "verb": 0,
+    "phases": 1,
+    "target": -4,
+    "second": 0,
+    "fn": "f_0060_0070"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 2,
+  "chunk": 1,
+  "type": 2,
+  "baseChunk": null,
+  "name": "Zimmer",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 3
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 3
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_0089_0079",
+  "callback": "f_0089_018b",
+  "hook": null,
+  "handlers": [
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 200,
+    "second": 0,
+    "fn": "f_0089_0002"
+   },
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 203,
+    "second": 0,
+    "fn": "f_0089_0036"
+   },
+   {
+    "verb": 12,
+    "phases": 4,
+    "target": 1,
+    "second": 0,
+    "fn": "f_0089_0069"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 3,
+  "chunk": 2,
+  "type": 2,
+  "baseChunk": null,
+  "name": "Küche",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 2
+   },
+   {
+    "hotspot": 101,
+    "room": 4
+   },
+   {
+    "hotspot": 109,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 2
+   },
+   {
+    "hotspot": 101,
+    "room": 4
+   },
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   200
+  ],
+  "main": "f_00d2_00dc",
+  "callback": "f_00d2_0205",
+  "hook": null,
+  "handlers": [
+   {
+    "verb": 10,
+    "phases": 4,
+    "target": 100,
+    "second": 0,
+    "fn": "f_00d2_004b"
+   },
+   {
+    "verb": 7,
+    "phases": 4,
+    "target": 100,
+    "second": 0,
+    "fn": "f_00d2_004b"
+   },
+   {
+    "verb": 10,
+    "phases": 4,
+    "target": 101,
+    "second": 0,
+    "fn": "f_00d2_0004"
+   },
+   {
+    "verb": 7,
+    "phases": 4,
+    "target": 101,
+    "second": 0,
+    "fn": "f_00d2_0004"
+   },
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 200,
+    "second": 0,
+    "fn": "f_00d2_0068"
+   },
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 203,
+    "second": 0,
+    "fn": "f_00d2_00b4"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 4,
+  "chunk": 3,
+  "type": 2,
+  "baseChunk": null,
+  "name": "Wohnzimmer",
+  "exits": [
+   {
+    "hotspot": 101,
+    "room": 3
+   },
+   {
+    "hotspot": 105,
+    "room": 22
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 101,
+    "room": 3
+   },
+   {
+    "hotspot": 105,
+    "room": 22
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   200,
+   130,
+   202
+  ],
+  "main": "f_0100_0073",
+  "callback": "f_0100_0240",
+  "hook": "f_0100_01fc",
+  "handlers": [
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 200,
+    "second": 0,
+    "fn": "f_0100_0001"
+   },
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 202,
+    "second": 0,
+    "fn": "f_0100_0058"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 202,
+    "second": 0,
+    "fn": "f_0100_0058"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 5,
+  "chunk": 4,
+  "type": 2,
+  "baseChunk": null,
+  "name": "Ralf",
+  "exits": [
+   {
+    "hotspot": 109,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   128
+  ],
+  "main": "f_0140_0057",
+  "callback": "f_0140_00bb",
+  "hook": null,
+  "handlers": [
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 128,
+    "second": 0,
+    "fn": "f_0140_0009"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "index": 6,
+  "chunk": 5,
+  "type": 1,
+  "baseChunk": null,
+  "name": "Straße",
+  "exits": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 100,
+    "room": 7
+   },
+   {
+    "hotspot": 108,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 100,
+    "room": 7
+   },
+   {
+    "hotspot": 108,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   128,
+   100,
+   100
+  ],
+  "main": "f_0158_00a7",
+  "callback": "f_0158_01d2",
+  "hook": "f_0158_01ae",
+  "handlers": [
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 100,
+    "second": 0,
+    "fn": "f_0158_000e"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 7,
+  "chunk": 6,
+  "type": 2,
+  "baseChunk": null,
+  "name": "Jörg",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 6
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 6
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   129
+  ],
+  "main": "f_018b_0061",
+  "callback": "f_018b_00fe",
+  "hook": null,
+  "handlers": [
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 129,
+    "second": 0,
+    "fn": "f_018b_0009"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 8,
+  "chunk": 7,
+  "type": 2,
+  "baseChunk": null,
+  "name": "JZ",
+  "exits": [
+   {
+    "hotspot": 109,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   200,
+   207
+  ],
+  "main": "f_01ad_000f",
+  "callback": "f_01ad_035f",
+  "hook": "f_01ad_0337",
+  "handlers": [],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 9,
+  "chunk": 8,
+  "type": 2,
+  "baseChunk": null,
+  "name": "Laden",
+  "exits": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 108,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 108,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   200,
+   131
+  ],
+  "main": "f_020c_0071",
+  "callback": "f_020c_0313",
+  "hook": "f_020c_0296",
+  "handlers": [
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 200,
+    "second": 0,
+    "fn": "f_020c_0002"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 10,
+  "chunk": 9,
+  "type": 2,
+  "baseChunk": null,
+  "name": "Monopol",
+  "exits": [
+   {
+    "hotspot": 109,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   201,
+   200,
+   205,
+   207,
+   209,
+   202,
+   213,
+   217,
+   204
+  ],
+  "main": "f_025e_0175",
+  "callback": "f_025e_0371",
+  "hook": null,
+  "handlers": [
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 200,
+    "second": 0,
+    "fn": "f_025e_000a"
+   },
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 201,
+    "second": 0,
+    "fn": "f_025e_0033"
+   },
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 130,
+    "second": 0,
+    "fn": "f_025e_0070"
+   },
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 131,
+    "second": 0,
+    "fn": "f_025e_00a5"
+   },
+   {
+    "verb": 9,
+    "phases": 32,
+    "target": 21,
+    "second": 131,
+    "fn": "f_025e_010e"
+   },
+   {
+    "verb": 9,
+    "phases": 32,
+    "target": 16,
+    "second": 131,
+    "fn": "f_025e_012e"
+   },
+   {
+    "verb": 9,
+    "phases": 32,
+    "target": 0,
+    "second": 131,
+    "fn": "f_025e_0165"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "index": 11,
+  "chunk": 10,
+  "type": 1,
+  "baseChunk": null,
+  "name": "Schule",
+  "exits": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 200,
+    "room": 12
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 200,
+    "room": 12
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   202
+  ],
+  "main": "f_02ad_0101",
+  "callback": "f_02ad_0219",
+  "hook": null,
+  "handlers": [
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 202,
+    "second": 0,
+    "fn": "f_02ad_002f"
+   },
+   {
+    "verb": 9,
+    "phases": 32,
+    "target": 20,
+    "second": 202,
+    "fn": "f_02ad_0001"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 201,
+    "second": 0,
+    "fn": "f_02ad_00b5"
+   },
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 201,
+    "second": 0,
+    "fn": "f_02ad_00b5"
+   },
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 200,
+    "second": 0,
+    "fn": "f_02ad_00dd"
+   },
+   {
+    "verb": 5,
+    "phases": 32,
+    "target": 14,
+    "second": 200,
+    "fn": "f_02ad_00f1"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "index": 12,
+  "chunk": 11,
+  "type": 1,
+  "baseChunk": null,
+  "name": "Mauer",
+  "exits": [
+   {
+    "hotspot": 200,
+    "room": 11
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 200,
+    "room": 11
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_02e5_0071",
+  "callback": null,
+  "hook": "f_02e5_017c",
+  "handlers": [
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 14,
+    "second": 0,
+    "fn": "f_02e5_0008"
+   },
+   {
+    "verb": 5,
+    "phases": 32,
+    "target": 14,
+    "second": 201,
+    "fn": "f_02e5_0008"
+   },
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 201,
+    "second": 0,
+    "fn": "f_02e5_0042"
+   },
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 200,
+    "second": 0,
+    "fn": "f_02e5_005d"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 13,
+  "chunk": 12,
+  "type": 2,
+  "baseChunk": null,
+  "name": "Werkstatt",
+  "exits": [
+   {
+    "hotspot": 109,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   200,
+   129,
+   202
+  ],
+  "main": "f_02fd_001e",
+  "callback": "f_02fd_01d9",
+  "hook": "f_02fd_01d4",
+  "handlers": [
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 129,
+    "second": 0,
+    "fn": "f_02fd_000e"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "index": 14,
+  "chunk": 13,
+  "type": 1,
+  "baseChunk": null,
+  "name": "Bogenstraße",
+  "exits": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 108,
+    "room": 1
+   },
+   {
+    "hotspot": 107,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 108,
+    "room": 1
+   },
+   {
+    "hotspot": 107,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   132,
+   132
+  ],
+  "main": "f_0333_0082",
+  "callback": "f_0333_015c",
+  "hook": "f_0333_00e8",
+  "handlers": [
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 200,
+    "second": 0,
+    "fn": "f_0333_000d"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "index": 15,
+  "chunk": 14,
+  "type": 1,
+  "baseChunk": null,
+  "name": "Brand",
+  "exits": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 108,
+    "room": 1
+   },
+   {
+    "hotspot": 107,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 108,
+    "room": 1
+   },
+   {
+    "hotspot": 107,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   200,
+   207
+  ],
+  "main": "f_035c_0009",
+  "callback": "f_035c_00dd",
+  "hook": null,
+  "handlers": [],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 16,
+  "chunk": 15,
+  "type": 2,
+  "baseChunk": null,
+  "name": "Krankenhaus",
+  "exits": [
+   {
+    "hotspot": 109,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   132,
+   200
+  ],
+  "main": "f_0373_004b",
+  "callback": "f_0373_00da",
+  "hook": null,
+  "handlers": [
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 200,
+    "second": 0,
+    "fn": "f_0373_0006"
+   },
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 132,
+    "second": 0,
+    "fn": "f_0373_0027"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "index": 17,
+  "chunk": 16,
+  "type": 1,
+  "baseChunk": null,
+  "name": "Kiosk",
+  "exits": [
+   {
+    "hotspot": 107,
+    "room": 1
+   },
+   {
+    "hotspot": 108,
+    "room": 1
+   },
+   {
+    "hotspot": 109,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 107,
+    "room": 1
+   },
+   {
+    "hotspot": 108,
+    "room": 1
+   },
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   201,
+   203
+  ],
+  "main": "f_0395_00a8",
+  "callback": "f_0395_015c",
+  "hook": null,
+  "handlers": [
+   {
+    "verb": 2,
+    "phases": 4,
+    "target": 201,
+    "second": 0,
+    "fn": "f_0395_0006"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "index": 18,
+  "chunk": 17,
+  "type": 1,
+  "baseChunk": null,
+  "name": "Ruine",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 30
+   },
+   {
+    "hotspot": 101,
+    "room": 40
+   },
+   {
+    "hotspot": 102,
+    "room": 30
+   },
+   {
+    "hotspot": 103,
+    "room": 19
+   },
+   {
+    "hotspot": 109,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 30
+   },
+   {
+    "hotspot": 101,
+    "room": 40
+   },
+   {
+    "hotspot": 102,
+    "room": 30
+   },
+   {
+    "hotspot": 103,
+    "room": 19
+   },
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   103,
+   201
+  ],
+  "main": "f_03b9_003e",
+  "callback": null,
+  "hook": null,
+  "handlers": [
+   {
+    "verb": 10,
+    "phases": 4,
+    "target": 103,
+    "second": 0,
+    "fn": "f_03b9_0003"
+   },
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_03b9_001e"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_03b9_001e"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 19,
+  "chunk": 18,
+  "type": 2,
+  "baseChunk": null,
+  "name": "In der Ruine",
+  "exits": [
+   {
+    "hotspot": 103,
+    "room": 18
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 103,
+    "room": 18
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_03c7_0059",
+  "callback": null,
+  "hook": null,
+  "handlers": [
+   {
+    "verb": 12,
+    "phases": 4,
+    "target": 20,
+    "second": 0,
+    "fn": "f_03c7_000d"
+   },
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 200,
+    "second": 0,
+    "fn": "f_03c7_0039"
+   },
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 201,
+    "second": 0,
+    "fn": "f_03c7_0049"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "index": 21,
+  "chunk": 20,
+  "type": 1,
+  "baseChunk": null,
+  "name": "Schuppen",
+  "exits": [
+   {
+    "hotspot": 105,
+    "room": 23
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 105,
+    "room": 23
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_03d2_00f7",
+  "callback": null,
+  "hook": null,
+  "handlers": [
+   {
+    "verb": 5,
+    "phases": 32,
+    "target": 2,
+    "second": 200,
+    "fn": "f_03d2_0000"
+   },
+   {
+    "verb": 5,
+    "phases": 32,
+    "target": 3,
+    "second": 200,
+    "fn": "f_03d2_0032"
+   },
+   {
+    "verb": 5,
+    "phases": 32,
+    "target": 4,
+    "second": 10,
+    "fn": "f_03d2_005a"
+   },
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 200,
+    "second": 0,
+    "fn": "f_03d2_00dc"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 22,
+  "chunk": 21,
+  "type": 2,
+  "baseChunk": null,
+  "name": "Stammtisch",
+  "exits": [
+   {
+    "hotspot": 105,
+    "room": 4
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 105,
+    "room": 4
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   200,
+   202,
+   204
+  ],
+  "main": "f_03e6_000e",
+  "callback": "f_03e6_0072",
+  "hook": null,
+  "handlers": [],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 23,
+  "chunk": 22,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "Wald",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 30
+   },
+   {
+    "hotspot": 101,
+    "room": 30
+   },
+   {
+    "hotspot": 105,
+    "room": 21
+   },
+   {
+    "hotspot": 109,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 30
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 101,
+    "room": 30
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 105,
+    "room": 21
+   },
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_03f1_0061",
+  "callback": "f_03f1_00d2",
+  "hook": "f_03f1_00cd",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_03f1_0008"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_03f1_0008"
+   },
+   {
+    "verb": 7,
+    "phases": 4,
+    "target": 105,
+    "second": 0,
+    "fn": "f_03f1_0018"
+   },
+   {
+    "verb": 5,
+    "phases": 32,
+    "target": 13,
+    "second": 105,
+    "fn": "f_03f1_0041"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 24,
+  "chunk": 23,
+  "type": 2,
+  "baseChunk": null,
+  "name": "JZ(1)",
+  "exits": [
+   {
+    "hotspot": 109,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   200,
+   207
+  ],
+  "main": "f_01ad_000f",
+  "callback": "f_01ad_035f",
+  "hook": "f_01ad_0337",
+  "handlers": [],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 25,
+  "chunk": 24,
+  "type": 2,
+  "baseChunk": null,
+  "name": "JZ(2)",
+  "exits": [
+   {
+    "hotspot": 109,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   200,
+   207
+  ],
+  "main": "f_01ad_000f",
+  "callback": "f_01ad_035f",
+  "hook": "f_01ad_0337",
+  "handlers": [],
+  "unk": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "index": 26,
+  "chunk": 25,
+  "type": 2,
+  "baseChunk": null,
+  "name": "JZ(3)",
+  "exits": [
+   {
+    "hotspot": 109,
+    "room": 1
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   200,
+   207
+  ],
+  "main": "f_01ad_000f",
+  "callback": "f_01ad_035f",
+  "hook": "f_01ad_0337",
+  "handlers": [],
+  "unk": [
+   0,
+   0,
+   5
+  ]
+ },
+ {
+  "index": 27,
+  "chunk": 26,
+  "type": 5,
+  "baseChunk": null,
+  "name": "F1",
+  "exits": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 100,
+    "room": 28
+   },
+   {
+    "hotspot": 101,
+    "room": 29
+   },
+   {
+    "hotspot": 102,
+    "room": 28
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 109,
+    "room": 1
+   },
+   {
+    "hotspot": 100,
+    "room": 28
+   },
+   {
+    "hotspot": 101,
+    "room": 29
+   },
+   {
+    "hotspot": 102,
+    "room": 28
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   200,
+   132,
+   128
+  ],
+  "main": "f_03fe_000f",
+  "callback": "f_03fe_033a",
+  "hook": null,
+  "handlers": [],
+  "unk": [
+   0,
+   0,
+   5
+  ]
+ },
+ {
+  "index": 28,
+  "chunk": 27,
+  "type": 5,
+  "baseChunk": null,
+  "name": "F2",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 27
+   },
+   {
+    "hotspot": 102,
+    "room": 27
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 27
+   },
+   {
+    "hotspot": 102,
+    "room": 27
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   200
+  ],
+  "main": "f_046c_0006",
+  "callback": "f_046c_00c5",
+  "hook": null,
+  "handlers": [],
+  "unk": [
+   0,
+   0,
+   5
+  ]
+ },
+ {
+  "index": 29,
+  "chunk": 28,
+  "type": 5,
+  "baseChunk": null,
+  "name": "F3",
+  "exits": [
+   {
+    "hotspot": 101,
+    "room": 27
+   },
+   {
+    "hotspot": 102,
+    "room": 27
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 101,
+    "room": 27
+   },
+   {
+    "hotspot": 102,
+    "room": 27
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [
+   202,
+   200
+  ],
+  "main": "f_0485_000e",
+  "callback": "f_0485_01c6",
+  "hook": null,
+  "handlers": [],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 30,
+  "chunk": 29,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 35
+   },
+   {
+    "hotspot": 103,
+    "room": 33
+   },
+   {
+    "hotspot": 104,
+    "room": 32
+   },
+   {
+    "hotspot": 101,
+    "room": 31
+   },
+   {
+    "hotspot": 102,
+    "room": 18
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 35
+   },
+   {
+    "hotspot": 103,
+    "room": 33
+   },
+   {
+    "hotspot": 104,
+    "room": 32
+   },
+   {
+    "hotspot": 101,
+    "room": 31
+   },
+   {
+    "hotspot": 102,
+    "room": 18
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 31,
+  "chunk": 30,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 39
+   },
+   {
+    "hotspot": 101,
+    "room": 30
+   },
+   {
+    "hotspot": 104,
+    "room": 34
+   },
+   {
+    "hotspot": 103,
+    "room": 32
+   },
+   {
+    "hotspot": 102,
+    "room": 33
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 39
+   },
+   {
+    "hotspot": 101,
+    "room": 30
+   },
+   {
+    "hotspot": 104,
+    "room": 34
+   },
+   {
+    "hotspot": 103,
+    "room": 32
+   },
+   {
+    "hotspot": 102,
+    "room": 33
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 32,
+  "chunk": 31,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 34
+   },
+   {
+    "hotspot": 103,
+    "room": 31
+   },
+   {
+    "hotspot": 102,
+    "room": 35
+   },
+   {
+    "hotspot": 101,
+    "room": 34
+   },
+   {
+    "hotspot": 104,
+    "room": 30
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 34
+   },
+   {
+    "hotspot": 103,
+    "room": 31
+   },
+   {
+    "hotspot": 102,
+    "room": 35
+   },
+   {
+    "hotspot": 101,
+    "room": 34
+   },
+   {
+    "hotspot": 104,
+    "room": 30
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 33,
+  "chunk": 32,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 30
+   },
+   {
+    "hotspot": 101,
+    "room": 38
+   },
+   {
+    "hotspot": 102,
+    "room": 31
+   },
+   {
+    "hotspot": 103,
+    "room": 30
+   },
+   {
+    "hotspot": 104,
+    "room": 36
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 30
+   },
+   {
+    "hotspot": 101,
+    "room": 38
+   },
+   {
+    "hotspot": 102,
+    "room": 31
+   },
+   {
+    "hotspot": 103,
+    "room": 30
+   },
+   {
+    "hotspot": 104,
+    "room": 36
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 34,
+  "chunk": 33,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 18
+   },
+   {
+    "hotspot": 101,
+    "room": 32
+   },
+   {
+    "hotspot": 102,
+    "room": 38
+   },
+   {
+    "hotspot": 103,
+    "room": 37
+   },
+   {
+    "hotspot": 104,
+    "room": 31
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 18
+   },
+   {
+    "hotspot": 101,
+    "room": 32
+   },
+   {
+    "hotspot": 102,
+    "room": 38
+   },
+   {
+    "hotspot": 103,
+    "room": 37
+   },
+   {
+    "hotspot": 104,
+    "room": 31
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 35,
+  "chunk": 34,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 37
+   },
+   {
+    "hotspot": 101,
+    "room": 36
+   },
+   {
+    "hotspot": 104,
+    "room": 39
+   },
+   {
+    "hotspot": 103,
+    "room": 38
+   },
+   {
+    "hotspot": 102,
+    "room": 32
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 37
+   },
+   {
+    "hotspot": 101,
+    "room": 36
+   },
+   {
+    "hotspot": 104,
+    "room": 39
+   },
+   {
+    "hotspot": 103,
+    "room": 38
+   },
+   {
+    "hotspot": 102,
+    "room": 32
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 36,
+  "chunk": 35,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 31
+   },
+   {
+    "hotspot": 102,
+    "room": 37
+   },
+   {
+    "hotspot": 104,
+    "room": 33
+   },
+   {
+    "hotspot": 101,
+    "room": 35
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 31
+   },
+   {
+    "hotspot": 102,
+    "room": 37
+   },
+   {
+    "hotspot": 104,
+    "room": 33
+   },
+   {
+    "hotspot": 101,
+    "room": 35
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 37,
+  "chunk": 36,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 18
+   },
+   {
+    "hotspot": 103,
+    "room": 34
+   },
+   {
+    "hotspot": 102,
+    "room": 36
+   },
+   {
+    "hotspot": 104,
+    "room": 38
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 18
+   },
+   {
+    "hotspot": 103,
+    "room": 34
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 102,
+    "room": 36
+   },
+   {
+    "hotspot": 104,
+    "room": 38
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 38,
+  "chunk": 37,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 36
+   },
+   {
+    "hotspot": 103,
+    "room": 35
+   },
+   {
+    "hotspot": 104,
+    "room": 37
+   },
+   {
+    "hotspot": 101,
+    "room": 33
+   },
+   {
+    "hotspot": 102,
+    "room": 34
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 36
+   },
+   {
+    "hotspot": 103,
+    "room": 35
+   },
+   {
+    "hotspot": 104,
+    "room": 37
+   },
+   {
+    "hotspot": 101,
+    "room": 33
+   },
+   {
+    "hotspot": 102,
+    "room": 34
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 39,
+  "chunk": 38,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 18
+   },
+   {
+    "hotspot": 104,
+    "room": 35
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 18
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 104,
+    "room": 35
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 40,
+  "chunk": 39,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 30
+   },
+   {
+    "hotspot": 101,
+    "room": 18
+   },
+   {
+    "hotspot": 102,
+    "room": 46
+   },
+   {
+    "hotspot": 103,
+    "room": 41
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 30
+   },
+   {
+    "hotspot": 101,
+    "room": 18
+   },
+   {
+    "hotspot": 102,
+    "room": 46
+   },
+   {
+    "hotspot": 103,
+    "room": 41
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 41,
+  "chunk": 40,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 43
+   },
+   {
+    "hotspot": 103,
+    "room": 40
+   },
+   {
+    "hotspot": 104,
+    "room": 47
+   },
+   {
+    "hotspot": 101,
+    "room": 42
+   },
+   {
+    "hotspot": 102,
+    "room": 45
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 43
+   },
+   {
+    "hotspot": 103,
+    "room": 40
+   },
+   {
+    "hotspot": 104,
+    "room": 47
+   },
+   {
+    "hotspot": 101,
+    "room": 42
+   },
+   {
+    "hotspot": 102,
+    "room": 45
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 42,
+  "chunk": 41,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 45
+   },
+   {
+    "hotspot": 101,
+    "room": 41
+   },
+   {
+    "hotspot": 104,
+    "room": 43
+   },
+   {
+    "hotspot": 103,
+    "room": 49
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 45
+   },
+   {
+    "hotspot": 101,
+    "room": 41
+   },
+   {
+    "hotspot": 104,
+    "room": 43
+   },
+   {
+    "hotspot": 103,
+    "room": 49
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 43,
+  "chunk": 42,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 48
+   },
+   {
+    "hotspot": 101,
+    "room": 47
+   },
+   {
+    "hotspot": 102,
+    "room": 44
+   },
+   {
+    "hotspot": 104,
+    "room": 42
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 48
+   },
+   {
+    "hotspot": 101,
+    "room": 47
+   },
+   {
+    "hotspot": 102,
+    "room": 44
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 104,
+    "room": 42
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 44,
+  "chunk": 43,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 50
+   },
+   {
+    "hotspot": 104,
+    "room": 45
+   },
+   {
+    "hotspot": 102,
+    "room": 43
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 50
+   },
+   {
+    "hotspot": 104,
+    "room": 45
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 102,
+    "room": 43
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 45,
+  "chunk": 44,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 43
+   },
+   {
+    "hotspot": 101,
+    "room": 46
+   },
+   {
+    "hotspot": 102,
+    "room": 41
+   },
+   {
+    "hotspot": 104,
+    "room": 44
+   },
+   {
+    "hotspot": 103,
+    "room": 47
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 43
+   },
+   {
+    "hotspot": 101,
+    "room": 46
+   },
+   {
+    "hotspot": 102,
+    "room": 41
+   },
+   {
+    "hotspot": 104,
+    "room": 44
+   },
+   {
+    "hotspot": 103,
+    "room": 47
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 46,
+  "chunk": 45,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 47
+   },
+   {
+    "hotspot": 104,
+    "room": 48
+   },
+   {
+    "hotspot": 101,
+    "room": 45
+   },
+   {
+    "hotspot": 102,
+    "room": 40
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 47
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 104,
+    "room": 48
+   },
+   {
+    "hotspot": 101,
+    "room": 45
+   },
+   {
+    "hotspot": 102,
+    "room": 40
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 47,
+  "chunk": 46,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 18
+   },
+   {
+    "hotspot": 102,
+    "room": 48
+   },
+   {
+    "hotspot": 103,
+    "room": 45
+   },
+   {
+    "hotspot": 101,
+    "room": 43
+   },
+   {
+    "hotspot": 104,
+    "room": 41
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 18
+   },
+   {
+    "hotspot": 102,
+    "room": 48
+   },
+   {
+    "hotspot": 103,
+    "room": 45
+   },
+   {
+    "hotspot": 101,
+    "room": 43
+   },
+   {
+    "hotspot": 104,
+    "room": 41
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 48,
+  "chunk": 47,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 18
+   },
+   {
+    "hotspot": 101,
+    "room": 49
+   },
+   {
+    "hotspot": 102,
+    "room": 47
+   },
+   {
+    "hotspot": 104,
+    "room": 46
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 18
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 101,
+    "room": 49
+   },
+   {
+    "hotspot": 102,
+    "room": 47
+   },
+   {
+    "hotspot": 104,
+    "room": 46
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 49,
+  "chunk": 48,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 46
+   },
+   {
+    "hotspot": 103,
+    "room": 42
+   },
+   {
+    "hotspot": 101,
+    "room": 48
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 46
+   },
+   {
+    "hotspot": 103,
+    "room": 42
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 101,
+    "room": 48
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 50,
+  "chunk": 49,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 40
+   },
+   {
+    "hotspot": 101,
+    "room": 54
+   },
+   {
+    "hotspot": 102,
+    "room": 51
+   },
+   {
+    "hotspot": 103,
+    "room": 52
+   },
+   {
+    "hotspot": 104,
+    "room": 53
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 40
+   },
+   {
+    "hotspot": 101,
+    "room": 54
+   },
+   {
+    "hotspot": 102,
+    "room": 51
+   },
+   {
+    "hotspot": 103,
+    "room": 52
+   },
+   {
+    "hotspot": 104,
+    "room": 53
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 51,
+  "chunk": 50,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 41
+   },
+   {
+    "hotspot": 103,
+    "room": 58
+   },
+   {
+    "hotspot": 104,
+    "room": 56
+   },
+   {
+    "hotspot": 101,
+    "room": 55
+   },
+   {
+    "hotspot": 102,
+    "room": 50
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 41
+   },
+   {
+    "hotspot": 103,
+    "room": 58
+   },
+   {
+    "hotspot": 104,
+    "room": 56
+   },
+   {
+    "hotspot": 101,
+    "room": 55
+   },
+   {
+    "hotspot": 102,
+    "room": 50
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 52,
+  "chunk": 51,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 42
+   },
+   {
+    "hotspot": 103,
+    "room": 50
+   },
+   {
+    "hotspot": 104,
+    "room": 55
+   },
+   {
+    "hotspot": 101,
+    "room": 57
+   },
+   {
+    "hotspot": 102,
+    "room": 56
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 42
+   },
+   {
+    "hotspot": 103,
+    "room": 50
+   },
+   {
+    "hotspot": 104,
+    "room": 55
+   },
+   {
+    "hotspot": 101,
+    "room": 57
+   },
+   {
+    "hotspot": 102,
+    "room": 56
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 53,
+  "chunk": 52,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 43
+   },
+   {
+    "hotspot": 103,
+    "room": 57
+   },
+   {
+    "hotspot": 104,
+    "room": 50
+   },
+   {
+    "hotspot": 101,
+    "room": 56
+   },
+   {
+    "hotspot": 102,
+    "room": 58
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 43
+   },
+   {
+    "hotspot": 103,
+    "room": 57
+   },
+   {
+    "hotspot": 104,
+    "room": 50
+   },
+   {
+    "hotspot": 101,
+    "room": 56
+   },
+   {
+    "hotspot": 102,
+    "room": 58
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 54,
+  "chunk": 53,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 44
+   },
+   {
+    "hotspot": 103,
+    "room": 55
+   },
+   {
+    "hotspot": 104,
+    "room": 58
+   },
+   {
+    "hotspot": 101,
+    "room": 50
+   },
+   {
+    "hotspot": 102,
+    "room": 57
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 44
+   },
+   {
+    "hotspot": 103,
+    "room": 55
+   },
+   {
+    "hotspot": 104,
+    "room": 58
+   },
+   {
+    "hotspot": 101,
+    "room": 50
+   },
+   {
+    "hotspot": 102,
+    "room": 57
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 55,
+  "chunk": 54,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 45
+   },
+   {
+    "hotspot": 101,
+    "room": 51
+   },
+   {
+    "hotspot": 102,
+    "room": 59
+   },
+   {
+    "hotspot": 103,
+    "room": 54
+   },
+   {
+    "hotspot": 104,
+    "room": 52
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 45
+   },
+   {
+    "hotspot": 101,
+    "room": 51
+   },
+   {
+    "hotspot": 102,
+    "room": 59
+   },
+   {
+    "hotspot": 103,
+    "room": 54
+   },
+   {
+    "hotspot": 104,
+    "room": 52
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 56,
+  "chunk": 55,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 46
+   },
+   {
+    "hotspot": 101,
+    "room": 53
+   },
+   {
+    "hotspot": 102,
+    "room": 52
+   },
+   {
+    "hotspot": 103,
+    "room": 59
+   },
+   {
+    "hotspot": 104,
+    "room": 51
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 46
+   },
+   {
+    "hotspot": 101,
+    "room": 53
+   },
+   {
+    "hotspot": 102,
+    "room": 52
+   },
+   {
+    "hotspot": 103,
+    "room": 59
+   },
+   {
+    "hotspot": 104,
+    "room": 51
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 57,
+  "chunk": 56,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 23
+   },
+   {
+    "hotspot": 101,
+    "room": 52
+   },
+   {
+    "hotspot": 102,
+    "room": 54
+   },
+   {
+    "hotspot": 103,
+    "room": 53
+   },
+   {
+    "hotspot": 104,
+    "room": 59
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 23
+   },
+   {
+    "hotspot": 101,
+    "room": 52
+   },
+   {
+    "hotspot": 102,
+    "room": 54
+   },
+   {
+    "hotspot": 103,
+    "room": 53
+   },
+   {
+    "hotspot": 104,
+    "room": 59
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 58,
+  "chunk": 57,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 48
+   },
+   {
+    "hotspot": 101,
+    "room": 59
+   },
+   {
+    "hotspot": 102,
+    "room": 53
+   },
+   {
+    "hotspot": 103,
+    "room": 51
+   },
+   {
+    "hotspot": 104,
+    "room": 54
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 48
+   },
+   {
+    "hotspot": 101,
+    "room": 59
+   },
+   {
+    "hotspot": 102,
+    "room": 53
+   },
+   {
+    "hotspot": 103,
+    "room": 51
+   },
+   {
+    "hotspot": 104,
+    "room": 54
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "index": 59,
+  "chunk": 58,
+  "type": 3,
+  "baseChunk": 19,
+  "name": "",
+  "exits": [
+   {
+    "hotspot": 100,
+    "room": 49
+   },
+   {
+    "hotspot": 103,
+    "room": 56
+   },
+   {
+    "hotspot": 104,
+    "room": 57
+   },
+   {
+    "hotspot": 101,
+    "room": 58
+   },
+   {
+    "hotspot": 102,
+    "room": 55
+   }
+  ],
+  "exitSlots": [
+   {
+    "hotspot": 100,
+    "room": 49
+   },
+   {
+    "hotspot": 103,
+    "room": 56
+   },
+   {
+    "hotspot": 104,
+    "room": 57
+   },
+   {
+    "hotspot": 101,
+    "room": 58
+   },
+   {
+    "hotspot": 102,
+    "room": 55
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   },
+   {
+    "hotspot": 0,
+    "room": 0
+   }
+  ],
+  "objects": [],
+  "main": "f_04b0_0223",
+  "callback": "f_04b0_0324",
+  "hook": "f_04b0_031f",
+  "handlers": [
+   {
+    "verb": 1,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   },
+   {
+    "verb": 4,
+    "phases": 4,
+    "target": 17,
+    "second": 0,
+    "fn": "f_04b0_0004"
+   }
+  ],
+  "unk": [
+   0,
+   0,
+   4
+  ]
+ }
+]

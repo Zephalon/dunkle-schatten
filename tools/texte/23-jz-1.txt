@@ -1,0 +1,193 @@
+# JZ(1) (room-23)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Klaus, Heike
+
+## Gespräche
+
+[Gespräch 1]
+ 0 Klaus: Das ging aber schnell!
+   # Auswahl 1, 2, 3
+ 1 ? Was, bitte, ging aber schnell?
+   # weiter bei 4
+ 2 ? Klar, da bin ich schon wieder!
+   # weiter bei 7
+ 3 ? Ich glaub, ich hab was vergessen!
+   # weiter bei 10
+ 4 Klaus: Na, das mit dem Werkzeug!
+ 5 Karsten: Schiet, das hab ich jetzt ganz verschwitzt!
+   + Sorry, Mann, ich schwirr gleich mal wieder ab!
+ 6 Klaus: Bis später, Karsten.
+   # Ende
+ 7 Klaus: Und?
+ 8 Karsten: Wie "und"?
+ 9 Klaus: Das Werkzeug, Mann!
+   # weiter bei 5
+10 Klaus: Das Werkzeug vielleicht?
+11 Karsten: Ja!
+12 Klaus: Schade.
+13 Karsten: Keine Panik!
+   + Ich schau gleich danach.
+14 Klaus: Das wäre echt toll!
+   # Ende
+
+[Gespräch 2]
+ 0 Karsten: Good News!
+ 1 Klaus: Na, hast Du was?
+ 2 Karsten: Jau - einen ganzen Kasten!
+ 3 Klaus: Das ist riesig, Karsten.
+ 4 Karsten: Den könnt ihr haben, bis das Zentrum fertig ist.
+   + Ist nämlich mein eigener!
+ 5 Klaus: Toll.
+   + Ich werd das ganze Zeug nachher mit Klebeband markieren, daß am Ende nicht das Chaos ausbricht!
+ 6 Karsten: Gute Idee!
+ 7 Klaus: Ich hab solche Sachen ja schon öfter mal durchgezogen.
+   + Da lernst Du mit der Zeit, auch auf sowas achtzugeben.
+ 8 Karsten: Kann ich noch was tun?
+ 9 Klaus: Nee, wir haben eigentlich genug Leute hier. Aber mir fällt da gerade noch was ein!
+10 Karsten: Schieß los!
+11 Klaus: Peng!
+12 Karsten: Uargh, getroffen!
+13 Klaus: Scherz beiseite, Karsten.
+   + Mir ist gerade eingefallen, daß Du dich noch um die Nägel kümmern wolltest, die wir morgen brauchen!
+   # Auswahl 14, 15, 16
+14 ? Was denn für Nägel, bitte?
+   # weiter bei 17
+15 ? Mist, das hab ich verschwitzt!
+   # weiter bei 18
+16 ? Was war das noch mal gewesen?
+17 Klaus: Na, für den Aufbau hinter der Tanzbühne, weißt Du noch?
+   # Auswahl 15
+18 Klaus: Hatten wir vor 'ner Woche bei dem Treffen im Monopol abgesprochen!
+19 Karsten: Da muß ich wohl geistig abwesend gewesen sein!
+20 Klaus: Also, an deinen Körper kann ich mich gerade noch so erinnern.
+   + Der saß nämlich in der Nähe von Anette, stimmts?
+21 Karsten: Uhm...
+   + Kann schon sein!
+22 Klaus: Ich ahne den Grund deiner geistigen Abwesenheit langsam.
+23 Karsten: Ich...
+24 Klaus: Du hast sie die ganze Zeit unheimlich angestarrt!
+   # Auswahl 25, 26, 27
+25 ? Ich - - angestarrt - - Anette?
+   # weiter bei 28
+26 ? Aber höchstens fünf Minuten!
+   # weiter bei 33
+27 ? Hey, ich bin auch nur ein Mann!
+   # weiter bei 36
+28 Klaus: Als wärst Du hypnotisiert.
+29 Karsten: Ich hab mich auf das konzentriert, was Du damals alles gesagt hast!
+30 Klaus: Die Nägel?
+31 Karsten: Ein Blackout!
+32 Klaus: So, so!
+   # weiter bei 39
+33 Klaus: Dein Zeitgefühl läßt aber sehr zu wünschen übrig!
+34 Karsten: Ich hab ein gutes Zeitgefühl!
+35 Klaus: Außer, wenn Annette dabei ist!
+   # weiter bei 39
+36 Klaus: Ein vergeßlicher Mann!
+37 Karsten: Aber ein Mann!
+38 Klaus: In Ansätzen!
+39 Karsten: * Ächz! *
+   + Eins zu Null für dich.
+   + Ich werd die Nägel so schnell wie möglich besorgen, Ehrenwort!
+40 Klaus: Klar, weiß ich doch.
+   + Ich bin auch nur deshalb so sehr dahinter her, weil wir ohne die Dinger morgen nicht weiterkommen.
+41 Karsten: Kannst dich auf mich verlassen, Klaus!
+42 Klaus: Alles, klar.
+   + Wir sehen uns dann?
+43 Karsten: Aber sicher!
+   # Ende
+
+[Gespräch 3]
+ 0 Karsten: Kann ich mal stören?
+ 1 Klaus: Aber klar doch.
+   + Was gibts denn, Karsten?
+ 2 Karsten: Ich hab da ein Problem!
+ 3 Klaus: Schlimm?
+ 4 Karsten: Na, ja...
+   + Ich hab gerade bei Herrn Hajem die Nägel bestellt.
+ 5 Klaus: Bei Herrn Hajem?
+   + Ich wußte gar nicht, daß der auch Nägel im Laden hat!
+ 6 Karsten: Die großen Teile hat er normalerweise auch nicht.
+   + Aber er hat mir versprochen, sie bis morgen zu bestellen.
+ 7 Klaus: Und wo liegt das Problem?
+   # Auswahl 8, 9, 10
+ 8 ? Das Problem heißt "Zwölf Mark"!
+   # weiter bei 11
+ 9 ? Die Dinger sind schweineteuer!
+   # weiter bei 14
+10 ? Das Problem ist, daß ich pleite bin!
+   # weiter bei 18
+11 Klaus: Zwölf Mark?
+   + Du bist pleite, was?
+12 Karsten: Könnte man so sagen.
+13 Klaus: Aber wir hatten das doch alles abgesprochen!
+   # weiter bei 20
+14 Klaus: Wieviel kosten die denn?
+15 Karsten: Zwölf Ocken, Mann!
+16 Klaus: Ist ja nicht die Welt.
+17 Karsten: Für jemand, der total pleite ist, irgendwie schon!
+   # weiter bei 13
+18 Klaus: Du meinst "kein Geld"?
+19 Karsten: So könnte man's nennen!
+   + Außerdem...
+   # Auswahl 9
+20 Karsten: Sicher, hatten wir.
+   + Aber ich hab das doch total vergessen mit diesen Nägeln!
+21 Klaus: Frag mal deine Eltern!
+22 Karsten: Mein Alter wird mir ganz schön was erzählen!
+23 Klaus: Ich kann das Geld für die Nägel nicht aus unserer Kasse nehmen!
+   + Du weißt ja, die anderen haben auch alle ihre Sachen gekauft!
+   + Das wäre unfair...
+24 Karsten: Stopp, stopp!
+   + Ist mir klar, daß ich das nicht machen kann.
+25 Klaus: Ich meine...
+   + * Grübel! *
+   + Wenns gar nicht anders geht, dann müßten wir...
+26 Karsten: Nichts da, vergiß es! Wie steh ich denn da?
+   + Ich werd eben meine Alten mal versuchen, anzupumpen!
+27 Klaus: Dann viel Glück dabei.
+28 Karsten: Kann ich brauchen!
+   + Wir seh'n uns dann morgen?
+29 Klaus: Klar.
+   + Wir machen hier jetzt auch für heute dicht.
+   + Machs gut, Karsten!
+30 Karsten: Machs besser!
+   # Ende
+
+[Gespräch 5]
+ 0 Karsten: Tagchen!
+ 1 Klaus: Na, Karsten, alles klar?
+ 2 Karsten: Ich hab die Nägel!
+   + Mann, ihr seid aber schon ganz schön weit!
+ 3 Klaus: Da staunst Du, was?
+ 4 Karsten: Hier, die Nägel.
+ 5 Klaus: Danke!
+   + * Räusper! *
+   + Wars schlimm mit dem Geld?
+ 6 Karsten: Dank Mutti alles paletti!
+ 7 Klaus: Na, also!
+   + * Denk! *
+   + Übrigens...
+ 8 Karsten: Sprich dich aus!
+ 9 Klaus: Jetzt haben wir ein Problem!
+10 Karsten: Laß hören.
+11 Klaus: Bernd wollte einen Bohrer von seinem Vater mitbringen, aber der hat es dann nicht erlaubt.
+   + Die Sache mit dem Jugendzentrum hat dem alten Herrn nicht gepaßt!
+12 Karsten: Mein Alter hat auch schon deswegen rumgemault.
+13 Klaus: * Murmel! *
+   + (Diese verdammten Vorurteile.)
+14 Karsten: Was gibts da zu wispern?
+15 Klaus: Ach, nichts, Karsten.
+   + Ich überlege nur, wie wir jetzt an den Bohrer kommen.
+   # neue Auswahl
+   ? Macht dir das Amt eigentlich auch Ärger?
+   Klaus: Mein Chef war letzte Woche da. Mit Zollstock.
+   + Notausgang, Brandschutz, Lärm nach zehn. Drei Seiten Auflagen.
+   Karsten: Und jetzt?
+   Klaus: Zwei Seiten erfüllen wir. Über die dritte rede ich so lange, bis er müde wird.
+   ?> Wenn Du meinst.
+16 Karsten: Ich werd mal die Fühler danach ausstrecken, Klaus!
+17 Klaus: Das wäre sehr nett.
+18 Karsten: Ist doch Ehrensache!
+   # Ende

@@ -1,0 +1,300 @@
+{
+ "blocks": {
+  "6": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      29
+     ],
+     "stream": [
+      {
+       "text": "Warum sind Sie damals hergekommen?"
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "hajem-geschichte"
+    },
+    {
+     "kind": 2,
+     "next": [
+      30
+     ],
+     "stream": [
+      {
+       "text": "Wegen Arbeit. Zu Hause,\nbei Trabzon, gab es keine."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Zwei Jahre, haben wir gesagt.\nGeld sparen, dann zurück."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      31
+     ],
+     "stream": [
+      {
+       "text": "Und dann?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      28,
+      32,
+      35
+     ],
+     "stream": [
+      {
+       "text": "Dann kamen die Kinder. Dann der\nLaden. So gehen dreißig Jahre."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "next": [
+      33
+     ],
+     "stream": [
+      {
+       "text": "Wollten Sie mal zurück?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      34
+     ],
+     "stream": [
+      {
+       "text": "Jedes Jahr. Jedes Jahr\nsag ich: nächstes Jahr."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aber meine Söhne kennen\ndie Türkei nur vom Urlaub."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Und wer bestellt dir\ndann Nägel, Karsten?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      28,
+      32,
+      35
+     ],
+     "stream": [
+      {
+       "text": "Stimmt auch wieder."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Nie Angst?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "next": [
+      37
+     ],
+     "stream": [
+      {
+       "text": "Wie gehts Hakan denn jetzt?"
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "hakan-gefragt",
+     "when": "Jörg war nicht bei Hakan"
+    },
+    {
+     "kind": 2,
+     "next": [
+      38
+     ],
+     "stream": [
+      {
+       "text": "Weh tut ihm nichts mehr."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aber er fragt mich: Vater, ich\nhab doch Entschuldigung gesagt.\nWas hab ich falsch gemacht?"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Was soll ich da sagen, Karsten?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      36,
+      39,
+      43
+     ],
+     "stream": [
+      {
+       "text": "Nichts hat er falsch\ngemacht. Gar nichts."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "next": [
+      40
+     ],
+     "stream": [
+      {
+       "text": "Wie gehts Hakan denn jetzt?"
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "hakan-gefragt",
+     "when": "Jörg war bei Hakan"
+    },
+    {
+     "kind": 2,
+     "next": [
+      41
+     ],
+     "stream": [
+      {
+       "text": "Besser. Dein Freund\nwar gestern hier."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Stand in der Tür, ganz rot, und sagt\n\"Özürdilerim\". Ganz falsch gesagt."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Hakan hat so gelacht. Dann\nhaben sie über Fußball geredet."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      42
+     ],
+     "stream": [
+      {
+       "text": "Der Jörg? Rot?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      36,
+      39,
+      43
+     ],
+     "stream": [
+      {
+       "text": "Wie Tomate. Guter Junge.\nNur schnell mit der Hand."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      10
+     ],
+     "stream": [
+      {
+       "text": "Das war bestimmt keine Absicht."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "5": [
+     28,
+     32,
+     35
+    ],
+    "9": [
+     36,
+     39,
+     43
+    ]
+   }
+  }
+ },
+ "scenes": {}
+}

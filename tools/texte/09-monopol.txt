@@ -1,0 +1,685 @@
+# Monopol (room-09)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Anja, Tom, Figur#4, Figur#5, Figur#6, Gast, Figur#8, Figur#9, Gäste
+
+## Dinge
+
+[Tom / Betrachte]
+= Tom eben.
+- Eine Klasse über mir. Trotz Ehrenrunde.
+- Der brütet über irgendwas. Sieht man ihm an.
+
+[Tom / Benutze]
+# kein eigener Text
+- Kumpels benutzt man nicht. Auch nicht im Monopol.
+
+[Tom / Nimm]
+# kein eigener Text
+- Tom bleibt sitzen. Äh, hier sitzen, meine ich.
+
+[Tom / Sprich mit]
+= Ich hab doch schon genug mit Tom herumgequatscht.
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Anja / Betrachte]
+= Das ist Anja, die "Chefin" vom Monopol.
+- Ohne Anja wär das Monopol bloß eine Kneipe.
+- Mit der legt sich keiner an. Jedenfalls nicht zweimal.
+
+[Anja / Benutze]
+# kein eigener Text
+- Anja bedient hier. Bedienen läßt sie sich nicht.
+
+[Anja / Nimm]
+# kein eigener Text
+- Die Chefin bleibt hinter der Theke. Sonst bricht hier alles zusammen.
+
+[Anja / Sprich mit]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Frank / Betrachte]
+= Frank eben.
+- In meiner Klasse. Aber gesessen haben wir nie zusammen.
+- Der Stauf. Alle sagen Prolo zu ihm. Ich auch, wenn ich ehrlich bin.
+
+[Frank / Benutze]
+# kein eigener Text
+- An Frank faß ich nichts an.
+
+[Frank / Nimm]
+# kein eigener Text
+- Den nimmt so schnell keiner mit. Das ist ja sein Problem.
+
+[Frank / Sprich mit]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Gast / Betrachte]
+= Ein Gast eben.
+- Sitzt da und guckt in sein Glas. Jeden Tag, glaub ich.
+
+[Gast / Benutze]
+# kein eigener Text
+- Fremde Leute benutzt man nicht. Bekannte übrigens auch nicht.
+
+[Gast / Nimm]
+# kein eigener Text
+- Der sitzt da gut.
+
+[Gast / Sprich mit]
+= Sieht nicht so aus, als hätte der Bock zu quasseln.
+- Der will seine Ruhe. Kann ich verstehen.
+
+[Gäste / Betrachte]
+= Zwei Typen eben.
+- Die stecken die Köpfe zusammen. Geht mich nichts an.
+
+[Gäste / Benutze]
+# kein eigener Text
+- Zwei auf einmal? Nee.
+
+[Gäste / Nimm]
+# kein eigener Text
+- Die bleiben, wo sie sind.
+
+[Gäste / Sprich mit]
+= Nee, ich will die beiden nicht stören.
+- Die haben sich genug zu erzählen. Auch ohne mich.
+
+[Mike / Betrachte]
+= Mike, der Streetworker.
+- Der Freund von Jörgs Schwester. Die Welt ist klein.
+- Der hört erst zu und redet dann. Bei Erwachsenen kenn ich das sonst andersrum.
+
+[Mike / Benutze]
+# kein eigener Text
+- Mike läßt sich nicht benutzen. Der merkt sowas sofort.
+
+[Mike / Nimm]
+# kein eigener Text
+- Den müßte ich mal mit zu uns nach Hause nehmen. Zu Vater.
+
+[Mike / Sprich mit]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+## Einzeltexte
+
+[Text 4]
+= Ich weiß nicht, worüber ich jetzt mit Anja sprechen soll!
+
+[Text 18]
+= Ich glaub nicht, daß Frank damit 'ne Karte zeichnen kann!
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Karsten: Hi, Tom!
+ 1 Tom: Mensch Karsten, da bist Du ja.
+   + Du, ich hab Riesenterror zu Hause.
+   + Meine Alten wollen mich unbedingt in die Lehre stecken.
+ 2 Karsten: Und? Was ist so schlimm daran. Ich bin nächstes Jahr dran.
+ 3 Tom: Bei dir ist das ja auch was anderes.
+   + Du willst das ja auch.
+   + Versteh ich ja. Bist ja dann auch viel flüssiger als jetzt.
+ 4 Karsten: Du tickst wohl nicht richtig. Deshalb doch nicht.
+   + Ich bin eben technisch begabt.
+   + Und in der High-Tech-Fabrik, die jetzt fertig ist, hab ich wahrscheinlich die Chance, das absolut Modernste von der Pike auf zu lernen.
+ 5 Tom: Komm runter vom Baum. Hab ich doch nicht so ernst gemeint.
+   + Ich wollte nur sagen, ich würde eben gerne weiter zur Schule gehen.
+   + Vielleicht aufs Gymnasium.
+ 6 Karsten: Du?
+   + Wo Du seit Jahren am Abgrund entlangschrappst?
+   + Haste jedenfalls immer erzählt.
+ 7 Tom: Stimmt schon. Aber seit ein paar Monaten hab ich echt Bock auf Schule.
+ 8 Karsten: Du meinst wohl auf Nicole. Will die nicht auch aufs Gymnasium?
+ 9 Tom: Kann sein. Ist ja auch egal. Wenn meine Alten blocken, läuft eh nichts.
+   # neue Auswahl
+   ? Was willst Du denn mal werden?
+   Tom: Lach nicht. Tierarzt.
+   + Dafür brauchst Du Abi. Und Noten, von denen ich nachts träume.
+   Karsten: Du und Tiere?
+   Tom: Unser Hund hats mit der Hüfte. Ich bin der einzige, den er an sich ranläßt.
+   ?> Nicht so schnell aufgeben!
+10 Karsten: Vielleicht können wir mal mit meinem Lehrer, dem Becker, sprechen.
+   + Den finden deine Eltern doch auch gut. Dein Bruder hatte den früher mal.
+11 Anja: Den kenn ich auch noch. Entschuldigt, wenn ich mich so einfach einmische.
+   + Ich hab euer Gespräch gehört. Der Becker war richtig Klasse.
+   + Wenn eine von uns ein Problem hatte, in der Schule oder mit den Eltern, der hat immer irgendwie geholfen.
+12 Karsten: Sag ich ja!
+13 Anja: Irgendeiner von Eurer Clique hat mir gesagt, der ist jetzt trotz der Ferien immer mal wieder kurz in der Schule.
+14 Tom: Vielleicht muß der nachsitzen.
+15 Karsten: Deine Witze waren auch schon mal besser.
+16 Anja: Ich wollts euch nur sagen.
+   + Und Tom, laß die Ohren nicht hängen. Wenn Du echt weiter zur Schule...
+17 Tom: Na, klar!
+18 Anja: ...gehen willst, gibts sicher auch eine Möglichkeit dazu - mit oder ohne Nicole.
+   # neue Auswahl (Nebenstrang Tom und Herr Becker)
+   ? Ich frag den Becker und ruf dich an.
+   ! tom-versprochen
+   Tom: Echt? Dann ruf aber nachmittags an. Abends geht mein Alter ran.
+   Karsten: Und dann?
+   Tom: Dann legst Du besser auf.
+   ?> Kopf hoch, Tom.
+19 Tom: Jetzt muß ich aber schleunigst nach Hause, sonst gibts noch mehr Zoff.
+   + Und den kann ich jetzt überhaupt nicht brauchen.
+   # Ende
+
+[Gespräch 1]
+0 Karsten: Hallo, Anja.
+1 Anja: Hallo, Karsten.
+  # Auswahl 2, 3
+2 ? Na, wie läuft denn der Laden?
+  # weiter bei 4
+3 ? Heute schon jemand dagewesen?
+  # weiter bei 5
+4 Anja: Nicht viel los.
+  + Von deinen Kumpels war heute auch keiner da.
+  # weiter bei 6
+5 Anja: Nee, niemand von deiner Blase.
+6 Karsten: Na, dann geh ich jetzt mal wieder!
+7 Anja: Machs gut, Karsten!
+8 Karsten: Machs besser, Anja.
+  # Ende
+
+[Gespräch 2]
+0 Karsten: Hallo, Anja.
+1 Anja: Hallo, Karsten.
+  # Auswahl 2, 3
+2 ? Na, alles klar heute?
+  # weiter bei 4
+3 ? Schon jemand gesehen?
+  # weiter bei 5
+4 Anja: Es geht einigermaßen.
+  + Aber deine Kumpels hab ich heute noch nicht gesehen.
+  # weiter bei 6
+5 Anja: Niemand, den Du kennst.
+6 Karsten: Nun, dann werde ich jetzt mal wieder weiterziehen!
+7 Anja: Guten Flug!
+8 Karsten: Bruuummm!
+  # Ende
+
+[Gespräch 3]
+0 Karsten: Hi, Anja.
+1 Anja: Hallo, Karsten.
+  # Auswahl 2, 3
+2 ? Wie gehts uns denn heute?
+  # weiter bei 4
+3 ? War heute jemand da?
+  # weiter bei 5
+4 Anja: Keine Ahnung, wie's dir geht, aber mir gehts eigentlich gut.
+  + Von deiner Blase hab ich heute aber noch niemanden gesehen.
+  # weiter bei 6
+5 Anja: Nee, ich hab keinen von deinen Kumpels ausgemacht.
+6 Karsten: Na, dann werde ich jetzt mal wieder abzischen!
+7 Anja: Bleib sauber!
+8 Karsten: Blitzeblank!
+  # Ende
+
+[Gespräch 5]
+ 0 Karsten: Das wird hier sicher wieder voll heute abend.
+   + Wo bloß Mike ist?
+   + Ach Du grüne Scheiße!
+   + Da ist ja Frank.
+   + Und seine ekligen Kumpels sind auch da. So kann man mit dem sicher nicht reden!
+ 1 Tom: Guckt mal Männer, die Ratte, die mich bei dem Türken angemacht hat.
+   + Schmeißt ihn raus.
+   + Ausländerfreunde brauchen wir hier nicht.
+ 2 Karsten: Mensch, Du warst doch besoffen, da rumzurandalieren.
+   + Außerdem...
+   # Auswahl 3, 4, 5
+ 3 ? Ich hab dich nicht angemacht!
+   # weiter bei 6
+ 4 ? Ich hab dich nicht verpfiffen!
+   # weiter bei 12
+ 5 ? Übrigens zeigt der Hajem dich nicht an!
+   # weiter bei 18
+ 6 Figur#6: Nee?
+   + Und weshalb haben wir jetzt keinen Freischnaps?
+ 7 Karsten: Die Türken stinken euch! Aber ihren Schnaps trinkt ihr?
+ 8 Figur#4: Schnaps ist Schnaps.
+   + Da schaun wir nicht auf den Paß!
+ 9 Figur#5: Woll'n doch mal sehen, was Du von der Dröhnung verträgst.
+10 Gast: Streitet euch doch draußen!
+11 Karsten: Laßt mich in Ruhe! Ich trink nicht mit euch.
+   + Und ich gehe auch.
+   # Ende
+12 Figur#6: Hast wohl die Hosen voll, was? Für Verräter gibts 'ne Spezialbehandlung.
+13 Karsten: Vor euch hab'ich keine Angst. Ihr blast euch ja doch bloß auf.
+14 Figur#6: Du Muttersöhnchen!
+   + Pfeifst dir wohl im Dunklen Mut zu!
+15 Figur#4: Mal gucken, wie der pfeift, wenn der mal getreten wird.
+16 Figur#8: Verräter kann ich auch nicht leiden!
+17 Karsten: Was heißt Verrat?
+   + Randale bleibt Randale.
+   + Aber ich geh ja schon.
+   # Ende
+18 Figur#6: Hilft dem Türken aber nichts. Wenn wir wollen, machen wir Schaschlik aus dem.
+19 Karsten: Laß den doch in Ruhe. Der will doch überhaupt nichts von dir.
+20 Figur#5: Uns reichts, daß der hier rumstinkt und rumschmarotzt.
+21 Figur#6: Laßt uns erst mit dem hier spielen und dann mit dem Türken.
+22 Figur#9: Der Türke wird schon seine Gründe haben zu kneifen.
+   + Hat vielleicht selbst Dreck am Stecken.
+23 Karsten: Ihr rafft überhaupt nichts.
+   + Und von euch laß ich mich nicht weiter anmachen.
+   + Außerdem hab ich wesentlich wichtigere Dinge zu tun...
+   + Hör mal Anja, ist Mike hier?
+24 Figur#6: Du rufst jetzt wohl nach deinem Kindermädchen.
+25 Figur#5: Der braucht wohl 'ne Abreibung. Mischen wir den Laden mal richtig auf.
+26 Karsten: Laßt euch doch von den paar Typen den Abend nicht versauen.
+   + Was die mit mir und dem Türken machen, machen die auch mit euch.
+27 Figur#4: Du brauchst jetzt mal dringend was aufs Maul.
+28 Figur#5: Und wer sich sonst noch muckt, kann sich gleich daneben legen.
+29 Figur#6: Guckt mal, diese Bürgersöhnchen. Kneifen alle den Schwanz ein.
+30 Tom: Ich könnte mich beölen.
+   + Die machen sich doch alle ins Hemd. Richtige Softies.
+   + Leute, schmeißt ihr doch den Karsten raus. Wir machen uns an so was doch nicht die Hände an dem Typen dreckig.
+31 Karsten: Leute, da hört ihr's!
+   + Die Idioten trampeln auf euch rum, und ihr sollt ihnen auch noch die Hände küssen.
+   + Ihr seid doch keine Schafe. Kriegt denn keiner die Zähne auseinander?
+32 Figur#8: Recht hat der Karsten.
+   + Das lassen wir uns nicht bieten. Die sollen abdampfen.
+33 Figur#9: Mensch, wir sind doch viel mehr als die. Die sollen den Abflug machen.
+34 Gast: Haut den Glatzen auf die Tatzen. Wir wollen Spaß, keinen Terror.
+35 Figur#4: Immer schön cool bleiben Leute, war doch nicht so gemeint...
+36 Figur#5: Werdet bloß nicht abartig. Wir haben bloß rumgeblödelt.
+37 Figur#6: Dreht bloß nicht ab. Wir wollen keine Randale.
+38 Tom: Mann, nervt mich das alles. Macht doch, was ihr wollt.
+   + Ich hab auf so was echt bald keinen Bock mehr.
+39 Karsten: Entweder ihr checkt das jetzt und seid friedlich oder ihr macht 'ne Biege.
+   + Stimmt doch, Leute?
+40 Figur#9: Richtig!
+41 Gast: Die sollen die Flatter machen!
+42 Figur#8: Die sind doch fertig!
+43 Gast: Dicke Backen und nichts im Kopf!
+44 Figur#9: Laßt die doch.
+   + So klein passen die auch noch unter die Theke!
+45 Anja: Das hast Du Klasse gemacht, Karsten.
+46 Karsten: Das war ganz schön heiß. Hätte auch schief gehen können.
+47 Anja: Stimmt!
+   + Ich wollte schon fast die Bullen rufen.
+   + Aber wenn einer sich traut was zu sagen, hat er schon fast gewonnen.
+   + Jedenfalls wenn er wie Du die anderen weckt. Die hast Du ja richtig an der Ehre gepackt.
+48 Karsten: Trotzdem, für heute reichts mir. Eigentlich suche ich den Mike.
+49 Anja: Da kommst Du zu spät.
+   + Der ist mit Jörg unterwegs. Zur neuen Lehrstelle, glaub ich.
+50 Karsten: Kriegst Du mit denen nachher keinen Ärger?
+51 Anja: Bis jetzt noch nie.
+   + Die wissen, dann brauchen 'se nicht mehr hier aufzutauchen.
+   + Sonst gehts ja auch mit denen. Möchte wissen, was die heute gestochen hat.
+   # neue Auswahl
+   ? Hast Du denn keine Angst vor denen?
+   Anja: Doch. Jedes Mal.
+   + Aber unterm Tresen steht das Telefon. Die Nummer von der Wache kann ich blind.
+   Karsten: Schon mal gewählt?
+   Anja: Zweimal. Nicht wegen denen. Wegen ganz braven Familienvätern.
+   ?> Dann paß auf dich auf.
+52 Karsten: Die merken vielleicht, daß sie bei den meisten immer mehr abstinken.
+   + Aber ich muß jetzt.
+   + Tschau, Anja.
+53 Anja: Tschüß, Karsten.
+   # Ende
+
+[Gespräch 6]
+ 0 Karsten: Das laß ich mir doch von den Typen nicht gefallen!
+ 1 Tom: Guckt mal Männer, die Ratte, die mich bei dem Türken angemacht hat.
+   + Da ist er schon wieder!
+ 2 Karsten: Mensch, Frank! Ich hab dir doch vorhin schon die Sache erklärt...
+   # Auswahl 3, 4, 5
+ 3 ? Ich hab dich nicht angemacht!
+   # weiter bei 6
+ 4 ? Ich hab dich nicht verpfiffen!
+   # weiter bei 12
+ 5 ? Übrigens zeigt der Hajem dich nicht an!
+   # weiter bei 18
+ 6 Figur#6: Nee?
+   + Und weshalb haben wir jetzt keinen Freischnaps?
+ 7 Karsten: Die Türken stinken euch! Aber ihren Schnaps trinkt ihr?
+ 8 Figur#4: Schnaps ist Schnaps.
+   + Da schaun wir nicht auf den Paß!
+ 9 Figur#5: Woll'n doch mal sehen, was Du von der Dröhnung verträgst.
+10 Gast: Streitet euch doch draußen!
+11 Karsten: Laßt mich in Ruhe! Ich trink nicht mit euch.
+   + Und ich gehe auch.
+   # Ende
+12 Figur#6: Hast wohl die Hosen voll, was? Für Verräter gibts 'ne Spezialbehandlung.
+13 Karsten: Vor euch hab ich keine Angst. Ihr blast euch ja doch bloß auf.
+14 Figur#6: Du Muttersöhnchen!
+   + Pfeifst dir wohl im Dunklen Mut zu!
+15 Figur#4: Mal gucken, wie der pfeift, wenn der mal getreten wird.
+16 Figur#8: Verräter kann ich auch nicht leiden!
+17 Karsten: Was heißt Verrat?
+   + Randale bleibt Randale.
+   + Aber ich geh ja schon.
+   # Ende
+18 Figur#6: Hilft dem Türken aber nichts. Wenn wir wollen, machen wir Schaschlik aus dem.
+19 Karsten: Laß den doch in Ruhe. Der will doch überhaupt nichts von dir.
+20 Figur#5: Uns reichts, daß der hier rumstinkt und rumschmarotzt.
+21 Figur#6: Laßt uns erst mit dem hier spielen und dann mit dem Türken.
+22 Figur#9: Der Türke wird schon seine Gründe haben zu kneifen.
+   + Hat vielleicht selbst Dreck am Stecken.
+23 Karsten: Ihr rafft überhaupt nichts.
+   + Und von euch laß ich mich nicht weiter anmachen.
+   + Außerdem hab ich wesentlich wichtigere Dinge zu tun...
+   + Hör mal Anja, ist Mike hier?
+24 Figur#6: Du rufst jetzt wohl nach deinem Kindermädchen.
+25 Figur#5: Der braucht wohl 'ne Abreibung. Mischen wir den Laden mal richtig auf.
+26 Karsten: Laßt euch doch von den paar Typen den Abend nicht versauen.
+   + Was die mit mir und dem Türken machen, machen die auch mit euch.
+27 Figur#4: Du brauchst jetzt mal dringend was aufs Maul.
+28 Figur#5: Und wer sich sonst noch muckt, kann sich gleich daneben legen.
+29 Figur#6: Guckt mal, diese Bürgersöhnchen. Kneifen alle den Schwanz ein.
+30 Tom: Ich könnte mich beölen.
+   + Die machen sich doch alle ins Hemd. Richtige Softies.
+   + Leute, schmeißt ihr doch den Karsten raus. Wir machen uns an so was doch nicht die Hände an dem Typen dreckig.
+31 Karsten: Leute, da hört ihr's!
+   + Die Idioten trampeln auf euch rum, und ihr sollt ihnen auch noch die Hände küssen.
+   + Ihr seid doch keine Schafe. Kriegt denn keiner die Zähne auseinander?
+32 Figur#8: Recht hat der Karsten.
+   + Das lassen wir uns nicht bieten. Die sollen abdampfen.
+33 Figur#9: Mensch, wir sind doch viel mehr als die. Die sollen den Abflug machen.
+34 Gast: Haut den Glatzen auf die Tatzen. Wir wollen Spaß, keinen Terror.
+35 Figur#4: Immer schön cool bleiben Leute, war doch nicht so gemeint...
+36 Figur#5: Werdet bloß nicht abartig. Wir haben bloß rumgeblödelt.
+37 Figur#6: Dreht bloß nicht ab. Wir wollen keine Randale.
+38 Tom: Mann, nervt mich das alles. Macht doch, was ihr wollt.
+   + Ich hab auf so was echt bald keinen Bock mehr.
+39 Karsten: Entweder ihr checkt das jetzt und seid friedlich oder ihr macht 'ne Biege.
+   + Stimmt doch, Leute?
+40 Figur#9: Richtig!
+41 Gast: Die sollen die Flatter machen!
+42 Figur#8: Die sind doch fertig!
+43 Gast: Dicke Backen und nichts im Kopf!
+44 Figur#9: Laßt die doch.
+   + So klein passen die auch noch unter die Theke!
+45 Anja: Das hast Du Klasse gemacht, Karsten.
+46 Karsten: Das war ganz schön heiß. Hätte auch schief gehen können.
+47 Anja: Stimmt!
+   + Ich wollte schon fast die Bullen rufen.
+   + Aber wenn einer sich traut was zu sagen, hat er schon fast gewonnen.
+   + Jedenfalls wenn er wie Du die anderen weckt. Die hast Du ja richtig an der Ehre gepackt.
+48 Karsten: Trotzdem, für heute reichts mir. Eigentlich suche ich den Mike.
+49 Anja: Da kommst Du zu spät.
+   + Der ist mit Jörg unterwegs. Zur neuen Lehrstelle, glaub ich.
+50 Karsten: Kriegst Du mit denen nachher keinen Ärger?
+51 Anja: Bis jetzt noch nie.
+   + Die wissen, dann brauchen 'se nicht mehr hier aufzutauchen.
+   + Sonst gehts ja auch mit denen. Möchte wissen, was die heute gestochen hat.
+   # neue Auswahl
+   ? Hast Du denn keine Angst vor denen?
+   Anja: Doch. Jedes Mal.
+   + Aber unterm Tresen steht das Telefon. Die Nummer von der Wache kann ich blind.
+   Karsten: Schon mal gewählt?
+   Anja: Zweimal. Nicht wegen denen. Wegen ganz braven Familienvätern.
+   ?> Dann paß auf dich auf.
+52 Karsten: Die merken vielleicht, daß sie bei den meisten immer mehr abstinken.
+   + Aber ich muß jetzt.
+   + Tschau, Anja.
+53 Anja: Tschüß, Karsten.
+   # Ende
+
+[Gespräch 8]
+ 0 Karsten: Hallo.
+ 1 Tom: Anja hat mir gesagt, daß Du der Karsten bist.
+   + Du willst mich sprechen?
+ 2 Karsten: Stimmt.
+   + Ich lauf mir schon den ganzen Tag die Hacken ab, um Sie zu treffen.
+ 3 Tom: Sag Mike zu mir, und dann sag mir kurz, um was es geht.
+   + Ich hab jetzt nicht viel Zeit. Aber heute abend können wir länger miteinander reden.
+ 4 Karsten: Ich hab totalen Streß mit meinem Alten.
+   + Der sitzt ständig vor der Glotze...
+   + ...quatscht den größten Blödsinn...
+   + ...über Gott und die Welt und...
+ 5 Tom: Mensch Karsten, ich will ja nicht unhöflich sein. Aber hast Du's nicht für jetzt ein klein bißchen knapper?
+ 6 Karsten: Okay.
+   + Wir haben uns über die "Fabrik" gestritten, über die Ausländer, und wie er mit der Mutti umgeht.
+   + Und der Jörg meint, Sie...
+   + * Räusper! *
+   + Du könntest mal mit meinem Vater reden.
+ 7 Tom: Wenn der Jörg das meint.
+   + Aber Scherz beiseite: Heute abend paßt das ganz gut.
+   + Irgendwann gegen sieben am besten. Ist dein Vater dann da?
+ 8 Karsten: Normalerweise ja.
+   + Ist heute auch 'ne gute Zeit. Da läuft ausnahmsweise der Kasten noch nicht.
+   + Weils da kein Quiz gibt.
+ 9 Tom: Okay, dann machs mal gut.
+   # neue Auswahl (der Sprecher "Tom" ist hier Mike)
+   ? Warum machst Du den Job eigentlich?
+   Tom: Jetzt fragst Du was. In einem Satz?
+   + Weil ich lieber vorher komme als die Polizei nachher.
+   + Und weil mir keiner sagt, wann Feierabend ist. Wirst Du heute abend merken.
+   ?> Bis heute abend!
+10 Karsten: Danke Mike.
+   # Ende
+
+[Gespräch 10]
+ 0 Karsten: So, da bin ich.
+ 1 Tom: Heia, Alter.
+   + Ähm...
+ 2 Karsten: Was willst Du von mir?
+ 3 Tom: Okay, ich weiß, daß Du nicht so viel von mir hältst, aber...
+   + * Schluck! *
+   + Ich hab 'n großes Problem!
+   # Auswahl 4, 5, 6
+ 4 ? Wir haben alle unsere Probleme!
+   # weiter bei 7, einmalig
+ 5 ? Leider hab ich nicht viel Zeit.
+   # weiter bei 8, einmalig
+ 6 ? Okay, dann schieß mal los!
+   # weiter bei 9, einmalig
+ 7 Tom: Scheiße, machs mir doch nicht so verdammt schwer.
+   # Auswahl 4, 5, 6
+ 8 Tom: Ich brauch nur ganz kurz!
+   # Auswahl 4, 5, 6
+ 9 Tom: Es ist wegen meiner Kumpels und so...
+10 Karsten: Die Typen, mit denen Du letztens hier warst?
+11 Tom: Ich bin seit kurzem nicht mehr mit denen zusammen!
+   # Auswahl 12, 13
+12 ? Haben sie dich rausgeworfen?
+   # weiter bei 14, einmalig
+   # der Sprecher "Tom" ist hier Frank
+   ? Wie bist Du da überhaupt reingeraten?
+   Tom: Die haben gefragt, ob ich mitkomm. Hat sonst keiner gefragt.
+   Karsten: Und die Sprüche? Die CD?
+   Tom: Gehörten halt dazu. Erst lachst Du mit, damit Du dabei bist.
+   + Irgendwann grölst Du's selber. Ich wills nicht schönreden.
+   Karsten: Dem Hajem ist es egal, warum Du gegrölt hast.
+   Tom: Weiß ich.
+13 ? Dann erzähl mal, was los war!
+   # weiter bei 15, einmalig
+14 Tom: Nein, ich bin gegangen.
+   # Auswahl 13
+15 Tom: Na ja, ich hab mit dem Jörg mal über so 'n paar Dinge gequatscht.
+   + Unter anderem über die Bogenstraße und so.
+16 Karsten: Und?
+17 Tom: Der Jörg hat mir die CD zurückgegeben und mir so 'n Spruch von dir gesagt...
+18 Karsten: Was hab ich denn gesagt?
+19 Tom: Na ja, daß, solange solche Lieder gesungen werden, bei uns auch...
+20 Karsten: Häuser abbrennen?
+21 Tom: Genau.
+   + Und da hab ich an die Sache mit Sefa Erer denken müssen.
+   + Und an den Scheißdreck, den ich beim Türken abgezogen habe.
+22 Karsten: Und deine Kumpels?
+23 Tom: Ich hab denen einfach abends gesagt, ich steige jetzt aus.
+24 Karsten: Und?
+25 Tom: Na ja, der eine wollte mir sofort was aufs Maul hauen...
+   + Aber die andern haben nur gesagt, ich soll verschwinden.
+26 Karsten: Und was jetzt?
+27 Tom: Scheiße, ich weiß nicht.
+   + Jetzt kenn ich doch außer dem Jörg fast keinen mehr.
+   + Und jetzt, wo der arbeitet, da hat er so wenig Zeit.
+   # Auswahl 28, 29, 30
+28 ? Und wie soll ich dir helfen?
+   # weiter bei 31, einmalig
+29 ? Und wie sieht's zu Hause aus?
+   # weiter bei 32, einmalig
+30 ? Dann komm doch mit zu uns!
+   # weiter bei 33, einmalig
+   ? Weiß deine Mutter, daß Du da raus bist?
+   ! frank-mutter
+   Tom: Die weiß nicht mal, daß ich drin war.
+   + Die geht mittags zur Schicht. Wenn sie heimkommt, bin ich weg.
+   Karsten: Dann sags ihr doch.
+   Tom: Was denn? "Mama, ich war bei den Glatzen, aber jetzt nicht mehr"?
+   Karsten: Zum Beispiel.
+   Tom: Du hast leicht reden.
+31 Tom: Weiß nicht.
+   + Ist vielleicht auch zuviel von dir verlangt.
+   # Auswahl 28, 29, 30
+32 Tom: Machst Du Witze?
+   + Du weißt doch, daß alle "Prolo" zu mir sagen...
+   + Kein Vater und mit meiner Mutter komm ich überhaupt nicht klar...
+   # Auswahl 28, 29, 30
+33 Tom: Wer ist uns?
+34 Karsten: Na, die vielen anderen in der Stadt, die jetzt das Jugendzentrum bauen.
+35 Tom: Das kann ich nicht!
+36 Karsten: Wieso?
+37 Tom: Ich...
+   + * Drucks! *
+   + Ähm...
+38 Karsten: Was'n los?
+39 Tom: Versprich mir, daß Du ganz ruhig bleibst?
+   # Auswahl 40, 41
+40 ? Laß erst mal hören.
+   # weiter bei 42
+41 ? Okay, ich versprechs.
+   # weiter bei 43
+42 Tom: Nee, dann sag ich nichts!
+   # Auswahl 40, 41
+43 Tom: Ich hatte damals so 'ne Idee, wie wir euch stören könnten!
+44 Karsten: Stören?
+45 Tom: Ja, mit Buttersäure.
+46 Karsten: Was so stinkt wie Kotze?
+47 Tom: Ja.
+   + Ich hatte so 'n Glas von dem Zeug in der Schule geklaut...
+48 Karsten: Bist Du irre, oder was?
+49 Tom: Hey, bleib ruhig und laß mich erst mal ausreden.
+50 Karsten: Okay, red weiter.
+51 Tom: Das Zeug ist in 'nem alten Schuppen im Wald versteckt.
+52 Karsten: Und?
+53 Tom: Meine Ex-Kumpels wollen das Ganze heute abend steigen lassen.
+54 Karsten: Du meinst, die schmeißen das Ding ins Jugendzentrum 'rein?
+55 Tom: Ja, so was in der Art.
+56 Karsten: Ganz im Ernst?
+57 Tom: Die machen das bestimmt.
+58 Karsten: Sag mal, haben die auch was mit der Bogenstraße zu tun?
+59 Tom: Nee, das glaub ich nicht.
+   + Aber zugeschaut ham'se und fanden das wohl auch ganz geil.
+60 Karsten: Total krank!
+61 Tom: Mir is' es auf jeden Fall irgendwie zu viel geworden.
+   + Ich will nicht irgendwann mal so weit runterkommen, jemanden abzufackeln!
+   # neue Auswahl
+   ? Und Hajem? Bringst Du das in Ordnung?
+   ! frank-hajem
+   Tom: Der schmeißt mich doch hochkant raus.
+   Karsten: Kann sein. Angezeigt hat er dich aber nicht.
+   Tom: Weiß ich. Versteh ich bis heute nicht.
+   Karsten: Dann frag ihn. Und bring Geld für die Flaschen mit.
+   Tom: Mal sehen.
+   ?> Na, immerhin.
+62 Karsten: Mhh...
+   + Und was jetzt?
+63 Tom: Ich hab den Schlüssel von dem Schuppen mit der Buttersäure.
+64 Karsten: Und?
+65 Tom: Ich geb ihn dir, weil ich mich nicht alleine in den Wald traue...
+66 Karsten: Angst vor'm bösen Wolf?
+67 Tom: Idiot.
+   + Wenn mich meine Ex-Kumpels dabei erwischen, dann gehts mir dreckig!
+68 Karsten: Und ich?
+69 Tom: Scheiße, ich weiß, daß es blöd ist, aber ich trau mich eben nicht!
+   + Nimm den Schlüssel oder nimm ihn eben nicht, Mann!
+70 Karsten: Okay, gib ihn her.
+71 Tom: Hier.
+72 Karsten: Dann sollte ich wohl mal schleunigst losgehen!
+73 Tom: Karsten?
+74 Karsten: Ja, was denn noch?
+75 Tom: Der Schuppen liegt ziemlich versteckt im Wald.
+76 Karsten: Und?
+77 Tom: Ich kann dir 'ne Karte malen, wenn Du was zum Zeichnen hast.
+   # Auswahl 78, 79
+78 ? Nee, ich finde den Weg schon alleine.
+   # Ende
+79 ? Mist, ich hab gerade nichts bei mir.
+   # Ende
+
+[Gespräch 11]
+0 Tom: Na, hast Du was?
+1 Karsten: Nee, aber mir fällt schon noch was ein!
+  # Ende
+
+[Gespräch 12]
+0 Tom: Ich bräuchte noch 'n Stift oder so was.
+1 Karsten: Ich werd einen für dich auftreiben.
+  # Ende
+
+[Gespräch 13]
+0 Tom: Hast Du was, wo ich die Karte draufmalen könnte?
+1 Karsten: Noch nicht.
+  # Ende
+
+[Gespräch 14]
+0 Karsten: Da ist ein Kugelschreiber.
+1 Tom: Gut.
+  + Jetzt brauch ich nur noch 'n Fetzen Papier.
+  # Ende
+
+[Gespräch 15]
+0 Karsten: Hier kannst Du auf die Rückseite zeichnen.
+1 Tom: Okay, dann brauch ich nur noch 'nen Bleistift oder so.
+  + * Grins! *
+2 Karsten: War noch was?
+3 Tom: "Erbsensuppe von gestern?"
+4 Karsten: Schnauze!
+  # Ende
+
+[Gespräch 16]
+0 Karsten: Hättest Du mal 'n Kuli oder was anderes zum Schreiben?
+1 Anja: Klar doch.
+2 Karsten: Danke, Anja.
+3 Anja: Gern geschehen.
+  # Ende
+
+[Gespräch 17]
+ 0 Tom: Okay, gib mal her.
+ 1 Karsten: Wo ist der Schuppen denn?
+ 2 Tom: Hier mußt Du...
+ 3 Karsten: Ich seh schon...
+ 4 Tom: Und da durch den Wald!
+ 5 Karsten: Aha!
+ 6 Tom: * Kritzel! *
+ 7 Karsten: Ganz gut versteckt.
+ 8 Tom: Hier ist die Karte.
+ 9 Karsten: Dann geh ich mal.
+10 Tom: Das ganze Teil tut mir echt leid, Karsten.
+11 Karsten: Hey, bei uns hat jeder die Chance, noch mal ganz von vorne anzufangen, klar?
+12 Tom: Danke, Mann.
+   + Find ich geil von dir!
+   # Ende
+
+## Gegenstände zeigen
+
+[Anja / Gib Geld]
+- Ich hab doch gar nichts bestellt.
+
+[Anja / Gib Schlüsselanhänger]
+- Anja: Hübsch. Von einer Verehrerin?
+Karsten: Von einem Freund. Vom besten Libero der Stadt.
+
+[Anja / Gib Sprühdosen]
+- Anja: Aber nicht an meine Wände, Karsten!
+
+[Anja / Gib Landkarte]
+- Anja: Hat Frank die gemalt? Dann wird sie wohl stimmen.
+
+[Anja / Gib Kugelschreiber]
+- Anja: Den will ich wiederhaben, wenn Du fertig bist!
+
+## Benutzen mit Figuren
+
+[Anja / Benutze Sprühdosen]
+- Anja ansprühen? Die hat sich nicht mal von Franks Kumpels was gefallen lassen.
+
+[Anja / Benutze Geld]
+- Anja: Trinkgeld? Von Dir? Behalt's fürs Jugendzentrum.

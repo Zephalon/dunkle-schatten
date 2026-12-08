@@ -1,0 +1,335 @@
+# Zimmer (room-01)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten
+
+## Dinge
+
+[Schrank / Betrachte]
+= Da sind meine Klamotten drin.
+- Jedenfalls die, die nicht auf dem Boden liegen.
+- Und vorne dran mein Kalender. Ferien, Ferien, Ferien. Herrlich!
+
+[Schrank / Benutze]
+= Nee, den laß ich mal lieber zu.
+- Wenn ich den aufmache, kommt mir alles entgegen.
+- Angezogen bin ich schon. Das reicht für heute.
+
+[Schrank / Nimm]
+= Da muß ich noch 'n paar Muskeln ansetzen.
+- Und wohin damit? Hier unterm Dach ist eh kein Platz.
+
+[Schrank / Sprich mit]
+# kein eigener Text
+
+[Bett / Betrachte]
+= In das Bett lege ich mich abends rein.
+- Und morgens komm ich nicht wieder raus. Das ist das Problem.
+- Vater sagt, ich bin ein Morgenmuffel. Von wem ich das wohl hab?
+
+[Bett / Benutze]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Bett / Nimm]
+= Ich bin kein Möbelpacker!
+
+[Bett / Sprich mit]
+# kein eigener Text
+- Fünf Minuten noch? Du bist auf meiner Seite, ich weiß.
+- Heute abend sehen wir uns wieder. Versprochen.
+
+[Schreibtisch / Betrachte]
+= Könnte mal wieder aufgeräumt werden.
+- Irgendwo unter dem Kram liegt mein Zeugnis. Da soll es auch bleiben.
+- Ordnung ist das halbe Leben. Ich leb lieber die andere Hälfte.
+
+[Schreibtisch / Benutze]
+= Ich hab keinen Bock, den Tisch aufzuräumen.
+- In den Ferien? Da hat der Schreibtisch auch frei.
+- Vokabeln lernen, sagt Vater. In den Ferien! Der hat Nerven.
+
+[Schreibtisch / Nimm]
+= Und dann die Arme brechen?
+- Den hab ich selber zusammengeschraubt. Der hält nur, solange keiner dran ruckelt.
+
+[Schreibtisch / Sprich mit]
+- Wenn Du ein Computer wärst, könntest Du wenigstens antworten.
+- Vielleicht können die das bald. Dann machen sie hoffentlich auch die Hausaufgaben.
+# kein eigener Text
+
+[Schublade / Betrachte]
+= Eine Schublade von meinem Schreibtisch.
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+- Zu. Wie immer, wenn man was sucht.
+- Da hab ich seit Monaten nicht mehr reingeschaut. Wer weiß, was da rumliegt.
+
+[Schublade / Benutze]
+# kein eigener Text
+
+[Schublade / Nimm]
+= Ich mach doch meinen Tisch nicht kaputt.
+
+[Schublade / Sprich mit]
+# kein eigener Text
+
+[Werkzeugkasten / Betrachte]
+= Mein alter Werkzeugkasten.
+- Der gehört mir ganz allein. Nicht Vater, nicht sonstwem.
+- Der Hammer hat schon bessere Zeiten gesehen. Fürs Jugendzentrum reicht er.
+
+[Werkzeugkasten / Benutze]
+= Ich sollte ihn mal an mich nehmen, was?
+- Hier im Zimmer gibts nichts zu reparieren. Höchstens mich.
+- Mal ehrlich: Mitnehmen wär schlauer.
+
+[Werkzeugkasten / Nimm]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Werkzeugkasten / Sprich mit]
+# kein eigener Text
+- Na, Alter? Heute wirst Du gebraucht.
+
+[Pflanze / Betrachte]
+= Was so ein bißchen Grün ausmachen kann.
+- Die Gießkanne steht direkt daneben. Ich hab also keine Ausrede.
+- Sie lebt noch. Für meine Verhältnisse ein echter Erfolg.
+
+[Pflanze / Benutze]
+= Wozu?
+- Gießen? Morgen. Ganz bestimmt.
+- Die ist zäh. Die hält sogar mich aus.
+
+[Pflanze / Nimm]
+= Die steht gut da.
+- Ich lauf doch nicht mit 'ner Topfpflanze durch die Stadt.
+
+[Pflanze / Sprich mit]
+# kein eigener Text
+- Mit Pflanzen soll man reden, heißt es. Also: Wachs gefälligst.
+- Kein Kommentar. Typisch.
+
+[Poster / Betrachte]
+= Ein Bild von meiner Lieblingsband. Ist echt 'ne starke Truppe!
+- Vater nennt das Krach. Ich nenn das Musik.
+- Irgendwann seh ich die live. Ehrensache.
+
+[Poster / Benutze]
+= Das ist zum anschauen.
+- Zum Hören hab ich die Anlage. Aber nur mit Kopfhörern, sonst gibts Ärger.
+
+[Poster / Nimm]
+= Das bleibt hängen!
+- Das hängt da seit Jahren. Die Wand dahinter will keiner sehen.
+
+[Poster / Sprich mit]
+# kein eigener Text
+- Jungs, irgendwann steh ich bei euch in der ersten Reihe.
+- Euch kennt in zwanzig Jahren noch jeder. Wetten?
+
+[Spiegel / Betrachte]
+= Erschreckender Anblick!
+- Die Frisur sitzt. Irgendwie. Jedenfalls auf dem Kopf.
+- Ob Anette das auch so sieht? Lieber nicht drüber nachdenken.
+
+[Spiegel / Benutze]
+= Der ist zum reinschauen.
+- Kämmen bringt nix. Die Haare machen sowieso, was sie wollen.
+- Reinschauen tu ich morgens nur, wenns sein muß.
+
+[Spiegel / Nimm]
+= Der bleibt hier!
+- Sieben Jahre Pech, wenn der runterfällt. Ich hab auch so genug Ärger.
+
+[Spiegel / Sprich mit]
+= "Spieglein, Spieglein an der Wand, ich bin der Schönste im ganzen Land!"
+= Nur, damit er nicht irgendwann mal was Falsches von sich gibt.
+- Er sagt nichts. Kluger Spiegel.
+
+[Fenster / Betrachte]
+= Öde Aussicht!
+- Dächer, Antennen und Himmel. Und das die ganzen Ferien lang.
+- Irgendwo da draußen ist die alte Fabrik. Da sollte ich sein, nicht hier.
+
+[Fenster / Benutze]
+= Ich laß es doch lieber geschlossen.
+- Rausklettern ist was für Filme. Ich nehm die Treppe.
+- Wenn ich das aufmache, kommen nur die Wespen rein.
+
+[Fenster / Nimm]
+= Das bleibt hier!
+- Fenster klauen. Auf die Idee muß man erst mal kommen.
+
+[Fenster / Sprich mit]
+# kein eigener Text
+
+[Regal / Betrachte]
+= Au, weia! Da siehts aber wieder chaotisch aus...
+- Kassetten, Comics, alte Hefte. Alles da, nur nicht da, wo es hingehört.
+- Ich hab da ein System. Das kennt nur keiner. Ich auch nicht.
+
+[Regal / Benutze]
+= Soll ich mich da reinsetzen oder was?
+- Da steht die CD von den "Ace of Space". Für die ist mein Taschengeld draufgegangen.
+- Schon wieder Bandsalat in 'ner Kassette. Bleistift rein und zurückdrehen. Klappt immer.
+
+[Regal / Nimm]
+= Lieber nichts anrühren. Sonst fällt das ganze Zeug aus dem Regal raus!
+- Das letzte Mal hats 'ne halbe Stunde gedauert, bis alles wieder drin war.
+
+[Regal / Sprich mit]
+# kein eigener Text
+
+[Skateboard / Betrachte]
+= Mit dem Ding hab ich mir schon mal fast sämtliche Knochen gebrochen.
+- Seitdem fahr ich vorsichtiger. Meistens.
+- Ich bin eben eher technisch begabt als sportlich.
+
+[Skateboard / Benutze]
+= Ähm - hier im Zimmer?
+- Unter mir ist die Küche. Da rieselt sonst der Putz in die Erbsensuppe.
+
+[Skateboard / Nimm]
+= Ich laß es heute lieber mal stehen.
+- Zu Fuß komm ich wenigstens heil an.
+
+[Skateboard / Sprich mit]
+# kein eigener Text
+- Wir zwei sind noch nicht fertig miteinander. Aber heute nicht.
+
+## Einzeltexte
+
+[Text 0]
+= * Schnarch! *
+= * Gähn! *
+= Mist, ich hab total verpennt. Wohl wegen der Ferienluft!
+= Dabei fangen wir heute an, unser neues Jugendzentrum aufzubauen!
+= Ich glaub, ich mach mich dann mal fix auf die Socken!
+
+[Text 1 / perDay]
+= Was soll ich denn jetzt schon in der Falle?
+- Die anderen schuften im Jugendzentrum, und ich penn? Nee.
+- Mittagsschlaf ist was für Rentner. Ich hab Ferien, da wird was erlebt!
+
+[Text 2]
+= Mann, da ist ja meine Taschenlampe!
+= Die hab ich schon seit Monaten gesucht!
+
+[Text 3]
+= Mein Werkzeugkasten!
+= Den können die Kumpels im Zentrum sicher gut brauchen!
+
+[Text 4]
+= Das mit der Kohle bei Vater war ja nicht so pralle, was?
+= Jetzt werd ich erst mal 'ne Runde abschnarchen und morgen weitersehen.
+= * Rzzz! *
+= * Schnarch! *
+= * Gähn! *
+= Neuer Morgen, neues Glück.
+= Gestern abend bei Vater hab ich ja wohl die Nullkarte gezogen!
+
+[Text 5]
+= War eben ein ganz beschissener Tag heute.
+= Vielleicht sollte ich dem Sefa morgen was ins Krankenhaus bringen?
+= Irgendwas, was ihm Freude macht.
+= Und jetzt ab in die Falle!
+= * Ratz! *
+= * Uaahh! *
+= Na, dann auf ein Neues!
+
+[Text 6]
+= Also, mir reichts für heute. Ich werf mich in die Kiste!
+= * Röhr! *
+= * Gähn! *
+= Morgenstund hat Blei im Mund!
+
+[Text 7]
+= Der Tag ist gelaufen!
+= Ich werf mich in die Kiste!
+= * Schnarch! *
+= * Stöhn! *
+= * Gähn! *
+= Mann, das war ja 'n Zoff gestern! Vater is' wohl echt durchgeknallt.
+= Irgendwas muß ich mal unternehmen, sonst wird das hier immer schlimmer!
+
+[Text 9]
+= Die Schublade ist leer!
+- Immer noch leer. Die Lampe war das einzig Brauchbare drin.
+- Leerer wird sie nicht.
+
+## Neu: Kommentare je Tag (Spiel+)
+# Abends ist Karsten nur an Tag 3 frei im Zimmer; an Tag 1, 2 und 4 schläft er beim Betreten
+# gleich ein. Die Tagesbilanz steht deshalb meist am Morgen danach.
+
+[Spiegel / Betrachte / Tag 2]
+- Heute krieg ich die Kohle für die Nägel. Irgendwie.
+- So sieht einer aus, der was versprochen hat.
+
+[Spiegel / Betrachte / Tag 3]
+- Die Backe ist wieder normal. Der Rest nicht.
+- Mutti ist bei Tante Ellen. Und ich weiß genau, wegen wem.
+
+[Spiegel / Betrachte / Tag 3 / wenn es ist Abend]
+- Ich guck lieber nicht so genau hin. Ich muß dauernd an Sefa denken.
+- Und ich hab mich gestern über eine Backpfeife aufgeregt.
+
+[Spiegel / Betrachte / Tag 4]
+- Augenringe wie ein Panda. Egal, heute geh ich zu Sefa ins Krankenhaus.
+- Mitbringen sollte ich auch was. Irgendwas, was ihm Freude macht.
+
+[Spiegel / Betrachte / Tag 5]
+- Heute ist Einweihung. Da muß der Kerl im Spiegel durch.
+- Mutti ist wieder da. Sieht man mir das an? Ich glaub schon.
+
+[Fenster / Betrachte / Tag 3 / wenn es ist Abend]
+- Draußen ist alles ruhig. Als wär nichts gewesen.
+
+# Öffnen und Schließen geschieht im Original wortlos; hier sagt Karsten etwas dazu.
+[Schublade / Öffne / cycle]
+- Klemmt wie immer. Aber auf ist sie.
+- Auf. Mal sehen, was ich da reingestopft hab.
+
+[Schublade / Schließe / cycle]
+- Zu. Aus den Augen, aus dem Sinn.
+- Und zu. Ordnung muß sein, sagt Vater.
+
+## Benutzen mit Dingen
+# Benutze <Gegenstand> mit <Ding>: nur Paare, die auf dem Lösungsweg vorkommen
+# (node tools/reach_give.mjs --things); sonst kommt [Standard 8].
+
+[Bett / Benutze Nägel]
+- Fakir werd ich später. Erst mal das Jugendzentrum.
+
+[Bett / Benutze Süßigkeiten]
+- Lokum im Bett? Erstens krümelt das, zweitens ist es für Sefa.
+
+[Schublade / Benutze Geld / Tag 2-4]
+- Da drin verschwindet alles. Frag mal meine Taschenlampe.
+
+[Spiegel / Benutze Sprühdosen]
+- Dann seh ich morgens wenigstens nicht mehr, wie ich ausseh.
+
+[Poster / Benutze Bohrmaschine]
+- Das Poster hält seit Jahren mit Tesafilm. Da bohr ich doch nicht dran rum.
+
+[Pflanze / Benutze Lichtorgel]
+- Licht hat sie ja. Wasser wär ihr lieber.
+
+[Skateboard / Benutze Werkzeugkasten]
+- Die Achse wackelt seit dem Sturz. Später. Heute ist das Jugendzentrum dran.
+
+[Regal / Benutze Sportmagazin]
+- Das ist für Sefa. Im Regal verschwindet es zwischen den Comics. Für immer.
+
+[Regal / Benutze HiFi-Verstärker]
+- An meine Anlage? Dann hört die ganze Straße mit. Und Vater als erster.
+
+[Schreibtisch / Benutze Kugelschreiber]
+- Der ist von Anja geliehen. Damit schreib ich doch keine Vokabeln.
+
+[Schreibtisch / Benutze Broschüre]
+- Die bleibt bei mir. Auf dem Schreibtisch liest die keiner.
+
+[Fenster / Benutze Landkarte]
+- Von hier oben seh ich Dächer, aber keinen Wald. Die Karte muß reichen.

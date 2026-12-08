@@ -1,0 +1,310 @@
+# Standardsätze und Gegenstände (global)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten
+
+## Standardsätze
+
+[Standard 0 / random]
+= Ich glaub nicht, daß mir das jetzt großartig was nützt.
+- Meine Sachen haben sich gegenseitig nichts zu sagen.
+- Umpacken bringt mich keinen Schritt weiter.
+
+[Standard 1 / random]
+= Nice try!
+- Netter Versuch. Wirklich.
+- Hätte ja klappen können. Hats aber nicht.
+
+[Standard 2 / random]
+= Das bringt mich jetzt auch nicht weiter.
+- Davon wird das Jugendzentrum auch nicht fertig.
+- Damit komm ich nicht von der Stelle.
+
+[Standard 3 / random]
+= Ich glaub, das wird 'n ziemlich ödes Gespräch.
+- Hallo? ... Nee. Keine Antwort.
+- Mit Dingen reden. So weit ist es schon mit mir.
+- Das hört mir genauso gut zu wie Vater beim Quiz.
+- Wenn das antwortet, geh ich freiwillig zum Arzt.
+- Ich red lieber mit Leuten. Die reden wenigstens zurück. Meistens.
+- Schweigen ist Gold, heißt es. Dann ist das hier steinreich.
+
+[Standard 4 / random]
+= Ich glaub, wir machen uns gerade total lächerlich, was?
+- Mit meinem Kram red ich nur, wenn keiner zuguckt.
+- Wenn mich jetzt der Jörg sehen würde...
+- Das bleibt aber unter uns, ja?
+
+[Standard 5 / random]
+= Ich kann mein Zeugs nur anderen Leuten geben!
+- Das Ding hat keine Hände. Hab extra nachgeguckt.
+- Geschenke für Gegenstände? So weit kommts noch.
+- Da freut sich keiner drüber. Das kann sich nicht mal bedanken.
+
+[Standard 6 / random]
+= Das funktioniert leider nicht!
+- Nee. Da tut sich nichts.
+- Klappt nicht. Technisch begabt hin oder her.
+- Fehlanzeige.
+- Wenn ich nur wüßte, wofür das gut sein soll.
+
+[Standard 7 / random]
+= Was soll ich denn jetzt damit?
+- Einfach so? Ohne was dran?
+- Damit allein läuft nichts. Da fehlt noch was.
+- Ich halts mal in der Hand. Aha. Und jetzt?
+
+[Standard 8 / random]
+= Das nutzt nichts.
+- Das bringt's nicht.
+- Nee, so wird das nix.
+- Schöner Versuch. Hilft aber nicht.
+- Paßt nicht zusammen. Wie Vater und Techno.
+
+[Standard 9 / random]
+= Ich glaub nicht, daß ich das hier nehmen will.
+- Das laß ich mal schön da, wo es ist.
+- Ich hab schon genug zu schleppen.
+
+[Standard 10 / random]
+= Das lassen wir mal lieber.
+- Lieber nicht. Sonst heißt es wieder, ich wars.
+- Finger weg. Das gibt nur Ärger.
+
+[Standard 11 / random]
+= Das will ich nicht.
+- Brauch ich nicht. Echt nicht.
+- Meine Taschen sind eh schon voll.
+
+[Standard 12 / random]
+= Ich glaub nicht, daß das eine gute Idee ist.
+- Leute sind doch keine Baustelle.
+- Das würd ich auch nicht wollen, wenns einer bei mir macht.
+- Ich glaub, da krieg ich nur Ärger.
+
+[Standard 13 / random]
+= Ohne Gewalt kommen wir garantiert weiter.
+- Mit Gewalt? Nee. Das machen andere schon genug.
+- Draufhauen ist keine Lösung. Reden schon eher.
+- Wer zuschlägt, hat schon verloren.
+
+[Standard 14 / random]
+= Nee, nee - vielleicht kann ich das nochmal gebrauchen!
+- Das behalt ich lieber. Wer weiß, wofür ichs noch brauch.
+- Nee, das brauch ich noch. Glaub ich.
+- Nicht böse sein, aber das geb ich nicht her.
+
+[Standard 15 / random]
+= Ich bin doch kein Kuppler!
+- Die zwei kommen auch ohne mich klar.
+- Heiratsvermittlung? Nicht mein Job.
+
+[Standard 16 / random]
+= Ich kann nichts Besonderes erkennen.
+- Nichts Besonderes. Wirklich nicht.
+- Ich guck und guck. Da ist nichts.
+- Sieht ganz normal aus. Leider.
+
+[Standard 19]
+= * Grr! *
+= Diese Programmierer mal wieder!
+= * Wüt! *
+= Haben doch tatsächlich vergessen, den vorgesehenen Dialog einzubauen!
+= * Schnauf! *
+= Und ich stehe jetzt da und weiß nicht, was ich hier sagen soll!
+= Na ja, wenns die Programmierer vergessen haben, kanns ja auch nichts allzu Wichtiges sein...
+= * Brüll! *
+= IST ABER TROTZDEM ÄRGERLICH, IHR FAULPELZE VON DER PROGRAMMABTEILUNG!
+
+[Standard 20]
+= Vielleicht kann jemand anders das Werkzeug gebrauchen?
+
+[Standard 21]
+= Wozu?
+= Es ist doch hell genug!
+
+[Standard 22]
+= Du mußt schon genauer sagen, was Du damit anleuchten willst!
+
+[Standard 23]
+= Ich sehe ganz deutlich...
+= Ein helles Licht, das mich gerade blendet.
+
+[Standard 24]
+= Das blendet doch!
+
+[Standard 25]
+= Weißt Du eigentlich, daß es total bescheuert aussieht, wenn man mit der Lampe in der Tasche rumleuchtet?
+
+[Standard 26]
+= Das Ding ist für Schrauben da!
+
+[Standard 27]
+= Solche Geschenke gibt man nicht so einfach weiter.
+
+[Standard 28]
+= Das Zeug stinkt total nach Kotze und ich werd das Glas auf keinen Fall öffnen, klar?
+
+[Standard 29]
+= Vielleicht brauch ich meine Kohle noch für wichtigere Dinge.
+
+[Standard 30]
+= Sieht nicht so aus, als ob der Schlüssel hier paßt.
+
+[Standard 31]
+= Ich sprüh doch nicht so einfach in der Gegend rum.
+
+[Standard 32]
+= Meinst Du nicht, daß jemand anders sich da mehr drüber freuen würde?
+
+[Standard 33]
+= Nee, ich will mir die schöne Abendstimmung nicht verderben.
+
+## Gegenstände
+
+[Gegenstand Werkzeugkasten / Betrachte]
+= Mein alter Werkzeugkasten.
+= Genau das, was die Kumpels im Jugenzentrum brauchen, was?
+- Hammer, Zange, drei Schraubenzieher. Und ein Teil, von dem keiner weiß, wofür es ist.
+
+[Gegenstand Lampe#2 / Betrachte]
+= Das ist eine normale Taschenlampe. Ich kann nichts Besonderes sehen.
+- Monatelang gesucht, und dann liegt sie in der Schublade. Typisch.
+- Ob die überhaupt noch geht? Die Batterie drin ist bestimmt älter als mein Skateboard.
+
+[Gegenstand Lampe#3 / Betrachte]
+= Das ist eine Taschenlampe mit einer neuen Batterie.
+- Sie leuchtet. Technisch begabt, sag ich doch.
+
+[Gegenstand Gummihandschuhe / Betrachte]
+= Das sind ganz normale Handschuhe aus Gummi.
+- Muttis Spülhandschuhe. Wenn sie merkt, daß die weg sind...
+- Eine Nummer zu klein. Für das, was ich vorhab, reichts.
+
+[Gegenstand Schlüsselbund / Betrachte]
+= Ein Schlüsselbund mit einem hübschen vergoldeten Anhänger.
+- Ohne den kommt heute jemand nicht nach Hause. Der sucht sich bestimmt dumm und dämlich.
+
+[Gegenstand Schlüsselanhänger / Betrachte]
+= Das ist der Anhänger, den mir Sefa im Krankenhaus geschenkt hat.
+- Aus der Türkei, hat Sefa gesagt. Den geb ich nie wieder her.
+
+[Gegenstand HiFi-Verstärker / Betrachte]
+= Das ist ein alter Hifi-Verstärker, den ich von Herrn Becker bekommen habe.
+- Schwer wie ein Kühlschrank. Na ja, wie ein kleiner.
+- Vielleicht paßt so was mal in die Hosentasche. Das glaubt mir Herr Becker nie.
+
+[Gegenstand Bohrmaschine / Betrachte]
+= Das ist eine normale Bohrmaschine. Ich kann nichts Besonderes entdecken.
+- Geliehen. Die bring ich heil zurück, Ehrensache.
+
+[Gegenstand Batterie / Betrachte]
+= Das ist eine normale Batterie. Ich kann nichts Besonderes sehen.
+- Klein, schwer und teurer, als sie aussieht.
+- Eines Tages fahren vielleicht sogar Autos mit Batterie. Vater würde sich totlachen.
+
+[Gegenstand Buttersäure / Betrachte]
+= Das ist ein Glas mit Buttersäure, das ich lieber nicht aufmachen werde.
+- Wenn das bei der Einweihung kaputtgegangen wär... Ich will gar nicht dran denken.
+
+[Gegenstand Geld / Betrachte]
+= Mein Vorschuß auf das Taschengeld, den ich von Mutti bekommen habe.
+- Das Auto ist immer noch nicht gewaschen. Mutti hat ein gutes Gedächtnis.
+
+[Gegenstand Nägel / Betrachte]
+= Das sind die Nägel, die ich für unser Jugendzentrum besorgt habe.
+- Genug Nägel für eine ganze Bühne. Hoffentlich.
+
+[Gegenstand Schlüssel / Betrachte]
+= Das ist der bescheuerte Schlüssel, der in jedem Computerspiel vorkommt.
+- Fehlt nur noch die Tür dazu. Die kommt in jedem Computerspiel nämlich auch vor.
+
+[Gegenstand Sprühdosen / Betrachte]
+= Das sind ein paar Dosen Sprühfarben. Ich kann nichts Besonderes entdecken.
+- Von Herrn Strubick. Der fand's toll, daß ich mich in den Ferien um sowas kümmere.
+- Ich hab mir schon Sprüche überlegt. Bessere als die, die jetzt an der Mauer stehen.
+
+[Gegenstand Lichtorgel / Betrachte]
+= Eine alte Lichtorgel, die sich prima in unserem Jugendzentrum machen wird.
+- Ralf hat die selbst gebaut. Das sieht man. Im guten Sinn.
+
+[Gegenstand Zettel / Betrachte]
+= "Hallo Karsten!"
+= "Wir sind zum Einkaufen und kommen erst später wieder."
+= "Im Kühlschrank ist noch ein Rest Erbsensuppe von gestern."
+= "Gruß und Kuß, Mutti."
+
+[Gegenstand Landkarte / Betrachte]
+= Da hat der Stauf aber ganz schön was zusammengekritzelt!
+= Hoffentlich komme ich damit einigermaßen durch den Wald.
+- 'Ne Karte, die von selber mitläuft und sagt, wo ich bin. Das wärs. Träum weiter, Karsten.
+
+[Gegenstand Sportmagazin / Betrachte]
+= Das ist das Fußball-Magazin, das ich beim Kiosk gekauft habe.
+- Zwei fuffzig. Für Sefa ist mir nichts zu teuer. Na ja, fast nichts.
+
+[Gegenstand Broschüre / Betrachte]
+= Mal sehen, was in der Broschüre steht...
+= Wieviele Ausländer leben in Deutschland?
+= Als Arbeitskräfte ins Land geholt.
+= Ausländer als Arbeitgeber und Arbeitnehmer!
+= Die Wohnungen der Ausländer in Deutschland.
+= Ich glaube, ich habe jetzt genug gelesen.
+= WIEVIELE AUSLÄNDER LEBEN IN DEUTSCHLAND? Ende 1993 lebten in der Bundesrepublik Deutschland rund 81,3 Millionen Menschen. Darunter 6,8 Millionen Menschen mit einer anderen Nationalität. Das sind 8,4 Prozent der Gesamtbevölkerung. In anderen europäischen Ländern beträgt der Anteil der Ausländer im Schnitt: Luxemburg: 30% ; Belgien 9,1% ; Frankreich 6,3% ; Niederlande: 4,6% ; Großbritannien: 4,2%.
+= ALS ARBEITSKRÄFTE INS LAND GEHOLT. Drei Viertel der bei uns lebenden Ausländer kommen aus Mittelmeerländern. Sie wurden von uns selbst über Jahre ins Land geholt - als dringend benötigte Arbeits- kräfte in Boomzeiten. Ihre Familien haben sie später nachgeholt. Sie arbeiten vielfach in Berufen, für die Deutsche sich nicht interessieren. Zunehmend decken sie auch den Bedarf an Facharbeitern in speziellen Branchen.
+= AUSLÄNDER ALS ARBEITNEHMER UND ARBEITGEBER. Jeder vierte Arbeiter in Gießereien ist Ausländer, jeder achte in der Autoindustrie und am Bau, jeder dritte in der Leder- und Wollverarbeitung. Durch Leistung und Nachfrage schaffen sie Arbeits- plätze. Sie sind ein echtes Plus für die Wirtschaft und helfen, den Lebensstandard in Deutschland zu halten. Rund 208.000 Ausländer sind selbständig. Sie geben 125.000 Menschen Brot und Arbeit.
+= DIE WOHNUNGEN DER AUSLÄNDER IN DEUTSCHLAND. Ausländer sind bei der Wohnungssuche immer sehr benachteiligt, vor allem mit Kindern. Im allgemeinen beziehen sie Altbauwohnungen, zum Teil ohne eigene Toilette und ohne Zentralheizung. Wohnungen, in die Deutsche normalerweise überhaupt nicht einziehen möchten.
+
+[Gegenstand Holzkiste / Betrachte]
+= Eine Kiste mit irgendwelchem nazimäßigen Propaganda-Quatsch.
+= Da wird mir schon vom bloßem Hinsehen schlecht!
+
+[Gegenstand Kugelschreiber / Betrachte]
+= Ein Kugelschreiber eben.
+
+[Gegenstand Süßigkeiten / Betrachte]
+= Das ist eine Tüte Lokum, die ich für Sefa gekauft habe.
+- Riecht nach Rosen. Wenn ich nicht aufpasse, eß ich die selber.
+
+## Gegenstände miteinander
+# Benutze <Gegenstand> mit <Gegenstand>: ein Block gilt in beiden Reihenfolgen, nur für Paare,
+# die Karsten zugleich bei sich hat (node tools/reach_give.mjs --items); sonst kommt [Standard 8].
+
+[Gegenstand Werkzeugkasten / Benutze Broschüre]
+- Die kommt nicht zum Werkzeug. Die brauch ich noch, wenn Vater wieder loslegt.
+
+[Gegenstand Nägel / Benutze Geld]
+- Zwölf Mark für Nägel. Das Jugendzentrum ist es mir wert. Knapp.
+
+[Gegenstand Lichtorgel / Benutze Geld]
+- Die ist unbezahlbar. Ralf hat sie selbst gebaut.
+
+[Gegenstand Zettel / Benutze Geld]
+- Muttis Zettel und Muttis Geld. Quitt sind wir erst, wenn das Auto gewaschen ist.
+
+[Gegenstand Sportmagazin / Benutze Süßigkeiten]
+- Lesestoff und Nervennahrung. Das Krankenhaus-Paket ist komplett.
+
+[Gegenstand Süßigkeiten / Benutze Geld]
+- Ist schon bezahlt. Darauf hab ich bei Herrn Hajem bestanden.
+
+[Gegenstand Schlüsselanhänger / Benutze Geld]
+- Den geb ich für kein Geld der Welt her.
+
+[Gegenstand HiFi-Verstärker / Benutze Sprühdosen]
+- Den hat Herr Becker verschenkt, nicht zum Anmalen. Der kommt so ins Jugendzentrum, wie er ist.
+
+[Gegenstand Holzkiste / Benutze Sprühdosen]
+- Übermalen hilft hier nicht. Das muß einer sehen, der was damit anfangen kann.
+
+[Gegenstand Holzkiste / Benutze Schlüsselanhänger]
+- Sefas Anhänger und der Nazikram in einer Tasche. Nicht mehr lange.
+
+[Gegenstand Zettel / Benutze Kugelschreiber]
+- Auf Muttis Zettel ist hinten noch Platz. Für was Wichtigeres als Erbsensuppe.
+
+[Gegenstand Landkarte / Benutze Schlüssel]
+- Karte und Schlüssel. Jetzt brauch ich nur noch Mut. Und Licht.
+
+[Gegenstand Schlüssel / Benutze Schlüsselanhänger]
+- Sefas Anhänger an den Schlüssel zu diesem Schuppen? Bestimmt nicht.

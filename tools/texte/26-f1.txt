@@ -1,0 +1,86 @@
+# F1 (room-26)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Figur#2, Figur#3, Figur#4
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Figur#4: Toll, was die Kids hier gemacht haben. Hätt ich denen nicht zugetraut.
+ 1 Figur#2: Die haben mächtig zugelangt und alles mögliche organisiert - wie die Profis.
+ 2 Figur#3: Den Rest schaffen die auch noch. Fehlt ja nicht mehr viel.
+ 3 Figur#2: Meint der Bürgermeister auch. Der hat sogar noch einen Scheck hiergelassen.
+ 4 Figur#4: Sowas hat der auch noch nicht erlebt...
+ 5 Figur#3: Dafür geht aber auch jetzt die Post ab. Die haben ja 'n knallharten Sound.
+ 6 Figur#4: War 'ne tolle Idee von Karsten, das mit Biggi und den "5-2-12".
+ 7 Figur#3: Der Karsten ist wirklich ein feiner Kerl.
+   + Hat erzählt, hier soll jetzt auch ausländischen Schülern bei den Schulaufgaben geholfen werden.
+ 8 Figur#2: Das stimmt.
+   + Da kommt er ja endlich.
+ 9 Karsten: Mensch Leute! Das war knapp.
+10 Figur#2: Du bist 'n bißchen spät dran, was?
+11 Karsten: Das kannst Du glauben!
+12 Figur#4: Du bist ja total verschwitzt. Und was hast Du da?
+13 Karsten: Die Buttersäure! So 'ne Sauerei...
+   + Die wollten die ganze Chose hier schmeißen.
+14 Figur#3: Wer wollte was schmeißen?
+15 Karsten: Die Idioten, mit denen der Stauf früher rumgehangen ist.
+   + Die wollten die Buttersäure schmeißen.
+16 Figur#3: Und warum?
+17 Karsten: Denen stinkt das mit der Fabrik. Erstens überhaupt und weil hier jeder reindarf.
+18 Figur#2: Aber die sind doch ganz friedlich.
+19 Karsten: Meinst Du!
+   + Die warten nur darauf, die Sau rauszulassen.
+20 Figur#4: Worauf warten die?
+21 Karsten: Mensch!
+   + Hier auf die Buttersäure. Ich war nur 'n paar Minuten früher dran.
+22 Figur#4: Früher als wer?
+23 Karsten: Diese Idioten vom Stauf!
+24 Figur#4: Ich versteh nur Bahnhof.
+25 Karsten: Ich erzähls euch später.
+26 Figur#2: Dann sind die doch härter, als ich am Anfang dachte.
+27 Figur#4: Mensch, da geht's los! Wie Karsten gesagt hat.
+28 Figur#5: Aufhören!
+29 Figur#6: Macht deutsche Musik!
+30 Figur#7: Das ist ein deutsches Haus, schmeißt die Kanaken raus!
+31 Figur#8: Bier macht frei!
+32 Figur#9: Deutschland, Deutschland!
+33 Figur#7: Werft den Krüppel auf den Müll!
+34 Figur#6: Laßt die Bimbos tanzen!
+   # Ende
+
+[Gespräch 1]
+0 Figur#5: Holt die da runter!
+1 Figur#6: Halt die Schnauze, Frau!
+2 Figur#7: Das ist jetzt unsere Fete.
+3 Figur#2: Das gefällt mir aber gar nicht!
+4 Karsten: Hoffentlich weiß Biggi, was sie zu tun hat!
+  # Ende
+
+[Gespräch 2]
+0 Figur#5: Genau!
+1 Figur#6: Zeigts den Idioten!
+2 Figur#7: Haut denen die Fresse ein!
+3 Figur#2: Ich glaub, das eskaliert!
+4 Karsten: So 'n Mist!
+  # Ende
+
+[Gespräch 3]
+0 Figur#8: Schnauze da oben!
+1 Figur#9: Los, entern wir die Bühne und lassen die Braut mal 'n astreinen Stagedive hinlegen!
+2 Figur#6: Wenn jemand hier Streit haben will, kann er ihn gerne bekommen!
+3 Figur#2: Wenn die meinen, die könnten hier Terror machen, haben die sich aber geschnitten!
+  + Komm Karsten. Ich geh zum Mikro. Und Du bring die Buttersäure mit!
+4 Karsten: Okay, Klaus!
+  # Ende
+
+[Gespräch 6]
+0 Figur#5: 5-2-12
+1 Figur#6: 5-2-12
+2 Figur#8: Biggi for President!
+3 Figur#7: Wir wollen Rock.
+  # Ende
+
+[Gespräch 7]
+0 Figur#10: DU HAST ES GESCHAFFT! Das Lösungswort für das Preisausschreiben heißt {1}. Nähere Informationen über das Preisausschreiben kannst Du gleich lesen, nachdem Du das Spiel beendet hat. Drücke eine Taste oder die Maus, wenn Du das Spiel beenden möchtest.
+  # Ende

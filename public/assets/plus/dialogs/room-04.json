@@ -1,0 +1,194 @@
+{
+ "blocks": {
+  "1": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      58
+     ],
+     "stream": [
+      {
+       "text": "Was ist das denn für 'ne Umschulung?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      59
+     ],
+     "stream": [
+      {
+       "text": "Technischer Zeichner.\nSchaltpläne und so."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Früher hab ich die Leitungen gelegt.\nJetzt zeichne ich sie für die,\ndie noch auf die Leiter kommen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      60
+     ],
+     "stream": [
+      {
+       "text": "Fehlt dir die Leiter?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      57,
+      61
+     ],
+     "stream": [
+      {
+       "text": "Die Leiter? Nee. Die Baustelle\nschon. Da war immer was los."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      24
+     ],
+     "stream": [
+      {
+       "text": "Stark, Meister."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "next": [
+      63
+     ],
+     "stream": [
+      {
+       "text": "Kommt doch alle zur Einweihung!"
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "gruppe-eingeladen"
+    },
+    {
+     "kind": 2,
+     "next": [
+      64
+     ],
+     "stream": [
+      {
+       "text": "Die ganze Truppe? Wir sind\nneun, und vier davon rollen."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Habt ihr Stufen am Eingang?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      65
+     ],
+     "stream": [
+      {
+       "text": "Ähm. Zwei. Glaub ich."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      66
+     ],
+     "stream": [
+      {
+       "text": "Siehst Du. Daran denkt keiner,\nder laufen kann. Ist kein Vorwurf."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Sag deinem Klaus, er soll zwei\nBretter hinlegen. Dann kommen wir."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      62,
+      67
+     ],
+     "stream": [
+      {
+       "text": "Wird gemacht, Meister."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      50
+     ],
+     "stream": [
+      {
+       "text": "Die schauen einfach weg?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "23": [
+     57,
+     61
+    ],
+    "49": [
+     62,
+     67
+    ]
+   }
+  }
+ },
+ "scenes": {}
+}

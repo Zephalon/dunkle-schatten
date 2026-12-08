@@ -1,0 +1,1649 @@
+{
+ "sections": {
+  "walk": 834,
+  "anim": 368,
+  "omp": 9,
+  "dialogs": 1601,
+  "hotspots": 1865,
+  "gfx": 52688
+ },
+ "walk": [
+  {
+   "nodes": [
+    {
+     "x": 259,
+     "y": 94,
+     "scale": 283,
+     "layer": 0,
+     "id": 100,
+     "firstEdge": 4
+    },
+    {
+     "x": 113,
+     "y": 105,
+     "scale": 328,
+     "layer": 2,
+     "id": 64,
+     "firstEdge": 5
+    },
+    {
+     "x": 234,
+     "y": 123,
+     "scale": 404,
+     "layer": 1,
+     "id": -4,
+     "firstEdge": 0
+    },
+    {
+     "x": 290,
+     "y": 123,
+     "scale": 404,
+     "layer": 1,
+     "id": 201,
+     "firstEdge": 6
+    },
+    {
+     "x": 286,
+     "y": 91,
+     "scale": 271,
+     "layer": 0,
+     "id": 2100,
+     "firstEdge": 4
+    },
+    {
+     "x": 153,
+     "y": 103,
+     "scale": 321,
+     "layer": 0,
+     "id": -7,
+     "firstEdge": 1
+    },
+    {
+     "x": 168,
+     "y": 87,
+     "scale": 254,
+     "layer": 2,
+     "id": 200,
+     "firstEdge": 2
+    },
+    {
+     "x": 229,
+     "y": 86,
+     "scale": 250,
+     "layer": 2,
+     "id": 68,
+     "firstEdge": 3
+    },
+    {
+     "x": 221,
+     "y": 97,
+     "scale": 296,
+     "layer": 2,
+     "id": -11,
+     "firstEdge": 0
+    },
+    {
+     "x": 234,
+     "y": 94,
+     "scale": 283,
+     "layer": 2,
+     "id": -2,
+     "firstEdge": 9
+    },
+    {
+     "x": 233,
+     "y": 86,
+     "scale": 250,
+     "layer": 2,
+     "id": 1,
+     "firstEdge": 12
+    },
+    {
+     "x": 191,
+     "y": 86,
+     "scale": 250,
+     "layer": 2,
+     "id": 203,
+     "firstEdge": 15
+    },
+    {
+     "x": 236,
+     "y": 86,
+     "scale": 250,
+     "layer": 2,
+     "id": 69,
+     "firstEdge": 29
+    },
+    {
+     "x": 209,
+     "y": 87,
+     "scale": 254,
+     "layer": 2,
+     "id": 202,
+     "firstEdge": 18
+    },
+    {
+     "x": 173,
+     "y": 87,
+     "scale": 254,
+     "layer": 1,
+     "id": 66,
+     "firstEdge": 24
+    },
+    {
+     "x": 162,
+     "y": 91,
+     "scale": 271,
+     "layer": 2,
+     "id": 65,
+     "firstEdge": 27
+    },
+    {
+     "x": 214,
+     "y": 87,
+     "scale": 254,
+     "layer": 2,
+     "id": 67,
+     "firstEdge": 18
+    }
+   ],
+   "edges": [
+    {
+     "a": 8,
+     "b": 2,
+     "nextA": 20,
+     "nextB": 17,
+     "blocked": 0,
+     "length": 40,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 8,
+     "b": 5,
+     "nextA": 0,
+     "nextB": 28,
+     "blocked": 0,
+     "length": 58,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 8,
+     "b": 6,
+     "nextA": 1,
+     "nextB": 27,
+     "blocked": 0,
+     "length": 53,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 8,
+     "b": 7,
+     "nextA": 2,
+     "nextB": 31,
+     "blocked": 0,
+     "length": 21,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 0,
+     "b": 4,
+     "nextA": 11,
+     "nextB": 4,
+     "blocked": 0,
+     "length": 25,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 1,
+     "b": 5,
+     "nextA": 17,
+     "nextB": 1,
+     "blocked": 0,
+     "length": 31,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 2,
+     "b": 3,
+     "nextA": 0,
+     "nextB": 6,
+     "blocked": 0,
+     "length": 35,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 5,
+     "b": 6,
+     "nextA": 5,
+     "nextB": 2,
+     "blocked": 0,
+     "length": 31,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 6,
+     "b": 7,
+     "nextA": 7,
+     "nextB": 3,
+     "blocked": 0,
+     "length": 61,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 9,
+     "b": 0,
+     "nextA": 30,
+     "nextB": 4,
+     "blocked": 0,
+     "length": 22,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 9,
+     "b": 8,
+     "nextA": 9,
+     "nextB": 3,
+     "blocked": 0,
+     "length": 12,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 0,
+     "b": 8,
+     "nextA": 9,
+     "nextB": 10,
+     "blocked": 0,
+     "length": 34,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 10,
+     "b": 9,
+     "nextA": 29,
+     "nextB": 10,
+     "blocked": 0,
+     "length": 14,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 10,
+     "b": 7,
+     "nextA": 12,
+     "nextB": 8,
+     "blocked": 0,
+     "length": 4,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 9,
+     "b": 7,
+     "nextA": 12,
+     "nextB": 13,
+     "blocked": 0,
+     "length": 15,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 11,
+     "b": 6,
+     "nextA": 24,
+     "nextB": 8,
+     "blocked": 0,
+     "length": 23,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 11,
+     "b": 7,
+     "nextA": 15,
+     "nextB": 14,
+     "blocked": 0,
+     "length": 38,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 2,
+     "b": 1,
+     "nextA": 6,
+     "nextB": 5,
+     "blocked": 0,
+     "length": 90,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 16,
+     "b": 13,
+     "nextA": 21,
+     "nextB": 23,
+     "blocked": 0,
+     "length": 5,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 16,
+     "b": 7,
+     "nextA": 18,
+     "nextB": 16,
+     "blocked": 0,
+     "length": 15,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 16,
+     "b": 8,
+     "nextA": 19,
+     "nextB": 11,
+     "blocked": 0,
+     "length": 19,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 16,
+     "b": 11,
+     "nextA": 20,
+     "nextB": 16,
+     "blocked": 0,
+     "length": 23,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 13,
+     "b": 7,
+     "nextA": 18,
+     "nextB": 19,
+     "blocked": 0,
+     "length": 20,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 13,
+     "b": 11,
+     "nextA": 22,
+     "nextB": 21,
+     "blocked": 0,
+     "length": 18,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 14,
+     "b": 11,
+     "nextA": 26,
+     "nextB": 23,
+     "blocked": 0,
+     "length": 18,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 14,
+     "b": 6,
+     "nextA": 24,
+     "nextB": 15,
+     "blocked": 0,
+     "length": 5,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 14,
+     "b": 5,
+     "nextA": 25,
+     "nextB": 7,
+     "blocked": 0,
+     "length": 32,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 15,
+     "b": 6,
+     "nextA": 28,
+     "nextB": 25,
+     "blocked": 0,
+     "length": 8,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 15,
+     "b": 5,
+     "nextA": 27,
+     "nextB": 26,
+     "blocked": 0,
+     "length": 21,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 12,
+     "b": 10,
+     "nextA": 31,
+     "nextB": 13,
+     "blocked": 0,
+     "length": 4,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 12,
+     "b": 9,
+     "nextA": 29,
+     "nextB": 14,
+     "blocked": 0,
+     "length": 14,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 12,
+     "b": 7,
+     "nextA": 30,
+     "nextB": 22,
+     "blocked": 0,
+     "length": 7,
+     "vertical": 0,
+     "layer": 2
+    }
+   ]
+  }
+ ],
+ "anim": {
+  "entries": [
+   {
+    "object": 200,
+    "link": 0,
+    "at": 16,
+    "sequences": [
+     310,
+     339
+    ]
+   },
+   {
+    "object": 100,
+    "link": 0,
+    "at": 140,
+    "sequences": [
+     283,
+     266,
+     304
+    ]
+   }
+  ],
+  "raw": "414e0a01100000008c000000000000000000c80002000000000000000a140f0400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e4953360153010000640003000000000000000a140f0100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49531b010a013001031b01051708008a0a03ff00011702000003300106820128051709008a0a030100ff170300000336010d2201035301060c52019b285010000001010202030404000002020404010202037001060c6f019b1e2810000301030203040003010203000204030202"
+ },
+ "omp": null,
+ "dialogs": [
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Schnarch! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 12
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Gähn! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Mist, ich hab total verpennt.\nWohl wegen der Ferienluft!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Dabei fangen wir heute an, unser\nneues Jugendzentrum aufzubauen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 120
+      },
+      {
+       "text": "Ich glaub, ich mach mich\ndann mal fix auf die Socken!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Was soll ich denn\njetzt schon in der Falle?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 100
+      },
+      {
+       "text": "Mann, da ist ja\nmeine Taschenlampe!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 14
+      },
+      {
+       "op": 3,
+       "arg": 96
+      },
+      {
+       "text": "Die hab ich schon\nseit Monaten gesucht!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 100
+      },
+      {
+       "text": "Mein Werkzeugkasten!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 96
+      },
+      {
+       "op": 3,
+       "arg": 15
+      },
+      {
+       "text": "Den können die Kumpels im\nZentrum sicher gut brauchen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 13
+      },
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das mit der Kohle bei Vater\nwar ja nicht so pralle, was?"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "text": "Jetzt werd ich erst mal 'ne Runde\nabschnarchen und morgen weitersehen."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 11
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Rzzz! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Schnarch! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 12
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Gähn! *"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Neuer Morgen, neues Glück."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 120
+      },
+      {
+       "text": "Gestern abend bei Vater hab ich\nja wohl die Nullkarte gezogen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "War eben ein ganz\nbeschissener Tag heute."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Vielleicht sollte ich dem Sefa\nmorgen was ins Krankenhaus bringen?"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 13
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Irgendwas, was ihm Freude macht."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "text": "Und jetzt ab in die Falle!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 11
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Ratz! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 12
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Uaahh! *"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Na, dann auf ein Neues!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 13
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Also, mir reichts für heute.\n"
+      },
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "text": "Ich werf mich in die Kiste!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 11
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Röhr! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 12
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Gähn! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Morgenstund hat Blei im Mund!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 13
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Der Tag ist gelaufen!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "text": "Ich werf mich in die Kiste!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 11
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Schnarch! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 12
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Stöhn! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Gähn! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Mann, das war ja 'n Zoff gestern!\nVater is' wohl echt durchgeknallt."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Irgendwas muß ich mal unternehmen,\nsonst wird das hier immer schlimmer!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  null,
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 100
+      },
+      {
+       "text": "Die Schublade ist leer!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hotspots": [
+  {
+   "id": 100,
+   "flags": 209,
+   "class": 1,
+   "rect": {
+    "x": 254,
+    "y": 29,
+    "w": 20,
+    "h": 65
+   },
+   "name": "Tür",
+   "label": "In die Küche",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 201,
+   "flags": 208,
+   "class": 0,
+   "rect": {
+    "x": 274,
+    "y": 11,
+    "w": 46,
+    "h": 90
+   },
+   "name": "Schrank",
+   "label": "Schrank",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Nee, den laß ich\nmal lieber zu."
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Da sind meine\nKlamotten drin."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Da muß ich noch 'n\npaar Muskeln ansetzen."
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 200,
+   "flags": 240,
+   "class": 0,
+   "rect": {
+    "x": 100,
+    "y": 71,
+    "w": 60,
+    "h": 30
+   },
+   "name": "Bett",
+   "label": "Bett",
+   "replies": [
+    null,
+    null,
+    [
+     {
+      "text": "In das Bett lege ich\nmich abends rein."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Ich bin kein Möbelpacker!"
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 202,
+   "flags": 192,
+   "class": 0,
+   "rect": {
+    "x": 185,
+    "y": 58,
+    "w": 50,
+    "h": 20
+   },
+   "name": "Schreibtisch",
+   "label": "Schreibtisch",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Ich hab keinen Bock,\nden Tisch aufzuräumen."
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Könnte mal wieder\naufgeräumt werden."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Und dann die Arme brechen?"
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 203,
+   "flags": 196,
+   "class": 4,
+   "rect": {
+    "x": 181,
+    "y": 67,
+    "w": 19,
+    "h": 9
+   },
+   "name": "Schublade",
+   "label": "Schublade",
+   "replies": [
+    null,
+    null,
+    [
+     {
+      "text": "Eine Schublade von\nmeinem Schreibtisch."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Ich mach doch meinen\nTisch nicht kaputt."
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 1,
+   "flags": 192,
+   "class": 0,
+   "rect": {
+    "x": 224,
+    "y": 75,
+    "w": 19,
+    "h": 10
+   },
+   "name": "Werkzeugkasten",
+   "label": "Werkzeugkasten",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Ich sollte ihn mal\nan mich nehmen, was?"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Mein alter Werkzeugkasten."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 64,
+   "flags": 176,
+   "class": 0,
+   "rect": {
+    "x": 87,
+    "y": 53,
+    "w": 17,
+    "h": 24
+   },
+   "name": "Pflanze",
+   "label": "Pflanze",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Wozu?"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Was so ein bißchen\nGrün ausmachen kann."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Die steht gut da."
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 65,
+   "flags": 176,
+   "class": 0,
+   "rect": {
+    "x": 125,
+    "y": 32,
+    "w": 26,
+    "h": 31
+   },
+   "name": "Poster",
+   "label": "Poster",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Das ist zum anschauen."
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Ein Bild von meiner Lieblingsband.\nIst echt 'ne starke Truppe!"
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Das bleibt hängen!"
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 66,
+   "flags": 128,
+   "class": 0,
+   "rect": {
+    "x": 165,
+    "y": 33,
+    "w": 21,
+    "h": 25
+   },
+   "name": "Spiegel",
+   "label": "Spiegel",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Der ist zum reinschauen."
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Erschreckender Anblick!"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "\"Spieglein, Spieglein an der Wand,\nich bin der Schönste im ganzen Land!\""
+     },
+     {
+      "page": true
+     },
+     {
+      "text": "Nur, damit er nicht irgendwann\nmal was Falsches von sich gibt."
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Der bleibt hier!"
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 67,
+   "flags": 128,
+   "class": 0,
+   "rect": {
+    "x": 199,
+    "y": 34,
+    "w": 21,
+    "h": 20
+   },
+   "name": "Fenster",
+   "label": "Fenster",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Ich laß es doch\nlieber geschlossen."
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Öde Aussicht!"
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Das bleibt hier!"
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 68,
+   "flags": 144,
+   "class": 0,
+   "rect": {
+    "x": 233,
+    "y": 26,
+    "w": 15,
+    "h": 33
+   },
+   "name": "Regal",
+   "label": "Regal",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Soll ich mich da\nreinsetzen oder was?"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Au, weia! Da siehts aber\nwieder chaotisch aus..."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Lieber nichts anrühren. Sonst fällt\ndas ganze Zeug aus dem Regal raus!"
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 69,
+   "flags": 144,
+   "class": 0,
+   "rect": {
+    "x": 238,
+    "y": 65,
+    "w": 12,
+    "h": 20
+   },
+   "name": "Skateboard",
+   "label": "Skateboard",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Ähm - hier im Zimmer?"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Mit dem Ding hab ich mir schon\nmal fast sämtliche Knochen gebrochen."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Ich laß es heute\nlieber mal stehen."
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  }
+ ],
+ "scene": {
+  "size": [
+   320,
+   128
+  ],
+  "grid": [
+   20,
+   8
+  ],
+  "sprites": 185,
+  "layers": [
+   {
+    "tilemapAt": 43677,
+    "objects": [
+     {
+      "id": 200,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 108,
+      "y": 63,
+      "sprite": 1,
+      "spriteB": 1,
+      "frame": 0,
+      "frames": 5,
+      "mode": 0,
+      "delay": 0,
+      "raw": "020000006c003f000000010001000000000000c8000500000000000000000000"
+     },
+     {
+      "id": 1,
+      "type": 0,
+      "typeName": "item",
+      "flags": 1,
+      "x": 225,
+      "y": 76,
+      "sprite": 6,
+      "spriteB": 6,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "00000100e1004c00000006000600000000000001000100000000000000000000"
+     },
+     {
+      "id": 203,
+      "type": 1,
+      "typeName": "switch",
+      "flags": 0,
+      "x": 182,
+      "y": 68,
+      "sprite": 7,
+      "spriteB": 7,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "01000000b60044000000070007000000000000cb000100000000000000000000"
+     },
+     {
+      "id": 100,
+      "type": 4,
+      "typeName": "door",
+      "flags": 0,
+      "x": 256,
+      "y": 27,
+      "sprite": 8,
+      "spriteB": 8,
+      "frame": 0,
+      "frames": 2,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0400000000011b00000008000800000000000064000200000000000000000000"
+     }
+    ]
+   },
+   {
+    "tilemapAt": 49703,
+    "objects": []
+   },
+   {
+    "tilemapAt": 51564,
+    "objects": []
+   }
+  ],
+  "actors": [],
+  "palette": "000000fcfcfcecd0b4e0c4a8d8b89cccac90c0a484b89878ac8c6ca484649878588c6c548464507c5c4c705448684c4460484058443c504438483c3440383038342c343028fc00fca88458a07c509c784c987048906c448c684084603c805c387c5434745030704c2c6c4828644028603c245c382054341c50301c482c18442814402010382010341c0c30180cfc00fce0fcfcc8f4fcb4ecfc9ce0fc88d0fca07c00946c00885c007c5000704000643800582c00502400401c00301400fc00fca48c709880688c746080685478604c6c5444604c405440384c3830ccc400b4ac009c9c008484006868004c4c00383400f4f4f4ececece4e4e4dcdcdcd4d4d4d0d0d0c8c8c8c0c0c0b8b8b8b0b0b0a8a8a8a4a4a49c9c9c9494949090908888888080807878787474746c6c6c6464645c5c5c5858585050504848484444443c3c3c3434342c2c2c282828fc00fc000000bcccd8acbccc9cb0bc90a4b08098a4748c9868808c5c7480506874445c683c505c304850283c4420303818242c101c20"
+ }
+}

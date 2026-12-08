@@ -1,0 +1,159 @@
+# Werkstatt (room-12)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Herr Strubick, Jörg, Figur#4
+
+## Dinge
+
+[Herr Strubick / Betrachte]
+= Das ist Herr Strubick, der Besitzer der Autowerkstatt.
+- Der Chef, und schraubt trotzdem noch selber.
+- Bei dem lernt man was, sagt Jörg.
+
+[Herr Strubick / Benutze]
+# kein eigener Text
+- Herr Strubick ist der Chef hier. Den benutzt keiner.
+
+[Herr Strubick / Nimm]
+# kein eigener Text
+- Der wird in seiner Werkstatt gebraucht.
+
+[Herr Strubick / Sprich mit]
+# kein eigener Text
+
+[Jörg / Betrachte]
+= Jörg eben.
+- Jörg bei der Arbeit. Steht ihm besser als der Hausarrest.
+- Der hat jetzt eine Lehrstelle. Ich bin erst nächstes Jahr dran.
+
+[Jörg / Benutze]
+# kein eigener Text
+- Jörg arbeitet. Da laß ich die Finger weg.
+
+[Jörg / Nimm]
+# kein eigener Text
+- Den kann ich hier nicht einfach abholen. Der hat jetzt einen Chef.
+
+[Jörg / Sprich mit]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+## Einzeltexte
+
+[Text 1]
+= Ich will hier lieber nicht dauernd stören!
+
+[Text 2]
+= Ich glaub, es macht keinen guten Eindruck, wenn ich hier immer rumhänge!
+
+[Text 3]
+= Ich will Jörg nicht in Schwierigkeiten bringen, indem ich hier immer reinplatze!
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Karsten: Hallo, Jörg!
+ 1 Jörg: Hallo, Karsten!
+ 2 Karsten: Ich dachte, ich kann Mike hier noch treffen.
+ 3 Jörg: Schiet, da hast Du jetzt aber Pech gehabt.
+   + Gerade vor ein paar Minuten ist er gegangen!
+ 4 Karsten: Vielleicht treff ich ihn ja nachher noch im Monopol.
+ 5 Jörg: Bestimmt.
+ 6 Karsten: Und?
+ 7 Jörg: Was "und"?
+ 8 Karsten: Wie ist der Job?
+ 9 Jörg: Strubick is' in Ordnung.
+10 Jörg: Hups, da kommt er!
+11 Figur#4: So, Jörg, dann wollen wir mal richtig loslegen.
+12 Jörg: Herr Strubick, das ist mein Freund, der Karsten.
+13 Karsten: Tag, Herr Strubick.
+14 Figur#4: Tag, Karsten.
+   + Na, wolltest Du mal schauen, ob der Jörg denn noch lebt?
+15 Karsten: Eigentlich such ich den Mike und dachte, der wäre jetzt noch hier.
+16 Figur#4: War er bis gerade eben.
+17 Karsten: Na ja, dann geh ich mal am besten wieder.
+18 Figur#4: Tja, ich muß den Jörg jetzt mal hier ein wenig einführen.
+19 Karsten: Auf Wiedersehen.
+20 Figur#4: Tschüß, Karsten.
+   + Jörg?
+21 Jörg: Ja, Herr Strubick?
+22 Figur#4: Ich zeig dir jetzt mal, was wir mit alten Lackfarben machen.
+   + Die müssen nämlich entsorgt werden, weil die auch zum Sondermüll gehören.
+23 Jörg: Wie das Öl?
+24 Figur#4: Richtig, Jörg.
+   + Wie fast alles, was in so einer Werkstatt anfällt.
+25 Karsten: Ich verzieh mich!
+   # Ende
+
+[Gespräch 4]
+ 0 Karsten: Tag, Herr Strubick! Da bin ich nochmal.
+ 1 Herr Strubick: Der Jörg muß gerade hinten aufräumen.
+   + Ist was passiert?
+ 2 Karsten: Eigentlich wollte ich Sie mal eben was fragen.
+ 3 Herr Strubick: Hmm?
+ 4 Karsten: Sie haben doch sicher auch Sprühfarben und so?
+ 5 Herr Strubick: Ja, habe ich.
+ 6 Karsten: Bei uns in der Schule haben irgendwelche Leute die Wände mit blöden Sprüchen bemalt...
+ 7 Herr Strubick: Das hab ich schon von meinem Sohn gehört.
+ 8 Karsten: Na ja, da ist ein Lehrer von uns, der will die gerne überpinseln...
+ 9 Herr Strubick: Und Du suchst Farbe?
+10 Karsten: Seine ist vertrocknet und ich hab versprochen, mich mal umzusehen.
+11 Herr Strubick: Find ich toll, daß Du dich in den Ferien um sowas kümmerst.
+12 Karsten: Na, ja...
+13 Herr Strubick: Komm doch später mal vorbei, dann sehe ich, was sich da machen läßt.
+14 Karsten: Danke, Herr Strubick!
+15 Herr Strubick: Ist schon gut, Karsten.
+   # Ende
+
+[Gespräch 5]
+ 0 Karsten: Hallo, Jörg!
+ 1 Jörg: Mensch, was machst Du denn hier, Karsten?
+   + Wenn der Strubick sieht, daß ich die ganze Zeit nur mit dir herumquassle...
+ 2 Karsten: Quatsch nicht so 'n Mist. Ich such den Chef selber!
+ 3 Jörg: Du?
+ 4 Karsten: Ja, dein Boß will mir ein paar Farben für unsern Schulhof geben.
+ 5 Jörg: Äh?
+ 6 Karsten: Erzähl ich dir später.
+ 7 Jörg: Der Chef ist gerade nicht da. Kommt aber bald wieder zurück.
+ 8 Karsten: Okay, bis später.
+ 9 Jörg: Machs gut.
+10 Karsten: Machs besser.
+   # Ende
+
+[Gespräch 6]
+0 Karsten: Tag, Herr Strubick! Da bin ich wieder.
+1 Herr Strubick: Hallo, Karsten.
+  + Hier, mach mal die Taschen weit auf - ich habe da was für dich.
+2 Karsten: Soviele Farben?
+  + Vielen Dank, Herr Strubick!
+3 Herr Strubick: Gern geschehen. Und richte deinem Lehrer einen Gruß aus!
+4 Karsten: Das werd ich machen.
+5 Herr Strubick: Tschüß, Karsten.
+6 Karsten: Wiedersehen, Herr Strubick!
+  # Ende
+
+[Gespräch 7]
+ 0 Karsten: Morgen, Jörg!
+   + Ist dein Chef da?
+ 1 Jörg: Nee, ist fortgefahren.
+ 2 Karsten: Dann sag ihm doch, der Herr Becker hätte sich sehr gefreut!
+ 3 Jörg: Eh?
+ 4 Karsten: Na, wegen den Farben.
+ 5 Jörg: Ach so!
+ 6 Karsten: Das wars dann schon.
+ 7 Jörg: Warte mal, Karsten.
+   + Gestern abend hat der Stauf noch seine CD bei mir geholt!
+ 8 Karsten: Und?
+ 9 Jörg: Ich hab so 'n bißchen erzählt, worüber wir uns unterhalten haben.
+10 Karsten: Weiter?
+11 Jörg: Der Stauf hat irgendein ziemlich heftiges Problem!
+   + Der würde sich gerne mal mit dir im Monopol treffen.
+   + Meinte, er ruft heute auch mal bei dir an.
+12 Karsten: Was hat der denn?
+13 Jörg: Keine Ahnung.
+14 Karsten: Meinste, das is 'n Trick?
+15 Jörg: Nee, der war gestern echt ziemlich fertig.
+16 Karsten: Na gut, ich werd mal sehen, was sich da machen läßt.
+17 Jörg: Na, dann machs gut.
+18 Karsten: Machs besser, Jörg.
+   # Ende

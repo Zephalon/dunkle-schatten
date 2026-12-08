@@ -1,0 +1,523 @@
+{
+ "sections": {
+  "walk": 9,
+  "anim": 741,
+  "omp": 9,
+  "dialogs": 1066,
+  "hotspots": 9,
+  "gfx": 61140
+ },
+ "walk": null,
+ "anim": {
+  "entries": [
+   {
+    "object": 200,
+    "link": 537,
+    "at": 20,
+    "sequences": [
+     483,
+     483,
+     483,
+     492
+    ]
+   },
+   {
+    "object": 202,
+    "link": 605,
+    "at": 148,
+    "sequences": [
+     501,
+     501,
+     510,
+     501
+    ]
+   },
+   {
+    "object": 204,
+    "link": 673,
+    "at": 276,
+    "sequences": [
+     519,
+     528,
+     519,
+     519
+    ]
+   }
+  ],
+  "raw": "414e9401140000009400000014010000000000001902c80004000000000000000a140f1300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e4953e301e301e301ec015d02ca0004000000000000000a140f1300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e4953f501f501fe01f501a102cc0004000000000000000a140f1300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e4953070210020702070203bc01060cbc01991e0404050506060007070808090901020404060608080305050707090902000203e301060ce301991d0e040f0510060a07110812000c0113090b080e070f060d0010110112130203ec01111e280d940103f501110f190dbc0103fe0111283c0d940103070211141e0dbc010310021114280d9401031902110a1e0dbc013b020000c800000000000000000000000101ffffffffffff00000101ffffffffffff00000600c900000000002d004000ff02ff02ffff0202ff02000103000103000103007f020000ca00000000000000000000000101ffff00ffffff00000101ffffffff00ff00000600cb000000000096004c00ff04060504ff0604050600010203000102030502c3020000cc00000000000000000000000101ffffffffffff00000101ff01ff00ffff00000600cd0000000000e5005a00ff02050304ff0205ff0200010300010400030100"
+ },
+ "omp": null,
+ "dialogs": [
+  {
+   "segments": [
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "text": "Also Leute."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Ich hab euch was zu sagen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 11
+      },
+      {
+       "text": "Der Karsten hier hat gerade\neine Riesensache gedeichselt."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 110
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Umpfh! *"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 12
+      },
+      {
+       "text": "Diese Brüllaffen hier, die ihre Mäuler\nso weit aufreißen, wollten nämlich einen\nkleinen Beitrag zu dieser Fete leisten!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Mit diesem Glas Buttersäure hier!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Was?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 6,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 11
+      },
+      {
+       "text": "Karsten, gut gemacht!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 7,
+     "unk": 0,
+     "next": [
+      9
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 12
+      },
+      {
+       "text": "Jetzt wirds ernst!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8,
+     "unk": 0,
+     "next": [
+      10
+     ],
+     "stream": [
+      {
+       "text": "Die sollen das Zeug jetzt saufen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 9,
+     "unk": 0,
+     "next": [
+      11
+     ],
+     "stream": [
+      {
+       "text": "No Future für Faschos\nund Randalinskis!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      12
+     ],
+     "stream": [
+      {
+       "text": "Seid ruhig Leute!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      13
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "text": "Nur einen Moment."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      14
+     ],
+     "stream": [
+      {
+       "text": "Dafür hat der Karsten das nicht getan. Und\ndafür habt ihr nicht die ganze Zeit geschuftet."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      15
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "text": "Cool bleiben, Leute."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      16
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "text": "So gehts nicht."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      17
+     ],
+     "stream": [
+      {
+       "text": "Keine Randale, kein Terror."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      18
+     ],
+     "stream": [
+      {
+       "text": "Macht doch nicht denselben\nScheiß wie diese Spinner."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      19
+     ],
+     "stream": [
+      {
+       "text": "Habt ihr doch gar nicht nötig."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      20
+     ],
+     "stream": [
+      {
+       "text": "Und ihr Idioten da unten\nseid jetzt ganz friedlich!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Sonst fliegt ihr nämlich sofort raus!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 20
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hotspots": [],
+ "scene": {
+  "size": [
+   320,
+   128
+  ],
+  "grid": [
+   20,
+   8
+  ],
+  "sprites": 184,
+  "layers": [
+   {
+    "tilemapAt": 59993,
+    "objects": [
+     {
+      "id": 200,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 40,
+      "y": 45,
+      "sprite": 1,
+      "spriteB": 1,
+      "frame": 0,
+      "frames": 2,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0200010028002d000000010001000000000000c8000200000000000000000000"
+     },
+     {
+      "id": 201,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 45,
+      "y": 64,
+      "sprite": 3,
+      "spriteB": 3,
+      "frame": 0,
+      "frames": 4,
+      "mode": 0,
+      "delay": 0,
+      "raw": "020001002d0040000000030003000000000000c9000400000000000000000000"
+     },
+     {
+      "id": 202,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 141,
+      "y": 42,
+      "sprite": 7,
+      "spriteB": 7,
+      "frame": 0,
+      "frames": 2,
+      "mode": 0,
+      "delay": 0,
+      "raw": "020001008d002a000000070007000000000000ca000200000000000000000000"
+     },
+     {
+      "id": 203,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 150,
+      "y": 76,
+      "sprite": 9,
+      "spriteB": 9,
+      "frame": 0,
+      "frames": 7,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0200010096004c000000090009000000000000cb000700000000000000000000"
+     },
+     {
+      "id": 204,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 228,
+      "y": 67,
+      "sprite": 16,
+      "spriteB": 16,
+      "frame": 0,
+      "frames": 2,
+      "mode": 0,
+      "delay": 0,
+      "raw": "02000100e40043000000100010000000000000cc000200000000000000000000"
+     },
+     {
+      "id": 205,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 229,
+      "y": 90,
+      "sprite": 18,
+      "spriteB": 18,
+      "frame": 0,
+      "frames": 6,
+      "mode": 0,
+      "delay": 0,
+      "raw": "02000100e5005a000000120012000000000000cd000600000000000000000000"
+     }
+    ]
+   }
+  ],
+  "actors": [],
+  "palette": "00fc00fcfcfcec9080ec8c7cec887cec847cec8078ec7c78ec7874ec7874ec7474ec7074ec7074ec6c74ec6c78ec78786448345c3c2c5438244830204028183420142c181024140ca88458a07c5098744c906c448c64408460387c5834745030704c2c6844246040205c381c5434184c2c1444281040241038200c341c083018042c1404281000240c002008001c0800c0dce8b4d0e0acc8d4a4bccc9cb4c494acbc88a0b48498ac7c90a474889c6c7c9464748c5c6c8454647c4c5c7448546c1c3840304058ec9080c070609854486c5444604c405440384c3830f8cc74b4ac009c9c008484006868004c4c00303000f4f4f4ececece4e4e4dcdcdcd4d4d4ccccccc8c8c8c0c0c0b8b8b8b0b0b0a8a8a8a0a0a09c9c9c9494948c8c8c8484847c7c7c7474747070706868686060605858585050504848484040403c3c3c3434342c2c2c2424241c1c1c141414101010ecdcd8dcccc8d0bcb8c0aca8b4a098a8908c98847c8c78707c6860705c5464504854443c483830382c282c201c201814"
+ }
+}

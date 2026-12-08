@@ -1,0 +1,13 @@
+# Stammtisch (room-21)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Figur#2, Figur#3, Figur#4
+
+## Gespräche
+
+[Gespräch 0]
+0 Figur#2: Alles Schmarotzer, die Ausländer.
+1 Figur#3: Die nehmen uns die Arbeit weg.
+2 Figur#4: Recht hast Du Karl, die Wohnungen auch.
+3 Figur#2: Die stellen unseren Frauen nach.
+  # Ende

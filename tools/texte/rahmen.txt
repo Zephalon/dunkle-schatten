@@ -1,0 +1,338 @@
+# Rahmen (Spiel+): Texte außerhalb des Spielbilds
+# Epilog "Was wurde aus ...?" und das Notizbuch mit seinen Hinweisen.
+# Anleitung: tools/texte/README.md, Abschnitt "Rahmen"
+
+## Epilog
+# Ein Jahr später, Sommer 1995. Je Tafel zuerst die Fassung ohne Bedingung, darunter die
+# gefärbten. Es gilt die erste Fassung der Datei, deren Bedingung zutrifft, sonst die ohne.
+
+[Epilog Sefa]
+- Sefa spielt weiter Libero beim FC.
+- Das Haus in der Bogenstraße ist seit dem Frühjahr wieder bewohnt. Im Flur riecht es noch nach Farbe.
+- Der Prozeß gegen die Täter läuft noch.
+- Den Anhänger hat er nie zurückverlangt.
+
+[Epilog Sefa / wenn Sefa wurde nach dem Bleiben gefragt]
+- Sefa spielt weiter Libero beim FC.
+- Sein Vater wollte das Haus verkaufen. Sefa hat ihm vorgerechnet, was die Reparatur kostet, und Wasser und Heizung selbst gemacht.
+- Die Familie ist geblieben. Im Flur riecht es noch nach Farbe.
+- Der Prozeß gegen die Täter läuft noch.
+
+[Epilog Frank]
+- Frank hat im Herbst eine Lehre angefangen. Mittags ißt er allein.
+- Die alten Kumpels stehen manchmal vor dem Betrieb und warten.
+- Bis jetzt ist er jedesmal hinten rausgegangen.
+
+[Epilog Frank / wenn Frank wurde nach seiner Mutter gefragt]
+- Frank hat im Herbst eine Lehre angefangen.
+- Seiner Mutter hat er es an einem Sonntag gesagt, zwischen zwei Schichten. Sie hat lange geschwiegen und ihm dann ein Brot geschmiert.
+- Die alten Kumpels stehen manchmal vor dem Betrieb und warten.
+- Bis jetzt ist er jedesmal hinten rausgegangen.
+
+[Epilog Ralf]
+- Ralf hat die Umschulung abgeschlossen und zeichnet Schaltpläne für einen Betrieb zwei Städte weiter.
+- Im Jugendzentrum repariert er, was kaputtgeht.
+- Motorrad fährt er nicht mehr. Das Poster hängt noch.
+
+[Epilog Ralf / wenn Ralfs Gruppe ist eingeladen]
+- Ralf hat die Umschulung abgeschlossen und zeichnet Schaltpläne für einen Betrieb zwei Städte weiter.
+- Seine Gruppe trifft sich jeden zweiten Donnerstag im Jugendzentrum.
+- Die Rampe von Klaus hält immer noch und wackelt immer noch.
+
+[Epilog Tom]
+- Tom hat die Lehre angefangen, die seine Eltern wollten. Herr Becker sagt, das Abitur läuft ihm nicht weg.
+- Abends sieht man ihn mit dem Hund am Waldrand.
+
+[Epilog Tom / wenn Tom ist angerufen]
+- Tom geht seit dem Herbst aufs Gymnasium.
+- Herr Becker hat zweimal mit den Eltern gesprochen. Beim zweiten Mal kam der Vater mit.
+- In Mathe steht Tom auf vier. Er sagt, das reicht fürs erste.
+
+[Epilog Jörg und Hakan]
+- Jörg hat das erste Lehrjahr bei Strubick hinter sich. Die Sicherungen halten länger als früher, sagt Biggi.
+- Am Laden von Herrn Hajem geht er schnell vorbei.
+- Hakan spielt in der Jugend vom FC. Mit Jörg hat er nie wieder gesprochen.
+
+[Epilog Jörg und Hakan / wenn Jörg war bei Hakan]
+- Jörg hat das erste Lehrjahr bei Strubick hinter sich. Die Sicherungen halten länger als früher, sagt Biggi.
+- Hakan kommt nach der Schule manchmal in die Werkstatt und schaut zu. Jörg hat ihm gezeigt, wie man einen Reifen wechselt.
+- "Özür dilerim" spricht Jörg inzwischen richtig aus.
+
+[Epilog Herr Hajem]
+- Herr Hajem führt den Laden weiter. Die großen Nägel hat er jetzt immer da. Es fragt nur keiner mehr danach.
+- Seine Söhne waren bei der Einweihung und kommen seitdem.
+
+[Epilog Herr Hajem / wenn Frank wurde gefragt und Herr Hajem hat erzählt]
+- Herr Hajem führt den Laden weiter. Die großen Nägel hat er jetzt immer da.
+- Im Sommer war er drei Wochen bei Trabzon. Dann hat er den Laden wieder aufgeschlossen und gesagt: nächstes Jahr.
+- Im Herbst stand Frank Stauf im Laden, legte zwanzig Mark auf die Theke und ging, bevor Herr Hajem etwas sagen konnte.
+- Der Schein liegt noch in der Kasse, ganz unten.
+
+[Epilog Herr Hajem / wenn Frank wurde nach Herrn Hajem gefragt]
+- Herr Hajem führt den Laden weiter. Die großen Nägel hat er jetzt immer da.
+- Im Herbst stand Frank Stauf im Laden, legte zwanzig Mark auf die Theke und ging, bevor Herr Hajem etwas sagen konnte.
+- Der Schein liegt noch in der Kasse, ganz unten.
+
+[Epilog Herr Hajem / wenn Herr Hajem hat von sich erzählt]
+- Herr Hajem führt den Laden weiter. Die großen Nägel hat er jetzt immer da.
+- Im Sommer war er drei Wochen bei Trabzon. Dann hat er den Laden wieder aufgeschlossen und gesagt: nächstes Jahr.
+- Seine Söhne waren bei der Einweihung und kommen seitdem.
+
+[Epilog Die Eltern]
+- Die Mutter ist geblieben. Einmal im Monat fährt sie zu Tante Ellen, angekündigt.
+- Der Vater schaut weiter sein Quiz. Am Stammtisch sitzt er noch, redet aber weniger.
+
+[Epilog Die Eltern / wenn Karsten hat die Ohrfeige verziehen]
+- Die Mutter ist geblieben. Einmal im Monat fährt sie zu Tante Ellen, angekündigt.
+- Der Vater sitzt noch am Stammtisch, redet aber weniger.
+- Samstags wäscht Karsten den Wagen. Der Vater steht daneben und erklärt, wie es richtig geht.
+
+[Epilog Die Eltern / wenn Karsten hat die Ohrfeige nicht verziehen]
+- Die Mutter ist geblieben. Einmal im Monat fährt sie zu Tante Ellen, angekündigt.
+- Die Ohrfeige steht noch zwischen Vater und Sohn. Der Vater weiß das.
+- Zum Geburtstag hat er Karsten Kopfhörer geschenkt, gute, und nichts dazu gesagt.
+
+[Epilog Karsten]
+- Karsten fängt im August seine Lehre in der neuen Fabrik an.
+- Im Jugendzentrum heißt er immer noch "Außendienst-Besorger".
+- Die Broschüre liegt in der Schublade, da, wo die Lampe war.
+- Mit Anette hat er bis heute nicht gesprochen.
+
+## Aufgaben
+# In der Reihenfolge des Spiels, ein Schritt des Wegs je Aufgabe. "-" ist Karstens Notiz: was
+# zuletzt war und was er vorhat. "?" ist der eine Hinweis: was zu tun ist, neutral gesagt.
+# Beide sagen nur, was Karsten an dieser Stelle schon weiß; was der Schritt bringt, steht erst
+# in der Notiz der nächsten Aufgabe.
+# Wann eine Aufgabe erledigt ist, steht unter ihrem Namen in src/engine/plus/tasks.ts.
+
+[Aufgabe klaus / Tag 1]
+- Erster Ferientag, und ich hab verpennt. Die anderen bauen längst am Jugendzentrum.
+? Auf der Stadtkarte zum Jugendzentrum gehen.
+
+[Aufgabe werkzeug / Tag 1]
+- Klaus fehlt Werkzeug. Ich hab doch irgendwo einen eigenen Kasten.
+? Nach Hause gehen, von der Küche die Treppe hoch ins Zimmer, und den Werkzeugkasten nehmen.
+
+[Aufgabe werkzeug-bringen / Tag 1]
+- Mein Werkzeugkasten! Den können sie im Zentrum gut brauchen.
+? Auf der Karte zum Jugendzentrum gehen.
+
+[Aufgabe naegel-suchen / Tag 1]
+- Ohne Nägel kommen sie morgen nicht weiter, und ich hab versprochen, welche zu besorgen. Bloß wo?
+? Am Kiosk mit Karl sprechen. Der kennt sich in der Gegend aus.
+
+[Aufgabe naegel-bestellen / Tag 1]
+- Karl tippt auf Herrn Hajem. In dem Laden kauf ich ja ab und zu ein.
+? Auf der Karte zum Laden gehen und mit Herrn Hajem sprechen.
+
+[Aufgabe geld-klaus / Tag 1]
+- Die Nägel sind bestellt. Zwölf Mark, und ich bin pleite. Das sollte Klaus wissen.
+? Auf der Karte zum Jugendzentrum gehen.
+
+[Aufgabe geld-vater / Tag 1]
+- Klaus meint, ich soll meine Eltern fragen. Vati sitzt abends vorm Fernseher.
+? Nach Hause gehen und im Wohnzimmer mit dem Vater sprechen.
+
+[Aufgabe joerg / Tag 2]
+- Keiner zu Hause, nur ein Zettel. Also auch kein Geld. Mal sehen, was Jörg treibt.
+? Auf der Karte zur Straße gehen und bei Jörg klingeln.
+
+[Aufgabe schluessel-suchen / Tag 2]
+- Ein Mann im Rollstuhl sucht seinen Schlüsselbund. Er war heute einkaufen und hat eine Zeitung geholt.
+? Am Kiosk Karl nach dem Schlüsselbund fragen.
+
+[Aufgabe schluessel-bringen / Tag 2]
+- Der Schlüsselbund lag vorm Kiosk. Der Mann sucht bestimmt noch.
+? Auf der Karte zurück zur Straße gehen.
+
+[Aufgabe geld-mutter / Tag 2]
+- Das Geld für die Nägel fehlt immer noch. Ob Mutti inzwischen vom Einkaufen zurück ist?
+? Nach Hause gehen und in der Küche mit der Mutter sprechen.
+
+[Aufgabe naegel-holen / Tag 2]
+- Mutti hat mir was vorgestreckt. Ab zu Herrn Hajem, die Nägel holen.
+? Auf der Karte zum Laden gehen. Wenn Herr Hajem etwas fragt, ehrlich antworten.
+
+[Aufgabe naegel-bringen / Tag 2]
+- Die Nägel hab ich. Im Zentrum warten sie schon drauf.
+? Auf der Karte zum Jugendzentrum gehen.
+
+[Aufgabe ralf / Tag 2]
+- Jetzt fehlt ein Bohrer. Der Mann mit dem Schlüsselbund hat gesagt, ich kann mich an ihn wenden.
+? Auf der Karte zu Ralf gehen und mit ihm sprechen.
+
+[Aufgabe bohrer / Tag 2]
+- Ralf hat seine Bohrmaschine verliehen, an einen Sefa Erer. Bogenstraße 14.
+? Auf der Karte zur Bogenstraße gehen und dort klingeln.
+
+[Aufgabe bohrer-bringen / Tag 2]
+- Sefa hat mir die Bohrmaschine mitgegeben. Ab damit ins Zentrum.
+? Auf der Karte zum Jugendzentrum gehen.
+
+[Aufgabe abend-mutter / Tag 2]
+- Im Zentrum ist für heute Schluß. Ab nach Hause.
+? Nach Hause in die Küche gehen.
+
+[Aufgabe abend-vater / Tag 2]
+- Mutti will morgen zu ihrer Schwester fahren, wenn Vati sich nicht entschuldigt. Ich red mit ihm.
+? Ins Wohnzimmer gehen und mit dem Vater sprechen.
+
+[Aufgabe bett-zwei / Tag 2]
+- Das ging daneben. Vati hat mich aufs Zimmer geschickt, und mir reichts auch.
+? Von der Küche die Treppe hoch ins Zimmer gehen.
+
+[Aufgabe joerg-besuch / Tag 3]
+- Dicke Luft zu Hause, ich muß raus. Jörgs Hausarrest müßte vorbei sein.
+? Auf der Karte zur Straße gehen, bei Jörg klingeln und mit ihm sprechen.
+
+[Aufgabe ralf-besuch / Tag 3]
+- Ralf hat gesagt, ich soll ihn mal besuchen. Er will sicher wissen, wie es mit dem Bohrer lief.
+? Auf der Karte zu Ralf gehen und mit ihm sprechen.
+
+[Aufgabe lichtorgel-bringen / Tag 3]
+- Ralf hat uns seine Lichtorgel geschenkt! Die muß Klaus sehen.
+? Auf der Karte zum Jugendzentrum gehen.
+
+[Aufgabe anruf / Tag 3]
+- Im Zentrum brauchen sie mich gerade nicht. Mal sehen, was zu Hause los ist.
+? Nach Hause ins Wohnzimmer gehen.
+
+[Aufgabe tom / Tag 3]
+- Tom hat angerufen. Er hat Trouble mit seinen Alten und wartet im Monopol.
+? Auf der Karte zum Monopol gehen und mit Tom sprechen.
+
+[Aufgabe becker / Tag 3]
+- Tom will weiter zur Schule, seine Eltern sind dagegen. Vielleicht kann der Becker mit ihnen reden.
+? Auf der Karte zur Schule gehen und mit Herrn Becker sprechen.
+
+[Aufgabe brand / Tag 3]
+- Auf der Karte ist was Neues bei der Bogenstraße. Da wohnt doch Sefa.
+? Auf der Karte den neuen Ort ansteuern.
+
+[Aufgabe krankenhaus / Tag 3]
+- Sie haben Sefa ins Krankenhaus gebracht. Ich muß wissen, wie es ihm geht.
+? Auf der Karte zum Krankenhaus gehen und mit der Krankenschwester sprechen.
+
+[Aufgabe bett-drei / Tag 3]
+- Sefa braucht Ruhe, heute darf keiner mehr zu ihm. Für mich ist der Tag gelaufen.
+? Nach Hause gehen und im Zimmer das Bett benutzen.
+
+[Aufgabe geschenk-suesses / Tag 4]
+- Heute besuch ich Sefa. Ich bring ihm was mit, das ihm Freude macht. Was Süßes vielleicht.
+? Auf der Karte zum Laden gehen und mit Herrn Hajem sprechen.
+
+[Aufgabe geschenk-lesen / Tag 4]
+- Im Krankenhaus wird einem die Zeit lang. Sefa braucht noch was zum Lesen.
+? Am Kiosk mit Karl sprechen.
+
+[Aufgabe besuch / Tag 4]
+- Lokum und Fußball-Magazin hab ich. Ab zu Sefa.
+? Auf der Karte zum Krankenhaus gehen und mit Sefa sprechen.
+
+[Aufgabe joerg-lehre / Tag 4]
+- Sefa geht es besser. Jörg weiß noch gar nicht, was passiert ist.
+? Auf der Karte zur Straße gehen, bei Jörg klingeln und mit ihm sprechen.
+
+[Aufgabe monopol / Tag 4]
+- Jörg kennt einen Streetworker, den Mike. Mit dem soll ich mal über Vati reden. Mittags ist er im Monopol.
+? Auf der Karte zum Monopol gehen. Vor Franks Kumpels nicht kneifen.
+
+[Aufgabe werkstatt / Tag 4]
+- Mike ist beim Strubick in der Werkstatt, sagt Anja.
+? Auf der Karte zur Werkstatt gehen.
+
+[Aufgabe becker-farbe / Tag 4]
+- Mike knapp verpaßt. Aber beim Strubick steht Lack herum, und der Becker wollte doch Farbe.
+? Auf der Karte zur Schule gehen und mit Herrn Becker sprechen.
+
+[Aufgabe strubick / Tag 4]
+- Dem Becker ist die Farbe eingetrocknet. Ich hab versprochen, mich umzusehen.
+? Auf der Karte zur Werkstatt gehen. Karsten fragt Herrn Strubick von selbst.
+
+[Aufgabe farbe / Tag 4]
+- Der Strubick will sehen, was sich machen läßt. Ich soll später wiederkommen.
+? Die Werkstatt auf der Karte noch einmal besuchen, und wieder, bis Herr Strubick da ist.
+
+[Aufgabe mauer / Tag 4]
+- Sprühdosen vom Strubick! Jetzt kommen die Sprüche an der Schulmauer weg.
+? An der Schule die Mauer betrachten und dort die Sprühdosen benutzen.
+
+[Aufgabe schulhof / Tag 4]
+- Die Sprüche sind übermalt. Das soll der Becker sehen.
+? An der Mauer den Schulhof betrachten.
+
+[Aufgabe verstaerker / Tag 4]
+- Der Becker hat uns einen Verstärker geschenkt. Der gehört ins Zentrum.
+? Auf der Karte zum Jugendzentrum gehen.
+
+[Aufgabe mike / Tag 4]
+- Jetzt aber endlich zu Mike. Der müßte inzwischen im Monopol sein.
+? Auf der Karte zum Monopol gehen und mit Mike sprechen.
+
+[Aufgabe ruine / Tag 4]
+- Mike kommt gegen sieben. Bis dahin seh ich mir die Ruine am Waldrand an, von der Sefa erzählt hat.
+? Auf der Karte zur Ruine gehen, durch den Eingang hinein und die Kiste nehmen.
+
+[Aufgabe kiste-becker / Tag 4]
+- In der Kiste ist Zeug von denen. Das muß ich dem Becker zeigen.
+? An der Schule Herrn Becker die Holzkiste geben.
+
+[Aufgabe abend-vier / Tag 4]
+- Gleich sieben. Mike wollte zu uns nach Hause kommen.
+? Nach Hause ins Wohnzimmer gehen.
+
+[Aufgabe frank / Tag 5]
+- Frank Stauf hat angerufen. Keine Ahnung, was der von mir will. Wir treffen uns im Monopol.
+? Im Monopol mit Frank sprechen. Er redet erst, wenn Karsten verspricht, ruhig zu bleiben.
+
+[Aufgabe stift / Tag 5]
+- Frank will mir den Weg zum Schuppen aufmalen. Er braucht was zum Schreiben.
+? Im Monopol mit Anja sprechen.
+
+[Aufgabe karte / Tag 5]
+- Anja hat mir einen Kuli geliehen. Papier braucht Frank auch noch.
+? Frank erst den Kugelschreiber geben, dann den Zettel von Mutti.
+
+[Aufgabe wald / Tag 5]
+- Die Buttersäure steht in einem Schuppen im Wald. Franks Karte fängt an der Ruine an.
+? Zur Ruine gehen und in den Wald. Wer dort die Landkarte betrachtet, erfährt die Richtung.
+
+[Aufgabe schuppen / Tag 5]
+- Da ist der Schuppen. An der Tür hängt ein Schloß.
+? Den Schlüssel von Frank mit der Tür benutzen.
+
+[Aufgabe lampe / Tag 5]
+- Im Schuppen ist es stockdunkel. Irgendwo zu Hause hab ich eine Taschenlampe.
+? Zu Hause im Zimmer die Schublade öffnen und betrachten.
+
+[Aufgabe lampe-probieren / Tag 5]
+- Die Lampe hab ich. Zurück in den Schuppen.
+? Im Schuppen die Lampe mit dem Traktor benutzen.
+
+[Aufgabe batterie / Tag 5]
+- Die Blödlampe geht nicht, die Batterien sind alle. Wo krieg ich neue her?
+? Am Kiosk mit Karl sprechen.
+
+[Aufgabe lampe-laden / Tag 5]
+- Batterie hab ich. Die muß nur noch in die Lampe.
+? Die Lampe mit der Batterie benutzen.
+
+[Aufgabe licht / Tag 5]
+- Die Lampe brennt wieder. Zurück in den Schuppen.
+? Im Schuppen die Lampe mit dem Traktor benutzen.
+
+[Aufgabe mutter-spuele / Tag 5]
+- Da steht das Glas. Das faß ich nicht mit bloßen Händen an. Mutti hat Gummihandschuhe.
+? Nach Hause gehen und in der Küche mit der Mutter sprechen.
+
+[Aufgabe handschuhe / Tag 5]
+- Mutti steht nicht mehr an der Spüle. Da liegen ihre Handschuhe.
+? Noch einmal in die Küche gehen und die Spüle betrachten.
+
+[Aufgabe glas / Tag 5]
+- Handschuhe hab ich. Jetzt das Glas aus dem Schuppen holen, bevor es die anderen tun.
+? Im Schuppen die Gummihandschuhe mit dem Glas benutzen.
+
+[Aufgabe fest / Tag 5]
+- Die Buttersäure ist sicher. Jetzt aber zur Einweihung!
+? Auf der Karte zum Jugendzentrum gehen.

@@ -1,0 +1,839 @@
+{
+  "boards": [
+    {
+      "id": "broschuere",
+      "title": "Die Broschüre",
+      "triggers": [
+        "Mal sehen, was in der Broschüre steht...",
+        "Das steht alles in der Broschüre, die ich aus der Schule mitgebracht habe."
+      ],
+      "quote": "Ende 1993 lebten in der Bundesrepublik Deutschland rund 81,3 Millionen Menschen. Darunter 6,8 Millionen Menschen mit einer anderen Nationalität.",
+      "speaker": "Broschüre",
+      "then": "Die Broschüre gibt die damals veröffentlichten amtlichen Zahlen für Ende 1993 wieder. Die Statistik zählte nur nach Staatsangehörigkeit; wer eingebürgert war oder eingewanderte Eltern hatte, kam in ihr nicht eigens vor.",
+      "now": "Ende 2025 lebten in Deutschland rund 83,5 Millionen Menschen, davon rund 12,4 Millionen ohne deutsche Staatsangehörigkeit. Seit 2005 fragt die Statistik auch nach dem „Migrationshintergrund“, inzwischen zudem nach der enger gefassten „Einwanderungsgeschichte“: 2025 hatten sie rund 21,8 Millionen Menschen, gut jeder Vierte. Die laufenden Zahlen veröffentlicht das Statistische Bundesamt.",
+      "source": "Statistisches Bundesamt: Bevölkerungsfortschreibung zum 31.12.1993 und zum 31.12.2025; Mikrozensus 2025 (Erstergebnisse)",
+      "unproven": "",
+      "links": [
+        {
+          "title": "Statistisches Bundesamt: Bevölkerung nach Nationalität (GENESIS 12411-0002)",
+          "url": "https://genesis.destatis.de/datenbank/online/statistic/124*/table/12411-0002"
+        },
+        {
+          "title": "Statistisches Bundesamt: Ausländerstatistik zum 31.12.2025",
+          "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/auslaenderstatistik-stichtag.html"
+        },
+        {
+          "title": "Statistisches Bundesamt: Pressemitteilung vom 13.4.2026 (Mikrozensus)",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/04/PD26_128_125.html"
+        }
+      ],
+      "events": [
+        {
+          "year": 2005,
+          "text": "Die Statistik fragt erstmals auch nach dem „Migrationshintergrund“."
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "brand",
+      "title": "Der Brand in der Bogenstraße",
+      "triggers": [
+        "Die haben erst mit Steinen geworfen und dann noch mit Molotowcocktails."
+      ],
+      "quote": "Die haben erst mit Steinen geworfen und dann noch mit Molotowcocktails.",
+      "speaker": "Brand",
+      "then": "Der Brand im Spiel hat Vorbilder. In Hoyerswerda griffen Rechtsextreme im September 1991 tagelang ein Wohnheim von Vertragsarbeitern und eine Unterkunft für Geflüchtete an, bis die Bewohner aus der Stadt gebracht wurden. In Rostock-Lichtenhagen brannte im August 1992 ein Wohnheim; die Eingeschlossenen retteten sich über das Dach. In Mölln starben am 23. November 1992 drei Menschen bei einem Brandanschlag auf zwei Häuser türkischer Familien, in Solingen in der Nacht zum 29. Mai 1993 fünf Frauen und Mädchen.",
+      "now": "Angriffe auf Unterkünfte von Geflüchteten gibt es weiterhin: Für 2025 zählte das Bundeskriminalamt 210 Straftaten, darunter zehn Brandstiftungen. Die laufenden Zahlen nennt die Bundesregierung in ihren Antworten an den Bundestag. Rechter Terror traf seither auch andere Orte: In Hanau erschoss ein Rassist am 19. Februar 2020 neun Menschen. Dort setzt sich die „Initiative 19. Februar“ für Aufklärung und Gedenken ein; unter „#SayTheirNames“ wird an die Namen der Ermordeten erinnert.",
+      "source": "Bundeszentrale für politische Bildung (Hintergrund aktuell zu Hoyerswerda, Rostock-Lichtenhagen, Mölln, Solingen, Hanau); Bundeskriminalamt nach Mediendienst Integration (2025)",
+      "unproven": "",
+      "links": [
+        {
+          "title": "bpb: Hoyerswerda 1991",
+          "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/340381/1991-rechtsextreme-ausschreitungen-in-hoyerswerda/"
+        },
+        {
+          "title": "bpb: Rostock-Lichtenhagen 1992",
+          "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/254347/vor-30-jahren-die-rassistisch-motivierten-ausschreitungen-von-rostock-lichtenhagen/"
+        },
+        {
+          "title": "bpb: Mölln 1992",
+          "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/515451/vor-30-jahren-rechtsextremer-brandanschlag-in-moelln/"
+        },
+        {
+          "title": "bpb: Solingen 1993",
+          "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/161980/29-mai-1993-brandanschlag-in-solingen/"
+        },
+        {
+          "title": "Mediendienst Integration: Angriffe auf Geflüchtete und Unterkünfte",
+          "url": "https://mediendienst-integration.de/rassismus-und-antisemitismus/rassistische-straftaten/angriffe-auf-fluechtlinge-und-fluechtlingsunterkuenfte/"
+        },
+        {
+          "title": "bpb: Hanau 2020",
+          "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/505333/19-februar-2020-anschlag-in-hanau"
+        }
+      ],
+      "events": [
+        {
+          "year": 1991,
+          "text": "Hoyerswerda: tagelange Angriffe auf ein Wohnheim und eine Unterkunft für Geflüchtete."
+        },
+        {
+          "year": 1992,
+          "text": "Rostock-Lichtenhagen: Ein Wohnheim brennt, die Eingeschlossenen retten sich über das Dach."
+        },
+        {
+          "year": 1992,
+          "text": "Mölln: Drei Menschen sterben bei einem Brandanschlag."
+        },
+        {
+          "year": 1993,
+          "text": "Solingen: Fünf Frauen und Mädchen sterben bei einem Brandanschlag."
+        },
+        {
+          "year": 2020,
+          "text": "Hanau: Ein Rassist erschießt neun Menschen."
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "gesetze",
+      "title": "Was strafbar ist",
+      "triggers": [
+        "NAZI-EMBLEME UND NAZI-GRUSS STRAFBAR.",
+        "VOLKSVERHETZUNG IST STRAFBAR."
+      ],
+      "quote": "Das Herstellen, Einführen und Verbreiten - künftig auch das Ausführen - von Propagandamaterial von Parteien und Vereinigungen, die wegen Verfassungswidrigkeit verboten sind, ist strafbar!",
+      "speaker": "Flugblatt in der Ruine",
+      "then": "Die Flugblätter geben drei Paragrafen des Strafgesetzbuchs wieder: § 86 (Propagandamittel), § 86a (Kennzeichen) und § 130 (Volksverhetzung). Ihr „künftig“ meint das Verbrechensbekämpfungsgesetz vom 28. Oktober 1994, in Kraft seit dem 1. Dezember 1994: Seitdem sind auch Kennzeichen strafbar, die den verbotenen zum Verwechseln ähnlich sehen, und das Leugnen des nationalsozialistischen Völkermords steht ausdrücklich in § 130.",
+      "now": "Die drei Paragrafen gelten weiter. § 130 wurde seither erweitert: 2005 um das Billigen und Verherrlichen der NS-Herrschaft, im Dezember 2022 um das Billigen, Leugnen und grobe Verharmlosen anderer Völkermorde und Kriegsverbrechen.",
+      "source": "Strafgesetzbuch §§ 86, 86a, 130; Verbrechensbekämpfungsgesetz vom 28.10.1994; Wissenschaftliche Dienste des Deutschen Bundestags (WD 7 - 111/22)",
+      "unproven": "",
+      "links": [
+        {
+          "title": "Strafgesetzbuch § 86a",
+          "url": "https://www.gesetze-im-internet.de/stgb/__86a.html"
+        },
+        {
+          "title": "Strafgesetzbuch § 130 mit Fassungen",
+          "url": "https://www.buzer.de/130_StGB.htm"
+        },
+        {
+          "title": "Bundestag, Wissenschaftliche Dienste: WD 7 - 111/22",
+          "url": "https://www.bundestag.de/resource/blob/934836/WD-7-111-22-pdf.pdf"
+        }
+      ],
+      "events": [
+        {
+          "year": 1994,
+          "text": "Das Leugnen des nationalsozialistischen Völkermords steht ausdrücklich im Strafgesetzbuch."
+        },
+        {
+          "year": 2005,
+          "text": "§ 130 erfasst auch das Billigen und Verherrlichen der NS-Herrschaft."
+        },
+        {
+          "year": 2022,
+          "text": "§ 130 erfasst auch andere Völkermorde und Kriegsverbrechen."
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "gewalttaten",
+      "title": "Gewalttaten in Zahlen",
+      "triggers": [
+        "FREMDENFEINDLICH MOTIVIERTE GEWALTTATEN 1993."
+      ],
+      "quote": "1993 wurden 1.609 fremdenfeindlich motivierte Gewalttaten bekannt.",
+      "speaker": "Flugblatt in der Ruine",
+      "then": "Die Zahl des Flugblatts, 1.609 fremdenfeindliche Gewalttaten im Jahr 1993, nannte auch der Bundesinnenminister bei der Vorstellung des Verfassungsschutzberichts.",
+      "now": "Für 2025 zählt der Verfassungsschutzbericht 1.395 rechtsextremistische Gewalttaten, davon 1.046 fremdenfeindliche. Mit 1993 lässt sich das nicht direkt vergleichen: Seit 2001 wird nach dem System „Politisch motivierte Kriminalität“ gezählt. Wie viele Menschen seit 1990 durch rechte Gewalt starben, ist umstritten: Die Bundesregierung erkennt je nach Stand 109 bis 117 Todesopfer an, die Amadeu Antonio Stiftung zählt mindestens 223.",
+      "source": "Bulletin der Bundesregierung, Erklärung des Bundesinnenministers zum Verfassungsschutzbericht 1994; Verfassungsschutzbericht 2025; Amadeu Antonio Stiftung (Stand 2026)",
+      "unproven": "Die staatliche Zahl der Todesopfer schwankt je nach Quelle und Stand zwischen 109 und 117; eine aktuelle amtliche Angabe ist hier nicht belegt.",
+      "links": [
+        {
+          "title": "Bulletin der Bundesregierung: Erklärung zum Verfassungsschutzbericht 1994",
+          "url": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin/zum-verfassungsschutzbericht-1994-erklaerung-von-bundesminister-kanther-801732"
+        },
+        {
+          "title": "Verfassungsschutzbericht 2025",
+          "url": "https://www.verfassungsschutz.de/SharedDocs/publikationen/DE/verfassungsschutzberichte/2026-06-30-verfassungsschutzbericht-2025-start.pdf?__blob=publicationFile&v=3"
+        },
+        {
+          "title": "Amadeu Antonio Stiftung: Todesopfer rechter Gewalt",
+          "url": "https://www.amadeu-antonio-stiftung.de/todesopfer-rechter-gewalt/"
+        }
+      ],
+      "events": [
+        {
+          "year": 2001,
+          "text": "Die Polizei zählt nach dem neuen System „Politisch motivierte Kriminalität“."
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "hajem",
+      "title": "Herr Hajem und die Anwerbung",
+      "triggers": [
+        "War Anfang der 60er Jahre."
+      ],
+      "quote": "War Anfang der 60er Jahre. Ich und meine Frau.",
+      "speaker": "Herr Hajem",
+      "then": "Die Bundesrepublik warb ab 1955 Arbeitskräfte im Ausland an, zuerst in Italien; das Abkommen mit der Türkei ist vom 30. Oktober 1961. Im November 1973 endete die Anwerbung. Viele blieben und holten ihre Familien nach. Sprachkurse waren für die Angeworbenen kaum vorgesehen.",
+      "now": "„Gastarbeiter“ war ein Wort der Alltagssprache, kein amtlicher Begriff. Es unterstellte einen Aufenthalt auf Zeit und ist heute eine historische Bezeichnung. Staatliche Integrationskurse mit Sprachunterricht gibt es seit 2005.",
+      "source": "Bundeszentrale für politische Bildung (Anwerbeabkommen; Lexikon „Gastarbeiter/-innen“); Bundesregierung (Zuwanderungsgesetz 2005)",
+      "unproven": "Dass Sprachkurse für die Angeworbenen kaum vorgesehen waren, ist hier nicht an einer Quelle belegt.",
+      "links": [
+        {
+          "title": "bpb: Erstes Anwerbeabkommen 1955",
+          "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/324552/erstes-anwerbeabkommen-vor-65-jahren/"
+        },
+        {
+          "title": "bpb: Anwerbeabkommen mit der Türkei 1961",
+          "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/342651/das-deutsch-tuerkische-anwerbeabkommen-von-1961/"
+        },
+        {
+          "title": "bpb: Lexikon „Gastarbeiter/-innen“",
+          "url": "https://www.bpb.de/nachschlagen/lexika/270369/gastarbeiter"
+        },
+        {
+          "title": "Bundesregierung: Zuwanderungsland Deutschland",
+          "url": "https://www.bundesregierung.de/breg-de/suche/zuwanderungsland-deutschland-403874"
+        }
+      ],
+      "events": [
+        {
+          "year": 1955,
+          "text": "Die Bundesrepublik beginnt, Arbeitskräfte im Ausland anzuwerben, zuerst in Italien."
+        },
+        {
+          "year": 1961,
+          "text": "Anwerbeabkommen mit der Türkei."
+        },
+        {
+          "year": 1973,
+          "text": "Die Anwerbung endet."
+        },
+        {
+          "year": 2005,
+          "text": "Staatliche Integrationskurse mit Sprachunterricht beginnen."
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "beides",
+      "title": "\"Irgendwie beides\"",
+      "triggers": [
+        "Ich bin irgendwie beides!"
+      ],
+      "quote": "Ich bin irgendwie beides!",
+      "speaker": "Bogenstraße",
+      "then": "1994 galt das Abstammungsprinzip: Wer in Deutschland als Kind ausländischer Eltern zur Welt kam, war nicht Deutscher. Grundlage war das Reichs- und Staatsangehörigkeitsgesetz von 1913.",
+      "now": "Seit dem 1. Januar 2000 werden in Deutschland geborene Kinder ausländischer Eltern unter Bedingungen Deutsche. Zunächst mussten sie sich als Erwachsene für eine Staatsangehörigkeit entscheiden; diese Pflicht wurde 2014 eingeschränkt und entfiel am 27. Juni 2024 ganz. Seitdem sind mehrere Staatsangehörigkeiten allgemein zugelassen, die Einbürgerung ist nach fünf Jahren möglich (Stand Ende 2025).",
+      "source": "Bundeszentrale für politische Bildung (Staatsbürgerschaft und Einbürgerung; Optionspflicht); Bundesministerium des Innern (Staatsangehörigkeitsrecht)",
+      "unproven": "",
+      "links": [
+        {
+          "title": "bpb: Staatsbürgerschaft und Einbürgerung",
+          "url": "https://www.bpb.de/themen/migration-integration/regionalprofile/deutschland/340954/staatsbuergerschaft-und-einbuergerung-in-deutschland/"
+        },
+        {
+          "title": "bpb: Optionspflicht",
+          "url": "https://www.bpb.de/kurz-knapp/lexika/glossar-migration-integration/270617/optionspflicht/"
+        },
+        {
+          "title": "Bundesministerium des Innern: Staatsangehörigkeitsrecht",
+          "url": "https://www.bmi.bund.de/DE/themen/verfassung/staatsangehoerigkeit/staatsangehoerigkeitsrecht/staatsangehoerigkeitsrecht-node.html"
+        }
+      ],
+      "events": [
+        {
+          "year": 1913,
+          "text": "Reichs- und Staatsangehörigkeitsgesetz: Deutscher ist, wer deutsche Eltern hat."
+        },
+        {
+          "year": 2000,
+          "text": "In Deutschland geborene Kinder ausländischer Eltern werden unter Bedingungen Deutsche."
+        },
+        {
+          "year": 2024,
+          "text": "Mehrere Staatsangehörigkeiten sind allgemein zugelassen."
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "ralf",
+      "title": "Ralf und das Wort \"Krüppel\"",
+      "triggers": [
+        "Als es dann doch nicht klappte, war ich für meine Kumpel der Krüppel."
+      ],
+      "quote": "Als es dann doch nicht klappte, war ich für meine Kumpel der Krüppel.",
+      "speaker": "Ralf",
+      "then": "„Krüppel“ war und ist ein Schimpfwort. Die Behindertenbewegung nahm es seit Ende der 1970er Jahre als Provokation selbst in den Mund: Es gab eine „Krüppelzeitung“ und 1981 in Dortmund ein „Krüppeltribunal“. Erst seit dem 15. November 1994 steht im Grundgesetz: „Niemand darf wegen seiner Behinderung benachteiligt werden.“",
+      "now": "2002 folgte das Behindertengleichstellungsgesetz, 2006 das Allgemeine Gleichbehandlungsgesetz. Seit dem 26. März 2009 gilt in Deutschland die UN-Behindertenrechtskonvention. Angriffe wie die auf Ralf zählt die Polizei als Hasskriminalität: 2025 waren es 147 Straftaten gegen Menschen mit Behinderung, darunter elf Gewalttaten. Seit dem 28. Juni 2025 verpflichtet das Barrierefreiheitsstärkungsgesetz erstmals auch private Unternehmen, bestimmte Produkte und Dienstleistungen barrierefrei anzubieten, etwa Automaten, Online-Shops und Online-Banking.",
+      "source": "Bundeszentrale für politische Bildung; Bundesregierung (UN-Behindertenrechtskonvention; Barrierefreiheitsstärkungsgesetz); Bundeskriminalamt, Politisch motivierte Kriminalität 2025",
+      "unproven": "",
+      "links": [
+        {
+          "title": "bpb: Benachteiligungsverbot im Grundgesetz 1994",
+          "url": "https://www.bpb.de/kurz-knapp/taegliche-dosis-politik/556460/vor-dreissig-jahren-verbot-der-benachteiligung-von-menschen-mit-behinderung/"
+        },
+        {
+          "title": "bpb: 50 behindertenbewegte Jahre",
+          "url": "https://www.bpb.de/shop/zeitschriften/apuz/284894/50-behindertenbewegte-jahre-in-deutschland/"
+        },
+        {
+          "title": "Bundesregierung: UN-Behindertenrechtskonvention",
+          "url": "https://www.bundesregierung.de/breg-de/themen/arbeit-und-soziales/un-behindertenrechtskonvention-2261648"
+        },
+        {
+          "title": "Bundeskriminalamt: Politisch motivierte Kriminalität 2025",
+          "url": "https://www.bka.de/SharedDocs/Downloads/DE/UnsereAufgaben/Deliktsbereiche/PMK/2025PMKFallzahlen.pdf?__blob=publicationFile&v=4"
+        },
+        {
+          "title": "Bundesregierung: Barrierefreiheitsstärkungsgesetz",
+          "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/barrierefreiheitsstaerkungsgesetz-2353790"
+        }
+      ],
+      "events": [
+        {
+          "year": 1981,
+          "text": "„Krüppeltribunal“ der Behindertenbewegung in Dortmund."
+        },
+        {
+          "year": 1994,
+          "text": "Grundgesetz: „Niemand darf wegen seiner Behinderung benachteiligt werden.“"
+        },
+        {
+          "year": 2002,
+          "text": "Behindertengleichstellungsgesetz."
+        },
+        {
+          "year": 2006,
+          "text": "Allgemeines Gleichbehandlungsgesetz."
+        },
+        {
+          "year": 2009,
+          "text": "Die UN-Behindertenrechtskonvention gilt in Deutschland."
+        },
+        {
+          "year": 2025,
+          "text": "Das Barrierefreiheitsstärkungsgesetz verpflichtet auch private Unternehmen."
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "streetwork",
+      "title": "Streetwork",
+      "triggers": [
+        "Streetworker ist so was wie 'n Betreuer für Jugendliche.",
+        "Mike, der Streetworker."
+      ],
+      "quote": "Streetworker ist so was wie 'n Betreuer für Jugendliche.",
+      "speaker": "Jörg",
+      "then": "Streetwork ist aufsuchende Sozialarbeit: Die Fachkräfte gehen dorthin, wo sich Jugendliche aufhalten. Die Jugendhilfe war gerade neu geregelt worden (Kinder- und Jugendhilfegesetz, im Westen seit 1991). Von 1992 bis 1996 förderte der Bund mit dem „Aktionsprogramm gegen Aggression und Gewalt“ Jugendprojekte in Ostdeutschland.",
+      "now": "Die damals verbreitete „akzeptierende Jugendarbeit“ mit rechten Jugendlichen ist bis heute umstritten: Kritiker hielten ihr vor, rechte Haltungen zu dulden und andere Jugendliche aus den Clubs zu verdrängen. Der Bund fördert Arbeit gegen Extremismus seit 2015 über das Programm „Demokratie leben!“.",
+      "source": "Bundeszentrale für politische Bildung (Aus Politik und Zeitgeschichte, 2022); Bayerisches Landesjugendamt (25 Jahre SGB VIII); Bundesfamilienministerium (Demokratie leben!)",
+      "unproven": "Die Beschreibung von Streetwork im ersten Satz ist nicht an einer Fachquelle belegt.",
+      "links": [
+        {
+          "title": "bpb: Rechte Gewalt in den 1990er Jahren (2022)",
+          "url": "https://www.bpb.de/shop/zeitschriften/apuz/rechte-gewalt-in-den-1990er-jahren-2022/515775/jung-maennlich-ostdeutsch-gewalttaetig/"
+        },
+        {
+          "title": "Bayerisches Landesjugendamt: 25 Jahre SGB VIII",
+          "url": "https://www.blja.bayern.de/imperia/md/content/blvf/bayerlandesjugendamt/25_jahre_sgb_viii_barrierfrei.pdf"
+        },
+        {
+          "title": "Bundesfamilienministerium: Demokratie leben!",
+          "url": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/alle-meldungen/dritte-foerderperiode-des-bundesprogramms-demokratie-leben-gestartet-254596"
+        }
+      ],
+      "events": [
+        {
+          "year": 1991,
+          "text": "Das Kinder- und Jugendhilfegesetz gilt nun auch im Westen."
+        },
+        {
+          "year": 1992,
+          "text": "Der Bund beginnt das „Aktionsprogramm gegen Aggression und Gewalt“ für Jugendprojekte in Ostdeutschland."
+        },
+        {
+          "year": 2015,
+          "text": "Das Bundesprogramm „Demokratie leben!“ beginnt."
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "fairstaendnis",
+      "title": "FAIRSTÄNDNIS",
+      "triggers": [
+        "Das ist so 'ne Aktion: Für die Menschenwürde und gegen Fremdenhaß."
+      ],
+      "quote": "Das ist so 'ne Aktion: Für die Menschenwürde und gegen Fremdenhaß.",
+      "speaker": "Ralf",
+      "then": "„FAIRSTÄNDNIS – Menschenwürde achten – Gegen Fremdenhaß“ war eine Aufklärungskampagne der Innenminister von Bund und Ländern gegen Extremismus, Gewalt und Fremdenfeindlichkeit, begonnen 1993. Zu ihr gehörten ein Heft für Schüler und Lehrer, Plakate, Fernsehspots und dieses Spiel. In München standen am 6. Dezember 1992 rund 400.000 Menschen in einer Lichterkette. Am 11. und 12. Dezember 1992 trugen die Mannschaften der Fußball-Bundesliga statt ihrer Werbung den Satz „Mein Freund ist Ausländer“; Karsten zitiert ihn mit einem „ein“ zu viel.",
+      "now": "Die Kampagne lief mehrere Jahre; 1996 nannte die Bundesregierung „Dunkle Schatten“ unter ihren Materialien. Das Spiel bekam Fortsetzungen. Die Wörter „Fremdenfeindlichkeit“ und „Ausländerfeindlichkeit“ gelten heute als unscharf: Das „Fremdsein“ sei eine willkürliche Zuschreibung, schreibt die Bundeszentrale für politische Bildung. Seit 2001 erfasst die Polizei solche Taten als Politisch motivierte Kriminalität.",
+      "source": "Deutscher Bundestag, Drucksache 13/6648 (1996); bundesliga.com; FC Bayern München (30 Jahre Lichterkette, 2022); Bundeszentrale für politische Bildung (Glossar „Fremdenfeindlichkeit“; Politisch motivierte Kriminalität, 2026)",
+      "unproven": "Die Fortsetzungen des Spiels und die Fernsehspots der Kampagne sind nur durch Spieleseiten belegt.",
+      "links": [
+        {
+          "title": "Deutscher Bundestag: Drucksache 13/6648",
+          "url": "https://dserver.bundestag.de/btd/13/066/1306648.pdf"
+        },
+        {
+          "title": "bundesliga.com: 1983 bis 1993",
+          "url": "https://www.bundesliga.com/de/bundesliga/news/60-jahre-bundesliga-1983-1993-live-tv-24519"
+        },
+        {
+          "title": "FC Bayern München: 30 Jahre Lichterkette",
+          "url": "https://fcbayern.com/de/news/2022/12/30-jahre-lichterkette-von-muenchen-praesident-hainer-leuchtendes-symbol-fuer-vielfalt"
+        },
+        {
+          "title": "bpb: Fremdenfeindlichkeit",
+          "url": "https://www.bpb.de/themen/rechtsextremismus/dossier-rechtsextremismus/500779/fremdenfeindlichkeit/"
+        },
+        {
+          "title": "bpb: Was ist Politisch motivierte Kriminalität?",
+          "url": "https://www.bpb.de/themen/innere-sicherheit/dossier-innere-sicherheit/576976/was-ist-politisch-motivierte-kriminalitaet/"
+        }
+      ],
+      "events": [
+        {
+          "year": 1992,
+          "text": "München: rund 400.000 Menschen in einer Lichterkette."
+        },
+        {
+          "year": 1992,
+          "text": "Die Bundesliga spielt mit dem Satz „Mein Freund ist Ausländer“ auf den Trikots."
+        },
+        {
+          "year": 1993,
+          "text": "Die Kampagne FAIRSTÄNDNIS beginnt."
+        },
+        {
+          "year": 1996,
+          "text": "Die Bundesregierung nennt „Dunkle Schatten“ unter den Materialien der Kampagne."
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "kopftuch",
+      "title": "Das Kopftuch",
+      "triggers": [
+        "Die Frauen mit ihren Kopftüchern!"
+      ],
+      "quote": "Nee, aber die andere Kultur. Die Frauen mit ihren Kopftüchern!",
+      "speaker": "Karstens Vater",
+      "then": "Für Karstens Vater ist das Kopftuch das Zeichen der „anderen Kultur“. Im Spiel bleibt es ein Satz am Wohnzimmertisch. Neun Jahre später beschäftigte das Kopftuch das Bundesverfassungsgericht: Baden-Württemberg hatte eine Lehrerin nicht in den Schuldienst übernommen, weil sie im Unterricht ein Kopftuch tragen wollte. Am 24. September 2003 entschied das Gericht, dafür fehle im Land eine „hinreichend bestimmte gesetzliche Grundlage“; die Länder könnten sie schaffen.",
+      "now": "Am 27. Januar 2015 entschied das Gericht zu einem Gesetz aus Nordrhein-Westfalen: Ein pauschales Kopftuchverbot für Lehrkräfte an öffentlichen Schulen ist mit der Verfassung nicht vereinbar. Ein Verbot setzt eine hinreichend konkrete Gefahr für den Schulfrieden oder die staatliche Neutralität voraus. Beide Entscheidungen betreffen Lehrerinnen im Staatsdienst, nicht das Kopftuch auf der Straße, von dem Karstens Vater spricht.",
+      "source": "Bundesverfassungsgericht, Urteil vom 24.9.2003 (2 BvR 1436/02) und Beschluss vom 27.1.2015 (1 BvR 471/10, 1 BvR 1181/10)",
+      "unproven": "",
+      "links": [
+        {
+          "title": "Bundesverfassungsgericht: Pressemitteilung Nr. 71/2003",
+          "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2003/bvg03-071.html"
+        },
+        {
+          "title": "Bundesverfassungsgericht: Pressemitteilung Nr. 14/2015",
+          "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2015/bvg15-014.html"
+        }
+      ],
+      "events": [
+        {
+          "year": 2003,
+          "text": "Bundesverfassungsgericht: Für ein Kopftuchverbot für Lehrerinnen fehlt in Baden-Württemberg die gesetzliche Grundlage."
+        },
+        {
+          "year": 2015,
+          "text": "Bundesverfassungsgericht: Ein pauschales Kopftuchverbot für Lehrkräfte ist mit der Verfassung nicht vereinbar."
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "aussteigen",
+      "title": "Aussteigen",
+      "triggers": [
+        "Ich bin seit kurzem nicht mehr mit denen zusammen!"
+      ],
+      "quote": "Ich bin seit kurzem nicht mehr mit denen zusammen!",
+      "speaker": "Frank",
+      "then": "Frank hat sich von seiner Clique gelöst und sagt es Karsten. Programme, die beim Ausstieg aus der rechtsextremen Szene helfen, gab es 1994 noch nicht. Das erste entstand im Jahr 2000: EXIT-Deutschland, gegründet von einem früheren Kriminalpolizisten und einem früheren Neonazi und bis heute von einem privaten Verein getragen.",
+      "now": "Im April 2001 folgte ein Aussteigerprogramm des Bundesamts für Verfassungsschutz; bis Anfang 2018 nahmen rund 1.200 Menschen Kontakt zu ihm auf. Zehn Bundesländer haben eigene Programme aufgelegt (Stand 2021). EXIT-Deutschland hat nach eigenen Angaben bis 2022 mehr als 800 Menschen beim Ausstieg begleitet.",
+      "source": "Bundeszentrale für politische Bildung (Hintergrund aktuell, 16.4.2021); EXIT-Deutschland (eigene Angaben, Stand 2022)",
+      "unproven": "",
+      "links": [
+        {
+          "title": "bpb: Vor 20 Jahren: Erste Aussteigerprogramme für Rechtsextreme",
+          "url": "https://www.bpb.de/politik/hintergrund-aktuell/331534/aussteigerprogramme-fuer-rechtsextreme"
+        },
+        {
+          "title": "EXIT-Deutschland",
+          "url": "https://www.exit-deutschland.de/english/"
+        }
+      ],
+      "events": [
+        {
+          "year": 2000,
+          "text": "EXIT-Deutschland entsteht, das erste Programm für Aussteiger aus der rechtsextremen Szene."
+        },
+        {
+          "year": 2001,
+          "text": "Das Bundesamt für Verfassungsschutz beginnt ein Aussteigerprogramm."
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "ermittlung",
+      "title": "Wo man die Täter sucht",
+      "triggers": [
+        "Die Täter sind wahrscheinlich nicht hier aus der Stadt."
+      ],
+      "quote": "Die Täter sind wahrscheinlich nicht hier aus der Stadt.",
+      "speaker": "Erich",
+      "then": "Erich ermittelt zum Brand in der Bogenstraße und vermutet die Täter auswärts. Wo Ermittler suchen, wurde Jahre später zu einer Frage an den Staat.",
+      "now": "Von September 2000 bis April 2007 ermordete der „Nationalsozialistische Untergrund“ (NSU) zehn Menschen: Enver Şimşek, Abdurrahim Özüdoğru, Süleyman Taşköprü, Habil Kılıç, Mehmet Turgut, İsmail Yaşar, Theodoros Boulgarides, Mehmet Kubaşık, Halit Yozgat und Michèle Kiesewetter. Die ersten neun waren Kleingewerbetreibende mit Migrationsgeschichte, Michèle Kiesewetter war Polizistin. Die Polizei suchte die Täter zunächst vor allem im Umfeld der Opfer und verdächtigte auch deren Familien. Erst am 4. November 2011 wurde die rechtsterroristische Gruppe bekannt, weil sie sich selbst enttarnte. Der Untersuchungsausschuss des Bundestags stellte 2013 schwere Versäumnisse und Fehler der Behörden fest. Im Juli 2018 verurteilte das Oberlandesgericht München die Hauptangeklagte wegen zehnfachen Mordes zu lebenslanger Haft.",
+      "source": "Bundeszentrale für politische Bildung (Hintergrund aktuell, Stand 2026; Dossier NSU-Komplex, 2025; Der NSU-Untersuchungsausschuss, 2013); Deutscher Bundestag (Abschlussbericht, 22.8.2013)",
+      "unproven": "",
+      "links": [
+        {
+          "title": "bpb: 4. November 2011: Selbstenttarnung des NSU",
+          "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/343019/4-november-2011-selbstenttarnung-des-nsu/"
+        },
+        {
+          "title": "bpb: Der Terror des NSU",
+          "url": "https://www.bpb.de/themen/rechtsextremismus/nsu-komplex/559273/der-terror-des-nsu-entstehung-verlauf-reaktionen/"
+        },
+        {
+          "title": "bpb: Der NSU-Untersuchungsausschuss",
+          "url": "https://www.bpb.de/themen/rechtsextremismus/dossier-rechtsextremismus/172857/der-nsu-untersuchungsausschuss/"
+        },
+        {
+          "title": "Deutscher Bundestag: Abschlussbericht des Ausschusses 2013",
+          "url": "https://www.bundestag.de/webarchiv/textarchiv/2013/46400093_kw34_nsubericht-213362"
+        }
+      ],
+      "events": [
+        {
+          "year": 2000,
+          "text": "Der NSU beginnt seine Mordserie; bis 2007 ermordet er zehn Menschen."
+        },
+        {
+          "year": 2011,
+          "text": "Der NSU enttarnt sich selbst."
+        },
+        {
+          "year": 2013,
+          "text": "Untersuchungsausschuss des Bundestags: schwere Versäumnisse und Fehler der Behörden."
+        },
+        {
+          "year": 2018,
+          "text": "Oberlandesgericht München: lebenslange Haft für die Hauptangeklagte."
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "schulaufgaben",
+      "title": "Hilfe bei den Schulaufgaben",
+      "triggers": [
+        "ausländischen Schülern bei den Schulaufgaben geholfen"
+      ],
+      "quote": "Hat erzählt, hier soll jetzt auch ausländischen Schülern bei den Schulaufgaben geholfen werden.",
+      "speaker": "Finale",
+      "then": "Im Haus der Jugendlichen soll es Hilfe bei den Schulaufgaben geben, ausdrücklich auch für ausländische Schüler. Wie sehr Schulerfolg in Deutschland vom Elternhaus abhängt, wurde wenige Jahre später zum Thema: Bei der ersten PISA-Studie im Jahr 2000 lagen Kinder aus sozial schlechter gestellten Familien deutlich hinter ihren Mitschülern. Das Ergebnis ging als „PISA-Schock“ in die Debatte ein.",
+      "now": "Der Befund gilt weiter: Zur PISA-Studie 2022 hielt die Kultusministerkonferenz fest, der Zusammenhang zwischen sozialem Hintergrund und Bildungserfolg sei in Deutschland „nach wie vor stark ausgeprägt“. Seit dem 1. August 2024 fördern Bund und Länder im Startchancen-Programm zehn Jahre lang etwa 4.000 Schulen mit vielen sozial benachteiligten Schülerinnen und Schülern. Seit dem 1. August 2026 haben Erstklässler einen Rechtsanspruch auf Ganztagsförderung; bis zum Schuljahr 2029/30 kommt jedes Jahr eine Klassenstufe hinzu.",
+      "source": "Bundeszentrale für politische Bildung (Hintergrund aktuell, 3.12.2013); Kultusministerkonferenz (5.12.2023); Bundesregierung (Startchancen-Programm, 1.8.2024); Bundesfamilienministerium (30.7.2026)",
+      "unproven": "",
+      "links": [
+        {
+          "title": "bpb: PISA-Studie",
+          "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/174546/pisa-studie-deutsche-schueler-ueber-dem-durchschnitt/"
+        },
+        {
+          "title": "Kultusministerkonferenz: PISA 2022",
+          "url": "https://www.kmk.org/aktuelles/pressearchiv/mitteilung/pisa.html"
+        },
+        {
+          "title": "Bundesregierung: Startchancen-Programm",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/startchancen-programm-2225074"
+        },
+        {
+          "title": "Bundesfamilienministerium: Rechtsanspruch auf Ganztag",
+          "url": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/pressemitteilungen/rechtsanspruch-auf-ganztag-startet-zum-1-august-2026-292232"
+        }
+      ],
+      "events": [
+        {
+          "year": 2000,
+          "text": "Erste PISA-Studie: Kinder aus sozial schlechter gestellten Familien liegen deutlich zurück."
+        },
+        {
+          "year": 2024,
+          "text": "Das Startchancen-Programm für etwa 4.000 Schulen beginnt."
+        },
+        {
+          "year": 2026,
+          "text": "Erstklässler haben einen Rechtsanspruch auf Ganztagsförderung."
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "rechtsrock",
+      "title": "Die CD vom Stauf",
+      "triggers": [
+        "Solange Leute solche Lieder singen, brennen bei uns die Häuser ab!"
+      ],
+      "quote": "Solange Leute solche Lieder singen, brennen bei uns die Häuser ab!",
+      "speaker": "Karsten",
+      "then": "Jörg hat die CD ausgeliehen und findet nur die Musik gut; die Texte hat er nicht gelesen. So kommt die Musik im Spiel an: von Hand zu Hand, über einen Bekannten. Zehn Jahre später wurde daraus eine Kampagne: Im Juli 2004 warnte die Bundeszentrale für politische Bildung, die rechtsextreme Szene wolle vor Schulen rund 250.000 CDs mit rassistischer Musik verteilen, kostenlos, um Jugendliche über die Musik zu ködern.",
+      "now": "Die CD braucht es dafür nicht mehr. Schon 2014 hieß es bei der Bundeszentrale für politische Bildung, im Zeitalter des Internets und ständig verfügbarer digitaler Medien seien Verbote „kaum mehr als hilflose Gesten“; die Lieder standen da längst auch zum Herunterladen im Netz. Dieselbe Quelle hält fest: Nicht jeder Jugendliche, der solche Musik hört, hat deshalb schon eine rechtsextreme Einstellung.",
+      "source": "Bundeszentrale für politische Bildung (Pressemitteilung vom 6.7.2004; Dossier Rechtsextremismus, 13.11.2014)",
+      "unproven": "",
+      "links": [
+        {
+          "title": "bpb: Rechtsextremer Propaganda an Schulen entgegentreten (2004)",
+          "url": "https://www.bpb.de/die-bpb/presse/pressemitteilungen/50803/rechtsextremer-propaganda-an-schulen-entgegentreten/"
+        },
+        {
+          "title": "bpb: Den Blick in den Abgrund wagen (2014)",
+          "url": "https://www.bpb.de/politik/extremismus/rechtsextremismus/185065/den-blick-in-den-abgrund-wagen"
+        }
+      ],
+      "events": [
+        {
+          "year": 2004,
+          "text": "Die rechtsextreme Szene will vor Schulen rund 250.000 CDs mit rassistischer Musik verteilen."
+        }
+      ],
+      "approved": true
+    },
+    {
+      "id": "baseballschlaeger",
+      "title": "Die Baseballschläger",
+      "triggers": [
+        "Nee, die faß ich nicht an."
+      ],
+      "quote": "Nee, die faß ich nicht an.",
+      "speaker": "Karsten",
+      "then": "In der Ruine liegen Baseballschläger, und Karsten weiß, wozu. Das Spiel entstand in den Jahren von Hoyerswerda, Rostock-Lichtenhagen, Mölln und Solingen. Neben den Anschlägen gab es, vor allem im Osten, eine alltägliche rechte Gewalt auf der Straße, getragen von einer rechten Jugendkultur.",
+      "now": "Diese Zeit hat heute einen Namen: „Baseballschlägerjahre“. Im Oktober 2019 teilte der Journalist Christian Bangel auf Twitter einen Text über eine Jugend unter Neonazis. In zehn Tagen kamen etwa 2.700 Antworten, mehr als 400 davon erzählten eigene Erlebnisse mit rechter Gewalt in den 1990er und frühen 2000er Jahren. Bangel nennt die Sammlung unter #baseballschlägerjahre ein Archiv lebensweltlicher Erzählungen.",
+      "source": "Bundeszentrale für politische Bildung (Aus Politik und Zeitgeschichte 49–50/2022: Editorial; Christian Bangel, „#baseballschlägerjahre“)",
+      "unproven": "",
+      "links": [
+        {
+          "title": "bpb: #baseballschlägerjahre (Christian Bangel, 2022)",
+          "url": "https://www.bpb.de/shop/zeitschriften/apuz/rechte-gewalt-in-den-1990er-jahren-2022/515769/baseballschlaegerjahre/"
+        },
+        {
+          "title": "bpb: Rechte Gewalt in den 1990er Jahren, Editorial",
+          "url": "https://www.bpb.de/shop/zeitschriften/apuz/rechte-gewalt-in-den-1990er-jahren-2022/515768/editorial/"
+        }
+      ],
+      "events": [
+        {
+          "year": 2019,
+          "text": "Unter #baseballschlägerjahre erzählen Hunderte von rechter Gewalt in ihrer Jugend."
+        }
+      ],
+      "approved": true
+    }
+  ],
+  "timeline": {
+    "approved": true
+  },
+  "glossary": [
+    {
+      "term": "affengeil",
+      "triggers": [
+        "affengeiles"
+      ],
+      "text": "Jugendsprache der 80er und 90er Jahre für „großartig“; „geil“ allein meint im Spiel dasselbe.",
+      "approved": true
+    },
+    {
+      "term": "dufte",
+      "triggers": [
+        "Dufter Typ"
+      ],
+      "text": "Älteres Umgangswort für „prima“; im Spiel sagt es der Erwachsene Ralf, nicht die Jugendlichen.",
+      "approved": true
+    },
+    {
+      "term": "Kröten, Märker, Ocken, Knete, Kohle",
+      "triggers": [
+        "paar Kröten",
+        "paar Märker",
+        "Zwölf Ocken",
+        "keine Knete",
+        "meine Kohle"
+      ],
+      "text": "Umgangswörter für Geld; bezahlt wird im Spiel mit der D-Mark, die 2002 vom Euro abgelöst wurde.",
+      "approved": true
+    },
+    {
+      "term": "Zoff",
+      "triggers": [
+        "Zoff"
+      ],
+      "text": "Umgangssprachlich für Streit und Ärger.",
+      "approved": true
+    },
+    {
+      "term": "Fete",
+      "triggers": [
+        "Einweihungsfete"
+      ],
+      "text": "Party; im Spiel die Einweihung des Jugendzentrums.",
+      "approved": true
+    },
+    {
+      "term": "Mucke",
+      "triggers": [
+        "geile Mucke"
+      ],
+      "text": "Umgangssprachlich für Musik.",
+      "approved": true
+    },
+    {
+      "term": "abzischen, den Flattermann machen",
+      "triggers": [
+        "abzischen",
+        "den Flattermann"
+      ],
+      "text": "Beides heißt: weggehen, sich davonmachen.",
+      "approved": true
+    },
+    {
+      "term": "Prolo",
+      "triggers": [
+        "Prolo"
+      ],
+      "text": "Abwertende Kurzform von „Prolet“ für jemanden, der als grob und ungebildet gilt; im Spiel der Spitzname von Frank Stauf.",
+      "approved": true
+    },
+    {
+      "term": "Glatzen",
+      "triggers": [
+        "Glatzen"
+      ],
+      "text": "Im Spiel sind rechte Skinheads gemeint; die Skinhead-Szene war und ist nicht durchweg rechts.",
+      "approved": true
+    },
+    {
+      "term": "Faschos",
+      "triggers": [
+        "Faschos"
+      ],
+      "text": "Umgangssprachlich für Faschisten, hier für Neonazis und ihre Mitläufer.",
+      "approved": true
+    },
+    {
+      "term": "Lichterkette",
+      "triggers": [
+        "Lichter- ketten"
+      ],
+      "text": "Demonstration, bei der Menschen mit Kerzen eine Kette bilden; Ende 1992 protestierten so Hunderttausende gegen Fremdenhass, mehr dazu auf der Tafel „FAIRSTÄNDNIS“.",
+      "approved": true
+    },
+    {
+      "term": "Streetworker",
+      "triggers": [
+        "Streetworker"
+      ],
+      "text": "Sozialarbeiter, der Jugendliche dort aufsucht, wo sie sich aufhalten; mehr dazu auf der Tafel „Streetwork“.",
+      "approved": true
+    },
+    {
+      "term": "Lichtorgel",
+      "triggers": [
+        "Lichtorgel"
+      ],
+      "text": "Gerät, das farbige Lampen im Takt der Musik aufleuchten lässt.",
+      "approved": true
+    },
+    {
+      "term": "Lehrstelle",
+      "triggers": [
+        "Lehrstelle"
+      ],
+      "text": "Ausbildungsplatz in einem Betrieb.",
+      "approved": true
+    },
+    {
+      "term": "Ehrenrunde",
+      "triggers": [
+        "Ehrenrunde"
+      ],
+      "text": "Scherzhaft für das Wiederholen einer Schulklasse.",
+      "approved": true
+    },
+    {
+      "term": "Hausarrest",
+      "triggers": [
+        "Hausarrest"
+      ],
+      "text": "Strafe der Eltern: Das Kind darf das Haus eine Zeit lang nicht verlassen.",
+      "approved": true
+    },
+    {
+      "term": "Stammtisch",
+      "triggers": [
+        "Stammtisch"
+      ],
+      "text": "Feste Runde, die sich regelmäßig in derselben Kneipe trifft, und der Tisch, an dem sie sitzt.",
+      "approved": true
+    },
+    {
+      "term": "Buttersäure",
+      "triggers": [
+        "Buttersäure"
+      ],
+      "text": "Flüssigkeit, die durchdringend nach Erbrochenem und ranziger Butter riecht; sie steckt deshalb in Stinkbomben.",
+      "approved": true
+    },
+    {
+      "term": "Lokum",
+      "triggers": [
+        "Lokum"
+      ],
+      "text": "Türkische Süßigkeit aus Zucker und Stärke, in Würfel geschnitten, oft mit Rosenwasser oder Nüssen.",
+      "approved": true
+    },
+    {
+      "term": "Raki",
+      "triggers": [
+        "Raki"
+      ],
+      "text": "Türkischer Anisschnaps.",
+      "approved": true
+    },
+    {
+      "term": "Libero",
+      "triggers": [
+        "Libero"
+      ],
+      "text": "Im Fußball der freie Abwehrspieler hinter der Abwehrreihe, ohne festen Gegenspieler; heute wird kaum noch mit Libero gespielt.",
+      "approved": true
+    },
+    {
+      "term": "Özür dilerim",
+      "triggers": [
+        "Özürdilerim"
+      ],
+      "text": "Türkisch für „Entschuldigung“; das Spiel schreibt es in einem Wort, so wie Jörg es gehört hat.",
+      "approved": true
+    }
+  ]
+}

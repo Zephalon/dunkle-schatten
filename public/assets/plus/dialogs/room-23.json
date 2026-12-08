@@ -1,0 +1,92 @@
+{
+ "blocks": {
+  "5": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      20
+     ],
+     "stream": [
+      {
+       "text": "Macht dir das Amt eigentlich auch Ärger?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      21
+     ],
+     "stream": [
+      {
+       "text": "Mein Chef war letzte\nWoche da. Mit Zollstock."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Notausgang, Brandschutz, Lärm\nnach zehn. Drei Seiten Auflagen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      22
+     ],
+     "stream": [
+      {
+       "text": "Und jetzt?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      19,
+      23
+     ],
+     "stream": [
+      {
+       "text": "Zwei Seiten erfüllen wir.\nÜber die dritte rede ich\nso lange, bis er müde wird."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      16
+     ],
+     "stream": [
+      {
+       "text": "Wenn Du meinst."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "15": [
+     19,
+     23
+    ]
+   }
+  }
+ },
+ "scenes": {}
+}

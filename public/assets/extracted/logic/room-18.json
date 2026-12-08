@@ -1,0 +1,756 @@
+{
+ "sections": {
+  "walk": 594,
+  "anim": 9,
+  "omp": 9,
+  "dialogs": 1491,
+  "hotspots": 1328,
+  "gfx": 48340
+ },
+ "walk": [
+  {
+   "nodes": [
+    {
+     "x": 184,
+     "y": 84,
+     "scale": 240,
+     "layer": 1,
+     "id": 103,
+     "firstEdge": 1
+    },
+    {
+     "x": 260,
+     "y": 103,
+     "scale": 327,
+     "layer": 1,
+     "id": 67,
+     "firstEdge": 3
+    },
+    {
+     "x": 204,
+     "y": 91,
+     "scale": 272,
+     "layer": 1,
+     "id": 200,
+     "firstEdge": 1
+    },
+    {
+     "x": 212,
+     "y": 103,
+     "scale": 327,
+     "layer": 2,
+     "id": -4,
+     "firstEdge": 3
+    },
+    {
+     "x": 147,
+     "y": 105,
+     "scale": 336,
+     "layer": 1,
+     "id": 127,
+     "firstEdge": 5
+    },
+    {
+     "x": 158,
+     "y": 77,
+     "scale": 208,
+     "layer": 0,
+     "id": 2103,
+     "firstEdge": 2
+    },
+    {
+     "x": 125,
+     "y": 95,
+     "scale": 290,
+     "layer": 1,
+     "id": -7,
+     "firstEdge": 11
+    },
+    {
+     "x": 113,
+     "y": 88,
+     "scale": 258,
+     "layer": 1,
+     "id": 68,
+     "firstEdge": 0
+    },
+    {
+     "x": 38,
+     "y": 107,
+     "scale": 345,
+     "layer": 2,
+     "id": -11,
+     "firstEdge": 14
+    },
+    {
+     "x": 95,
+     "y": 88,
+     "scale": 258,
+     "layer": 2,
+     "id": 201,
+     "firstEdge": 0
+    },
+    {
+     "x": 127,
+     "y": 105,
+     "scale": 336,
+     "layer": 2,
+     "id": -1,
+     "firstEdge": 9
+    },
+    {
+     "x": 107,
+     "y": 110,
+     "scale": 359,
+     "layer": 2,
+     "id": -6,
+     "firstEdge": 15
+    },
+    {
+     "x": 44,
+     "y": 99,
+     "scale": 308,
+     "layer": 2,
+     "id": 64,
+     "firstEdge": 13
+    },
+    {
+     "x": 48,
+     "y": 109,
+     "scale": 354,
+     "layer": 2,
+     "id": -10,
+     "firstEdge": 14
+    },
+    {
+     "x": 123,
+     "y": 89,
+     "scale": 262,
+     "layer": 2,
+     "id": 20,
+     "firstEdge": 17
+    }
+   ],
+   "edges": [
+    {
+     "a": 9,
+     "b": 7,
+     "nextA": 0,
+     "nextB": 18,
+     "blocked": 0,
+     "length": 17,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 0,
+     "b": 2,
+     "nextA": 2,
+     "nextB": 5,
+     "blocked": 0,
+     "length": 23,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 0,
+     "b": 5,
+     "nextA": 1,
+     "nextB": 2,
+     "blocked": 0,
+     "length": 33,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 1,
+     "b": 3,
+     "nextA": 3,
+     "nextB": 6,
+     "blocked": 0,
+     "length": 37,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 2,
+     "b": 3,
+     "nextA": 1,
+     "nextB": 3,
+     "blocked": 0,
+     "length": 22,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 4,
+     "b": 2,
+     "nextA": 10,
+     "nextB": 4,
+     "blocked": 0,
+     "length": 54,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 4,
+     "b": 3,
+     "nextA": 5,
+     "nextB": 4,
+     "blocked": 0,
+     "length": 50,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 6,
+     "b": 7,
+     "nextA": 11,
+     "nextB": 0,
+     "blocked": 0,
+     "length": 15,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 11,
+     "b": 7,
+     "nextA": 15,
+     "nextB": 7,
+     "blocked": 0,
+     "length": 39,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 4,
+     "b": 10,
+     "nextA": 6,
+     "nextB": 12,
+     "blocked": 0,
+     "length": 15,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 4,
+     "b": 11,
+     "nextA": 9,
+     "nextB": 8,
+     "blocked": 0,
+     "length": 30,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 6,
+     "b": 10,
+     "nextA": 17,
+     "nextB": 9,
+     "blocked": 0,
+     "length": 17,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 10,
+     "b": 11,
+     "nextA": 11,
+     "nextB": 10,
+     "blocked": 0,
+     "length": 15,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 12,
+     "b": 8,
+     "nextA": 16,
+     "nextB": 14,
+     "blocked": 0,
+     "length": 14,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 13,
+     "b": 8,
+     "nextA": 16,
+     "nextB": 13,
+     "blocked": 0,
+     "length": 4,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 13,
+     "b": 11,
+     "nextA": 14,
+     "nextB": 12,
+     "blocked": 0,
+     "length": 42,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 13,
+     "b": 12,
+     "nextA": 15,
+     "nextB": 13,
+     "blocked": 0,
+     "length": 15,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 14,
+     "b": 6,
+     "nextA": 18,
+     "nextB": 7,
+     "blocked": 0,
+     "length": 11,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 14,
+     "b": 7,
+     "nextA": 17,
+     "nextB": 8,
+     "blocked": 0,
+     "length": 9,
+     "vertical": 0,
+     "layer": 1
+    }
+   ]
+  }
+ ],
+ "anim": null,
+ "omp": null,
+ "dialogs": [
+  null,
+  {
+   "segments": [
+    {
+     "kind": 11,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 5
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "NAZI-EMBLEME UND NAZI-GRUSS STRAFBAR.\n"
+      },
+      {
+       "op": 1,
+       "arg": 0
+      },
+      {
+       "text": "Das Herstellen, Einführen und Verbreiten - künftig auch\ndas Ausführen - von Propagandamaterial von Parteien und\nVereinigungen, die wegen Verfassungswidrigkeit verboten\nsind, ist strafbar! Das Strafmaß: Freiheitsstrafe bis zu\ndrei Jahren. Das gilt ebenfalls für die Verwendung und\nVerbreitung von Kennzeichen verfassungswidriger Organisa-\ntionen wie für das Hakenkreuz oder den Hitlergruß, künftig\nauch für andere Kennzeichen, die diesen sehr stark ähneln."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 11,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 5
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "VOLKSVERHETZUNG IST STRAFBAR.\n"
+      },
+      {
+       "op": 1,
+       "arg": 0
+      },
+      {
+       "text": "Wer zum Haß gegen Teile der Bevölkerung, zum Beispiel gegen\nTürken, aufstachelt oder zu Gewaltmaßnahmen gegen sie auf-\nfordert, dem droht eine Freiheitsstrafe von drei Monaten bis\nzu fünf Jahren. Das gilt auch für den, der die Menschenwürde\nanderer dadurch angreift, daß er Bevölkerungsteile beschimpft,\nverächtlich macht und verleumdet. Auch das öffentliche Billigen,\nLeugnen oder Verharmlosen des nationalsozialistischen Völker-\nmordes, die \"Auschwitzlüge\", ist strafbar."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 11,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 5
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "FREMDENFEINDLICH MOTIVIERTE GEWALTTATEN 1993.\n"
+      },
+      {
+       "op": 1,
+       "arg": 0
+      },
+      {
+       "text": "1993 wurden 1.609 fremdenfeindlich motivierte Gewalttaten\nbekannt: 20 Tötungsdelikte, 3 Sprengstoffanschläge, 284\nBrandanschläge, 36 Landfriedensbrüche, 727 Körperver-\nletzungen, 539 Sachbeschädigungen mit Gewaltanwendung.\nBei den Tätern handelt es sich vorwiegend um männliche\nJugendliche unter 20 Jahren.\n \n(Aus dem Verfassungsschutzbericht 1993.)"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hotspots": [
+  {
+   "id": 103,
+   "flags": 195,
+   "class": 3,
+   "rect": {
+    "x": 165,
+    "y": 30,
+    "w": 35,
+    "h": 55
+   },
+   "name": "Ausgang",
+   "label": "Aus der Ruine",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 20,
+   "flags": 192,
+   "class": 0,
+   "rect": {
+    "x": 121,
+    "y": 72,
+    "w": 30,
+    "h": 18
+   },
+   "name": "Kiste",
+   "label": "Kiste",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Ich sollte sie nehmen."
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Da sind irgendwelche komischen\nBroschüren und Flugblätter drin!"
+     },
+     {
+      "page": true
+     },
+     {
+      "text": "\"Ich bin stolz, ein\nDeutscher zu sein!\""
+     },
+     {
+      "page": true
+     },
+     {
+      "text": "So wie's bei denen aussieht?\nOb die anderen Deutschen auch\nstolz auf diese Typen sind?"
+     },
+     {
+      "page": true
+     },
+     {
+      "text": "Was steht denn da:\n\"Deutschland den Deutschen!\""
+     },
+     {
+      "page": true
+     },
+     {
+      "text": "Klingt ziemlich blöd. Bayern\nden Bayern. Sachsen den Sachsen.\nDisneyland den Mickeymäusen."
+     },
+     {
+      "page": true
+     },
+     {
+      "text": "Und hier: \"Das III. Reich lebt!\""
+     },
+     {
+      "page": true
+     },
+     {
+      "text": "Und Millionen Menschen sind tot."
+     },
+     {
+      "page": true
+     },
+     {
+      "text": "Am besten, ich nehm die Kiste\nmal mit. Muß ich dem Becker zeigen."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 64,
+   "flags": 144,
+   "class": 0,
+   "rect": {
+    "x": 59,
+    "y": 86,
+    "w": 40,
+    "h": 19
+   },
+   "name": "Dosen",
+   "label": "Dosen",
+   "replies": [
+    null,
+    null,
+    [
+     {
+      "text": "Die müssen ja saufen\nwie die Blöden."
+     },
+     {
+      "page": true
+     },
+     {
+      "text": "Anders läßt sich das Chaos\nhier auch nicht ertragen."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Pfui Deibel!"
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 201,
+   "flags": 128,
+   "class": 0,
+   "rect": {
+    "x": 90,
+    "y": 64,
+    "w": 26,
+    "h": 21
+   },
+   "name": "Baseballschläger",
+   "label": "Baseballschläger",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    [
+     {
+      "text": "Nee, die faß ich nicht an."
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 200,
+   "flags": 128,
+   "class": 0,
+   "rect": {
+    "x": 209,
+    "y": 39,
+    "w": 28,
+    "h": 26
+   },
+   "name": "Hakenkreuz",
+   "label": "Hakenkreuz",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    [
+     {
+      "text": "Würd ich am liebsten\nvon der Wand abkratzen."
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 67,
+   "flags": 144,
+   "class": 0,
+   "rect": {
+    "x": 267,
+    "y": 46,
+    "w": 14,
+    "h": 26
+   },
+   "name": "Besen",
+   "label": "Besen",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Die sollen ihren Dreck\nhier selber wegfegen!"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Hui, unsere \"ordentlichen\nDeutschen\" haben 'nen Besen!"
+     },
+     {
+      "page": true
+     },
+     {
+      "text": "Aber nie benutzt!"
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Nee, der ist total dreckig."
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 68,
+   "flags": 128,
+   "class": 0,
+   "rect": {
+    "x": 127,
+    "y": 32,
+    "w": 34,
+    "h": 40
+   },
+   "name": "Loch",
+   "label": "Loch",
+   "replies": [
+    null,
+    null,
+    [
+     {
+      "text": "Mensch, was für ne Bruchbude."
+     },
+     {
+      "page": true
+     },
+     {
+      "text": "Gottseidank kann ich genug sehen.\nDas ist ja das reinste Rattennest."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  }
+ ],
+ "scene": {
+  "size": [
+   320,
+   128
+  ],
+  "grid": [
+   20,
+   8
+  ],
+  "sprites": 196,
+  "layers": [
+   {
+    "tilemapAt": 38019,
+    "objects": [
+     {
+      "id": 20,
+      "type": 0,
+      "typeName": "item",
+      "flags": 1,
+      "x": 121,
+      "y": 72,
+      "sprite": 1,
+      "spriteB": 1,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0000010079004800000001000100000000000014000100000000000000000000"
+     }
+    ]
+   },
+   {
+    "tilemapAt": 43012,
+    "objects": []
+   },
+   {
+    "tilemapAt": 47268,
+    "objects": []
+   }
+  ],
+  "actors": [],
+  "palette": "00fc00fcfcfca8783c9c703494683088642c7c5c24745420684c1c6048185440144c381040300c3828082c2404241c04604440583c385434344c302c442828402420381c1c3418182c1414281010346c4028583c20483418342c102420081414fc08fc1410081c1410fc08fc00000024181430241c3c30284c4038584c44645c54746c647c7870949088acaca8c8c8c8fcfca0f8e06cf4b43cd09438ac7830885c2874441c683c1c5c381c543018482c183c24143420142818101c100c140c08d0b488c4a47cb89874ac8c68a0806094745488684c7c5c4470503c644434583c2c4c302440281c3420182c181020100c8060407454346c502c60442458401c5038184430103c280c34240850687418303ca89458a0884c987c409070348c682c9840447830285824183c1c0c403c3844382c4c403054483860504030342c242c1c1c2414141c08101404080c00040800fc00fcfc00fc9cfcfcfc00fcfc00fcfc00fc58706848645c3c5854304c48284040203c3c1c34341430301028280c2424"
+ }
+}

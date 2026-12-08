@@ -1,0 +1,207 @@
+# Krankenhaus (room-15)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Sefa, Krankenschwester
+
+## Dinge
+
+[Krankenschwester / Betrachte]
+# kein eigener Text
+- Die Schwester. Sieht müde aus. Kein Wunder nach so einer Nacht.
+
+[Krankenschwester / Benutze]
+# kein eigener Text
+- Ich bin Besucher. Kein Patient.
+
+[Krankenschwester / Nimm]
+# kein eigener Text
+- Die wird hier dringender gebraucht.
+
+[Krankenschwester / Sprich mit]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Sefa / Betrachte]
+# kein eigener Text
+- Sefa. Blaß, aber er lebt. Alles andere ist jetzt egal.
+- Eben war er noch beim Training. Und jetzt liegt er hier.
+
+[Sefa / Benutze]
+# kein eigener Text
+- Sefa braucht Ruhe. Und keinen, der an ihm herumfummelt.
+
+[Sefa / Nimm]
+# kein eigener Text
+- Wann er hier raus darf, entscheiden die Ärzte.
+
+[Sefa / Sprich mit]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Karsten: * Flüster! *
+   + Entschuldigung.
+ 1 Krankenschwester: Ja?
+ 2 Karsten: Liegt hier Sefa Erer?
+ 3 Krankenschwester: Ja.
+   + Sind Sie ein Verwandter?
+ 4 Karsten: Nein, ein Freund.
+   + Eigentlich kenn ich ihn erst seit ein paar Tagen.
+   + Wie gehts ihm denn?
+ 5 Krankenschwester: Er hat großes Glück gehabt, Ihr Freund.
+   + Die Feuerwehr hat ihn gerade noch zur rechten Zeit rausgeholt.
+ 6 Karsten: Häh, wieso denn?
+ 7 Krankenschwester: Er hat wohl in der plötzlichen Panik den Weg raus nicht gefunden.
+   + So etwas passiert sehr häufig bei Hausbränden.
+   + Ein paar Minuten später und er wäre mitten im Flur erstickt.
+ 8 Karsten: Und jetzt?
+ 9 Krankenschwester: Er ist noch stillgelegt.
+   + Der braucht jetzt nämlich viel Ruhe!
+   # neue Auswahl
+   ? Haben Sie so was öfter?
+   Krankenschwester: Rauchvergiftungen? Jeden Winter. Öfen, Zigaretten im Bett.
+   + Aber daß einer ein Haus anzündet, weil ihm die Leute darin nicht passen...
+   + Das hatte ich in zwanzig Jahren nicht.
+   Karsten: Und jetzt?
+   Krankenschwester: Jetzt hab ich Nachtschicht. Und schau zweimal öfter nach ihm als nötig.
+   ?> Verstehe.
+10 Karsten: Dann will ich mal nicht weiter stören.
+11 Krankenschwester: Gute Nacht, Herr ... ?
+12 Karsten: Karsten heiß ich.
+13 Krankenschwester: Dann gute Nacht, Karsten.
+   # Ende
+
+[Gespräch 1]
+0 Karsten: * Wisper! *
+  + Hallo?
+1 Krankenschwester: Ja?
+2 Karsten: Ich hab noch was vergessen.
+3 Krankenschwester: Was denn?
+4 Karsten: Gehts ihm wirklich gut?
+5 Krankenschwester: Mach dir keine Sorgen.
+  + Er ist hier gut aufgehoben.
+6 Karsten: Danke.
+7 Krankenschwester: Gute Nacht.
+  # Ende
+
+[Gespräch 2]
+0 Karsten: * Flüster! *
+  + Schwester?
+1 Krankenschwester: Ja, Karsten?
+2 Karsten: Wann kann ich denn den Sefa eigentlich besuchen?
+3 Krankenschwester: Morgen ist er bestimmt einigermaßen auf den Beinen.
+  + Aber es ist jetzt spät und Du solltest auch nach Hause!
+4 Karsten: Gute Nacht.
+5 Krankenschwester: Gute Nacht.
+  # Ende
+
+[Gespräch 3]
+ 0 Karsten: Hallo?
+ 1 Sefa: Karsten?
+   + Hey, das ist aber mal eine angenehme Überraschung!
+ 2 Karsten: Wie gehts?
+ 3 Sefa: Danke, soweit gut.
+   + Finde ich wirklich toll, daß Du mich besuchen kommst!
+ 4 Karsten: Ähm...
+   + Ich hab dir was zum Lesen mitgebracht.
+ 5 Sefa: Oh, das neue Fußballmagazin!
+ 6 Karsten: Und was zum Essen.
+ 7 Sefa: Hey, toll!
+   + Hast Du den extra bei Herrn Hajem gekauft?
+ 8 Karsten: Na ja, ich wußte nicht, was Du denn überhaupt so magst...
+ 9 Sefa: Lokum esse ich sehr gerne.
+   + Prima.
+10 Karsten: Und wie gehts dir so?
+11 Sefa: Ganz gut.
+   + Zwar Kopfweh wie verrückt, aber das geht bald vorbei.
+   + Morgen werd ich entlassen.
+12 Karsten: Und dann?
+13 Sefa: Dann muß ich mal sehen, wie's zu Hause so bei mir aussieht.
+   # neue Auswahl
+   ? Hast Du Angst, zurückzugehen?
+   Sefa: Ehrlich? Ja.
+   + Ich hab den Flur nicht mehr gefunden, Karsten. In meinem eigenen Haus.
+   + Aber wo soll ich sonst hin? Da wohn ich.
+   ? Weiß deine Familie schon Bescheid?
+   Sefa: Noch nicht. Die sind im Urlaub.
+   + Die Nummer von meinem Onkel hab ich im Kopf. Angerufen hab ich noch nicht.
+   Karsten: Wieso nicht?
+   Sefa: Was sag ich denn meinem Vater? Für das Haus hat er dreißig Jahre gebuckelt.
+   ? Bleibt ihr denn in der Bogenstraße?
+   ! sefa-bleibt
+   Sefa: Das entscheidet mein Vater. Dem gehört das Haus.
+   + Aber ich kenn ihn. Der hat es nicht gekauft, um es wieder herzugeben.
+   Karsten: Und Du?
+   Sefa: Ich bin hier geboren. Wo soll ich denn hin?
+   ?> Das wird schon wieder.
+14 Karsten: Schade, daß Du nicht bei der Einweihung dabei sein kannst...
+15 Sefa: Wer sagt das denn?
+   + Meine Familie ist ja zur Zeit sowieso in Urlaub...
+   + Und viel machen kann ich da morgen auch nicht.
+16 Karsten: Dann kommst Du?
+17 Sefa: Aber sicher!
+18 Karsten: Toll!
+   + Da wird sich Ralf ja riesig freuen!
+19 Sefa: Der hat hier schon angerufen.
+   + Ich werde in den nächsten Tagen bei ihm unterkommen.
+20 Karsten: Mhh...
+   + Gefällt dir das Magazin?
+21 Sefa: Da steht was über ausländische Fußballer in Deutschland drin!
+   + Mhh...
+   + Laß mich mal sehen.
+22 Karsten: Was steht da denn?
+23 Sefa: Knapp 200 ausländische Fußballer...
+   + * Blätter! *
+   + Immerhin fast zehn davon aus der Türkei!
+24 Karsten: Stehst Du auch drin?
+25 Sefa: * Grins! *
+   + Nee, so weit bin ich leider noch nicht!
+   + Aber wer weiß...
+26 Karsten: Du schaffst das bestimmt!
+27 Sefa: Ich tu mein Bestes!
+28 Karsten: Sag mal, hat die Polizei schon was über Verdächtige und so gesagt?
+29 Sefa: Bisher wissen die noch ziemlich wenig. Aber...
+   + * Grübel! *
+   + Ich hab da so 'nen Verdacht.
+30 Karsten: Was denn?
+31 Sefa: Am Waldrand gibts eine alte Ruine, wo sich öfters...
+32 Karsten: Das alte Haus?
+33 Sefa: Ja.
+   + Da treffen sich öfters ein paar ziemlich miese Typen.
+34 Karsten: Und?
+35 Sefa: Mit denen haben wir schon ab und zu mal Ärger gehabt.
+36 Karsten: Rechtsradikale?
+37 Sefa: Na ja, teilweise. Es geht schon ziemlich in die Richtung.
+   + Die saufen da im Wald und wenn die dann zu sind...
+   + Na, ja...
+38 Karsten: Was dann?
+39 Sefa: Dann sind die schon mal durch die Gegend gezogen und haben gezofft!
+40 Karsten: Hmm...
+41 Sefa: Ich hab hier was für dich, Karsten.
+42 Karsten: Hey, das ist doch dieser tolle Schlüsselanhänger.
+43 Sefa: Behalt ihn.
+44 Karsten: Hey, danke!
+45 Sefa: Sei mir nicht böse, Karsten.
+   + Aber mein Schädel brummt immer noch ganz fürchterlich.
+46 Karsten: Ist doch klar, Sefa!
+   + Wir sehn uns dann morgen?
+47 Sefa: Auf jeden Fall.
+   + Machs mal gut, Karsten.
+48 Karsten: Machs besser, Sefa.
+   # Ende
+
+## Gegenstände zeigen
+
+[Krankenschwester / Gib Süßigkeiten]
+- Krankenschwester: Das ist sicher für Ihren Freund. Geben Sie es ihm ruhig selbst.
+
+[Krankenschwester / Gib Sportmagazin]
+- Krankenschwester: Lesen darf er. Aufregen soll er sich nicht.
+
+[Sefa / Gib Süßigkeiten]
+- Erst mal Hallo sagen. Dann pack ich aus.
+
+[Sefa / Gib Sportmagazin]
+- Erst mal Hallo sagen. Dann pack ich aus.

@@ -1,0 +1,1496 @@
+{
+ "global": [
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich glaub nicht, daß mir das\njetzt großartig was nützt."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Nice try!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das bringt mich jetzt\nauch nicht weiter."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich glaub, das wird 'n\nziemlich ödes Gespräch."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich glaub, wir machen uns\ngerade total lächerlich, was?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich kann mein Zeugs\nnur anderen Leuten geben!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das funktioniert leider nicht!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Was soll ich denn jetzt damit?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das nutzt nichts."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich glaub nicht, daß\nich das hier nehmen will."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das lassen wir mal lieber."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das will ich nicht."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich glaub nicht, daß\ndas eine gute Idee ist."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ohne Gewalt kommen\nwir garantiert weiter."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Nee, nee - vielleicht kann\nich das nochmal gebrauchen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich bin doch kein Kuppler!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich kann nichts\nBesonderes erkennen."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  null,
+  null,
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Grr! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Diese Programmierer mal wieder!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Wüt! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Haben doch tatsächlich vergessen,\nden vorgesehenen Dialog einzubauen!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Schnauf! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Und ich stehe jetzt da und weiß\nnicht, was ich hier sagen soll!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Na ja, wenns die Programmierer\nvergessen haben, kanns ja auch\nnichts allzu Wichtiges sein..."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Brüll! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "IST ABER TROTZDEM ÄRGERLICH, IHR\nFAULPELZE VON DER PROGRAMMABTEILUNG!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Vielleicht kann jemand anders\ndas Werkzeug gebrauchen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Wozu?"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Es ist doch hell genug!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Du mußt schon genauer sagen,\nwas Du damit anleuchten willst!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich sehe ganz deutlich..."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ein helles Licht, das\nmich gerade blendet."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das blendet doch!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Weißt Du eigentlich,  daß  es  total\nbescheuert aussieht, wenn man mit\nder Lampe in der Tasche rumleuchtet?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das Ding ist für Schrauben da!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Solche Geschenke gibt man\nnicht so einfach weiter."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das Zeug stinkt total nach\nKotze und ich werd das Glas\nauf keinen Fall öffnen, klar?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Vielleicht brauch ich meine\nKohle noch für wichtigere Dinge."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Sieht nicht so aus, als\nob der Schlüssel hier paßt."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich sprüh doch nicht so\neinfach in der Gegend rum."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Meinst Du nicht, daß jemand anders\nsich da mehr drüber freuen würde?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Nee, ich will mir die schöne\nAbendstimmung nicht verderben."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Mein alter Werkzeugkasten."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Genau das, was die Kumpels im\nJugenzentrum brauchen, was?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das ist eine normale Taschenlampe.\nIch kann nichts Besonderes sehen."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das ist eine Taschenlampe\nmit einer neuen Batterie."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das sind ganz normale\nHandschuhe aus Gummi."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ein Schlüsselbund mit einem\nhübschen vergoldeten Anhänger."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das ist der Anhänger, den mir\nSefa im Krankenhaus geschenkt hat."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das ist ein alter Hifi-Verstärker, den\nich von Herrn Becker bekommen habe."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das ist eine normale Bohrmaschine.\nIch kann nichts Besonderes entdecken."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das ist eine normale Batterie.\nIch kann nichts Besonderes sehen."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das ist ein Glas mit Buttersäure,\ndas ich lieber nicht aufmachen werde."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Mein Vorschuß auf das Taschengeld,\nden ich von Mutti bekommen habe."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das sind die Nägel, die ich für\nunser Jugendzentrum besorgt habe."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das ist der bescheuerte Schlüssel,\nder in jedem Computerspiel vorkommt."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das sind ein paar Dosen Sprühfarben.\nIch kann nichts Besonderes entdecken."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Eine alte Lichtorgel, die sich prima\nin unserem Jugendzentrum machen wird."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "\"Hallo Karsten!\""
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "\"Wir sind zum Einkaufen und\nkommen erst später wieder.\""
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "\"Im Kühlschrank ist noch ein\nRest Erbsensuppe von gestern.\""
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "\"Gruß und Kuß, Mutti.\""
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Da hat der Stauf aber ganz\nschön was zusammengekritzelt!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Hoffentlich komme ich damit\neinigermaßen durch den Wald."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das ist das Fußball-Magazin, das\nich beim Kiosk gekauft habe."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Mal sehen, was in\nder Broschüre steht..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Wieviele Ausländer leben in Deutschland?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Als Arbeitskräfte ins Land geholt."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "text": "Ausländer als Arbeitgeber und Arbeitnehmer!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "unk": 0,
+     "next": [
+      9
+     ],
+     "stream": [
+      {
+       "text": "Die Wohnungen der Ausländer in Deutschland."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ich glaube, ich habe jetzt genug gelesen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 11,
+     "unk": 0,
+     "next": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 5
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "WIEVIELE AUSLÄNDER LEBEN IN DEUTSCHLAND?\n"
+      },
+      {
+       "op": 1,
+       "arg": 0
+      },
+      {
+       "text": "Ende 1993 lebten in der Bundesrepublik Deutschland\nrund 81,3 Millionen Menschen. Darunter 6,8 Millionen\nMenschen mit einer anderen Nationalität. Das sind\n8,4 Prozent der Gesamtbevölkerung.\nIn anderen europäischen Ländern beträgt der Anteil\nder Ausländer im Schnitt:\nLuxemburg: 30% ; Belgien 9,1% ; Frankreich 6,3% ;\nNiederlande: 4,6% ; Großbritannien: 4,2%."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 11,
+     "unk": 0,
+     "next": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 5
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "ALS ARBEITSKRÄFTE INS LAND GEHOLT.\n"
+      },
+      {
+       "op": 1,
+       "arg": 0
+      },
+      {
+       "text": "Drei Viertel der bei uns lebenden Ausländer kommen\naus Mittelmeerländern. Sie wurden von uns selbst über\nJahre ins Land geholt - als dringend benötigte Arbeits-\nkräfte in Boomzeiten. Ihre Familien haben sie später\nnachgeholt.\nSie arbeiten vielfach in Berufen, für die Deutsche\nsich nicht interessieren. Zunehmend decken sie auch\nden Bedarf an Facharbeitern in speziellen Branchen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 11,
+     "unk": 0,
+     "next": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 5
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "AUSLÄNDER ALS ARBEITNEHMER UND ARBEITGEBER.\n"
+      },
+      {
+       "op": 1,
+       "arg": 0
+      },
+      {
+       "text": "Jeder vierte Arbeiter in Gießereien ist Ausländer,\njeder achte in der Autoindustrie und am Bau, jeder\ndritte in der Leder- und Wollverarbeitung.\nDurch Leistung und Nachfrage schaffen sie Arbeits-\nplätze. Sie sind ein echtes Plus für die Wirtschaft\nund helfen, den Lebensstandard in Deutschland zu\nhalten. Rund 208.000 Ausländer sind selbständig.\nSie geben 125.000 Menschen Brot und Arbeit."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 11,
+     "unk": 0,
+     "next": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 5
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "DIE WOHNUNGEN DER AUSLÄNDER IN DEUTSCHLAND.\n"
+      },
+      {
+       "op": 1,
+       "arg": 0
+      },
+      {
+       "text": "Ausländer sind bei der Wohnungssuche immer sehr\nbenachteiligt, vor allem mit Kindern. Im allgemeinen\nbeziehen sie Altbauwohnungen, zum Teil ohne eigene\nToilette und ohne Zentralheizung.\nWohnungen, in die Deutsche normalerweise überhaupt\nnicht einziehen möchten."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Eine Kiste mit irgendwelchem\nnazimäßigen Propaganda-Quatsch."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Da wird mir schon vom\nbloßem Hinsehen schlecht!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ein Kugelschreiber eben."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Das ist eine Tüte Lokum, die\nich für Sefa gekauft habe."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "anim": {
+  "entries": [
+   {
+    "object": 65281,
+    "link": 0,
+    "at": 12,
+    "sequences": [
+     160,
+     186,
+     312,
+     343,
+     206,
+     227,
+     267,
+     288,
+     251,
+     259,
+     352,
+     373,
+     382,
+     411
+    ]
+   }
+  ],
+  "raw": "414ea0000c00000000000000000001ff0e000000000000000a140f2300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e4953a000ba0038015701ce00e3000b012001fb000301600175017e019b0103ba000682061e0cba009b0a140b15161817161715180606060203ce000682061e8b0a14051516171806170c000003e3001800060ce3009b283c071e0d1e1e1d0d0d0203fb001800060cfb009b0f140a1c0d1d1e1c1d0d1d1c1e0203030118010dd300030b0118010de8000320011800060c20019b283c071b141b1b1a1414020338011800060c38019b0f140a19141a1b191a141a191b02035701113c641800060c5601990f06151518180606151818060615151802020360011114280d3e010375010518008b141e071e0d1f1f1f0d1e170b0000037e010518010d6601039b01112850060c9b019910202021222223212123232022202122230203a40111141e0d8401"
+ },
+ "issues": []
+}

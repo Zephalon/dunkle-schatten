@@ -1,0 +1,30 @@
+{
+ "03-wohnzimmer": {
+  "3": "Mike"
+ },
+ "13-bogenstrasse": {
+  "2": "Sefa"
+ },
+ "07-jz": {
+  "2": "Klaus",
+  "3": "Heike"
+ },
+ "23-jz-1": {
+  "2": "Klaus",
+  "3": "Heike"
+ },
+ "24-jz-2": {
+  "2": "Klaus",
+  "3": "Heike"
+ },
+ "25-jz-3": {
+  "2": "Klaus",
+  "3": "Heike"
+ },
+ "14-brand": {
+  "2": "Feuerwehrmann"
+ },
+ "16-kiosk": {
+  "3": "Erich"
+ }
+}

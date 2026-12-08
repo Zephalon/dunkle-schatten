@@ -1,0 +1,1371 @@
+{
+ "sections": {
+  "walk": 706,
+  "anim": 1193,
+  "omp": 9,
+  "dialogs": 2584,
+  "hotspots": 519,
+  "gfx": 66948
+ },
+ "walk": [
+  {
+   "nodes": [
+    {
+     "x": 236,
+     "y": 105,
+     "scale": 189,
+     "layer": 0,
+     "id": -1,
+     "firstEdge": 11
+    },
+    {
+     "x": 224,
+     "y": 90,
+     "scale": 125,
+     "layer": 0,
+     "id": -3,
+     "firstEdge": 0
+    },
+    {
+     "x": 266,
+     "y": 90,
+     "scale": 125,
+     "layer": 0,
+     "id": -4,
+     "firstEdge": 1
+    },
+    {
+     "x": 266,
+     "y": 105,
+     "scale": 189,
+     "layer": 0,
+     "id": -5,
+     "firstEdge": 2
+    },
+    {
+     "x": 265,
+     "y": 98,
+     "scale": 159,
+     "layer": 0,
+     "id": 2109,
+     "firstEdge": 4
+    },
+    {
+     "x": 52,
+     "y": 107,
+     "scale": 198,
+     "layer": 2,
+     "id": -8,
+     "firstEdge": 10
+    },
+    {
+     "x": 23,
+     "y": 126,
+     "scale": 280,
+     "layer": 2,
+     "id": 107,
+     "firstEdge": 6
+    },
+    {
+     "x": 66,
+     "y": 90,
+     "scale": 125,
+     "layer": 0,
+     "id": 65,
+     "firstEdge": 7
+    },
+    {
+     "x": 18,
+     "y": 104,
+     "scale": 185,
+     "layer": 0,
+     "id": -11,
+     "firstEdge": 14
+    },
+    {
+     "x": 32,
+     "y": 92,
+     "scale": 133,
+     "layer": 0,
+     "id": -12,
+     "firstEdge": 7
+    },
+    {
+     "x": 23,
+     "y": 96,
+     "scale": 150,
+     "layer": 0,
+     "id": 108,
+     "firstEdge": 8
+    },
+    {
+     "x": 190,
+     "y": 90,
+     "scale": 125,
+     "layer": 0,
+     "id": -14,
+     "firstEdge": 3
+    },
+    {
+     "x": 243,
+     "y": 90,
+     "scale": 125,
+     "layer": 0,
+     "id": 109,
+     "firstEdge": 0
+    },
+    {
+     "x": 226,
+     "y": 112,
+     "scale": 219,
+     "layer": 2,
+     "id": 64,
+     "firstEdge": 10
+    },
+    {
+     "x": 236,
+     "y": 112,
+     "scale": 219,
+     "layer": 2,
+     "id": -17,
+     "firstEdge": 11
+    },
+    {
+     "x": 110,
+     "y": 97,
+     "scale": 155,
+     "layer": 2,
+     "id": 3000,
+     "firstEdge": 15
+    },
+    {
+     "x": 51,
+     "y": 103,
+     "scale": 180,
+     "layer": 2,
+     "id": -2,
+     "firstEdge": 13
+    },
+    {
+     "x": 113,
+     "y": 109,
+     "scale": 206,
+     "layer": 2,
+     "id": -6,
+     "firstEdge": 16
+    },
+    {
+     "x": 99,
+     "y": 109,
+     "scale": 206,
+     "layer": 2,
+     "id": -7,
+     "firstEdge": 16
+    }
+   ],
+   "edges": [
+    {
+     "a": 12,
+     "b": 1,
+     "nextA": 1,
+     "nextB": 3,
+     "blocked": 0,
+     "length": 38,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 12,
+     "b": 2,
+     "nextA": 0,
+     "nextB": 4,
+     "blocked": 0,
+     "length": 47,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 0,
+     "b": 3,
+     "nextA": 11,
+     "nextB": 5,
+     "blocked": 0,
+     "length": 40,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 1,
+     "b": 11,
+     "nextA": 0,
+     "nextB": 3,
+     "blocked": 0,
+     "length": 69,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 2,
+     "b": 4,
+     "nextA": 1,
+     "nextB": 5,
+     "blocked": 0,
+     "length": 29,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 3,
+     "b": 4,
+     "nextA": 2,
+     "nextB": 4,
+     "blocked": 0,
+     "length": 21,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 5,
+     "b": 6,
+     "nextA": 10,
+     "nextB": 6,
+     "blocked": 0,
+     "length": 48,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 7,
+     "b": 9,
+     "nextA": 21,
+     "nextB": 9,
+     "blocked": 0,
+     "length": 68,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 8,
+     "b": 10,
+     "nextA": 14,
+     "nextB": 15,
+     "blocked": 0,
+     "length": 26,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 9,
+     "b": 10,
+     "nextA": 7,
+     "nextB": 8,
+     "blocked": 0,
+     "length": 18,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 13,
+     "b": 5,
+     "nextA": 20,
+     "nextB": 17,
+     "blocked": 0,
+     "length": 216,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 14,
+     "b": 0,
+     "nextA": 12,
+     "nextB": 2,
+     "blocked": 0,
+     "length": 17,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 14,
+     "b": 13,
+     "nextA": 11,
+     "nextB": 10,
+     "blocked": 0,
+     "length": 11,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 16,
+     "b": 5,
+     "nextA": 21,
+     "nextB": 6,
+     "blocked": 0,
+     "length": 11,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 16,
+     "b": 8,
+     "nextA": 13,
+     "nextB": 8,
+     "blocked": 0,
+     "length": 46,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 10,
+     "b": 15,
+     "nextA": 9,
+     "nextB": 19,
+     "blocked": 0,
+     "length": 146,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 18,
+     "b": 17,
+     "nextA": 18,
+     "nextB": 20,
+     "blocked": 0,
+     "length": 17,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 18,
+     "b": 5,
+     "nextA": 16,
+     "nextB": 13,
+     "blocked": 0,
+     "length": 60,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 18,
+     "b": 15,
+     "nextA": 17,
+     "nextB": 15,
+     "blocked": 0,
+     "length": 38,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 17,
+     "b": 15,
+     "nextA": 16,
+     "nextB": 18,
+     "blocked": 0,
+     "length": 36,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 17,
+     "b": 13,
+     "nextA": 19,
+     "nextB": 12,
+     "blocked": 0,
+     "length": 137,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 7,
+     "b": 16,
+     "nextA": 7,
+     "nextB": 14,
+     "blocked": 0,
+     "length": 50,
+     "vertical": 1,
+     "layer": 0
+    }
+   ]
+  }
+ ],
+ "anim": {
+  "entries": [
+   {
+    "object": 200,
+    "link": 0,
+    "at": 32,
+    "sequences": [
+     776,
+     815,
+     824,
+     815
+    ]
+   },
+   {
+    "object": 201,
+    "link": 953,
+    "at": 160,
+    "sequences": [
+     856
+    ]
+   },
+   {
+    "object": 203,
+    "link": 1001,
+    "at": 282,
+    "sequences": [
+     856
+    ]
+   },
+   {
+    "object": 205,
+    "link": 1049,
+    "at": 404,
+    "sequences": [
+     856
+    ]
+   },
+   {
+    "object": 207,
+    "link": 1097,
+    "at": 526,
+    "sequences": [
+     856,
+     856,
+     856,
+     930
+    ]
+   },
+   {
+    "object": 209,
+    "link": 1145,
+    "at": 654,
+    "sequences": [
+     856
+    ]
+   }
+  ],
+  "raw": "414e080320000000a00000001a010000940100000e0200008e020000000000000000c80004000000000000000a140f0800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e495308032f0338032f03b903c90001000000000000000a140f0900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49535803e903cb0001000000000000000a140f0900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e495358031904cd0001000000000000000a140f0900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e495358034904cf0004000000000000000a140f0900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e4953580358035803a2037904d10001000000000000000a140f0900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49535803032f0311283c060c2f03991a000003030101070702020303040407070505030306060707080802033803111e280d0e03035803060c58039b141e1403000701020304030407040605030506050705080203a203060ca2030e036703760385039b1e280a00000101020203030404029b1e280a00000202040401010303029b141e0a000501060207030804099b141e0a000701080209030504060203b903060cb9039b141e0b060105000506010605000102d1030000c90000000000000000000001030405020502050200000100ca0000000000000000000000000000000000000001040000cb0000000000000000000001020502000304030400000100cc0000000000000000000000000000000000000031040000cd0000000000000000000001030401020202020200000100ce0000000000000000000001020001020001020161040000cf0000000000000000000003000301020102010200000100d00000000000000000000000000000000000000091040000d10000000000000000000001000100020202020200000100d200000000000000000000010200010200010201"
+ },
+ "omp": null,
+ "dialogs": [
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "op": 3,
+       "arg": 101
+      },
+      {
+       "text": "Mein Gott, das sieht\nja aus wie im Krieg."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Das ist Krieg!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Von ein paar Verrückten\ngegen den Rest der Welt."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "War das Brandstiftung?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Schlimmer noch!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Die haben erst mit Steinen geworfen\nund dann noch mit Molotowcocktails."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Und keiner hat die abgehalten?\nWas ist denn genau passiert?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Das kann ich nicht sagen."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Wir hatten ja alle Hände voll zu tun, die\nMenschen rauszuholen und das Feuer zu löschen."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Die ganze Straße hätte abbrennen können."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Wohnt da nicht Sefa Erer, der\nLibero unserer Fußballmannschaft?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "text": "Ja."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Den haben wir sofort ins Krankenhaus\ngebracht. Der war bewußtlos."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Hat sicher 'ne Rauchvergiftung und\nVerbrennungen, meint der Notarzt."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Könnte aber auch mehr sein."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      9
+     ],
+     "stream": [
+      {
+       "text": "Und sonst ist niemanden was passiert?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      10
+     ],
+     "stream": [
+      {
+       "text": "Wie durch ein Wunder."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Eine Nachbarin hat alles mitbekommen\nund uns sofort alarmiert: \"112\"."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Deshalb waren wir so schnell da."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      11
+     ],
+     "stream": [
+      {
+       "text": "Aber zu retten war der Schuppen\ndann doch nicht mehr?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      12
+     ],
+     "stream": [
+      {
+       "text": "Vielleicht doch, wenn die\nuns nicht gestört hätten."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Die vielen Schaulustigen -\nwie die Geier."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Und dann die anderen..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      13
+     ],
+     "stream": [
+      {
+       "text": "Welche anderen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      14
+     ],
+     "stream": [
+      {
+       "text": "Da war eine Gruppe, von denen\nder dahinten immer noch dasteht!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Die haben noch richtig\ngebrüllt und geklatscht."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "\"Gebt's denen!\" haben die gerufen;\n\"Heizt denen mal so richtig ein!\"."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Die haben sich von uns\nüberhaupt nicht stören lassen."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "So was sollte man bestrafen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      15
+     ],
+     "stream": [
+      {
+       "text": "Vielleicht hat das sonst\nkein anderer gespannt."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      16
+     ],
+     "stream": [
+      {
+       "text": "Ein paar von denen kannte ich,\nvom Fußball und aus der Kneipe."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Hätte nie gedacht, daß die\nbei so was mitmachen."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Klar, am Sportplatz schreien die auch mit.\nDas ist ja harmlos. Aber das hier..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      17
+     ],
+     "stream": [
+      {
+       "text": "Der Typ da wirkt aber irgendwie kaputt.\nSehen Sie, wie der auf 'n Boden stiert?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      18
+     ],
+     "stream": [
+      {
+       "text": "Sieht so aus, als ob er mit sich selbst\nspricht. Verstehst Du, was er sagt?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      19
+     ],
+     "stream": [
+      {
+       "text": "Nur Bruchstücke."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      20
+     ],
+     "stream": [
+      {
+       "text": "Die sollen alle hier\nverschwinden, diese..."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aber das wollte ich nicht..."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Kein Feuer..."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Keine brennenden Menschen..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      21
+     ],
+     "stream": [
+      {
+       "text": "Vielleicht sollte ich wirklich dafür sorgen,\ndaß zumindest der nicht so einfach davonkommt."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Verdient hätten die alle 'ne fette Strafe!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      22
+     ],
+     "stream": [
+      {
+       "text": "Und ob!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Da war'n doch Menschen drin.\nDas war ja schon fast Mord!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      23
+     ],
+     "stream": [
+      {
+       "text": "Und zur Brandstiftung haben die\nTypen ja auch direkt aufgerufen."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Du hast Recht. Die zeige ich an!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      24
+     ],
+     "stream": [
+      {
+       "text": "Und ich muß weiter."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Das hier ist kein Ort,\nwo man gerne bleibt!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 127
+      },
+      {
+       "text": "Ich bin auch froh, daß\nwir hier gleich fertig sind."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hotspots": [
+  {
+   "id": 109,
+   "flags": 211,
+   "class": 3,
+   "rect": {
+    "x": 240,
+    "y": 0,
+    "w": 80,
+    "h": 110
+   },
+   "name": "Straße",
+   "label": "Zur Stadt",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 108,
+   "flags": 243,
+   "class": 3,
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 110
+   },
+   "name": "Straße",
+   "label": "Zur Stadt",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 107,
+   "flags": 243,
+   "class": 3,
+   "rect": {
+    "x": 0,
+    "y": 110,
+    "w": 320,
+    "h": 18
+   },
+   "name": "Straße",
+   "label": "Zur Stadt",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 64,
+   "flags": 192,
+   "class": 0,
+   "rect": {
+    "x": 210,
+    "y": 40,
+    "w": 25,
+    "h": 30
+   },
+   "name": "Verkehrszeichen",
+   "label": "Verkehrszeichen",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Soll ich dran hochklettern?"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Wenn ich den Führerschein mache,\nmuß  ich die alle auswendig lernen."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Aus dem Boden reißen?"
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 65,
+   "flags": 128,
+   "class": 0,
+   "rect": {
+    "x": 55,
+    "y": 63,
+    "w": 34,
+    "h": 27
+   },
+   "name": "Garage",
+   "label": "Garage",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Ich schnüffle doch nicht in\nandrer Leute Garagen rum!"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Die Garage ist zu."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  }
+ ],
+ "scene": {
+  "size": [
+   320,
+   128
+  ],
+  "grid": [
+   20,
+   8
+  ],
+  "sprites": 243,
+  "layers": [
+   {
+    "tilemapAt": 46713,
+    "objects": [
+     {
+      "id": 200,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 120,
+      "y": 65,
+      "sprite": 1,
+      "spriteB": 1,
+      "frame": 0,
+      "frames": 9,
+      "mode": 0,
+      "delay": 0,
+      "raw": "02000000780041000000010001000000000000c8000900000000000000000000"
+     },
+     {
+      "id": 201,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 71,
+      "y": 67,
+      "sprite": 10,
+      "spriteB": 10,
+      "frame": 0,
+      "frames": 6,
+      "mode": 0,
+      "delay": 0,
+      "raw": "020000004700430000000a000a000000000000c9000600000000000000000000"
+     },
+     {
+      "id": 202,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 71,
+      "y": 77,
+      "sprite": 16,
+      "spriteB": 16,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0200000047004d000000100010000000000000ca000100000000000000000000"
+     },
+     {
+      "id": 203,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 81,
+      "y": 65,
+      "sprite": 17,
+      "spriteB": 17,
+      "frame": 0,
+      "frames": 6,
+      "mode": 0,
+      "delay": 0,
+      "raw": "02000000510041000000110011000000000000cb000600000000000000000000"
+     },
+     {
+      "id": 204,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 81,
+      "y": 75,
+      "sprite": 23,
+      "spriteB": 23,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0200000051004b000000170017000000000000cc000100000000000000000000"
+     },
+     {
+      "id": 207,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 149,
+      "y": 72,
+      "sprite": 24,
+      "spriteB": 24,
+      "frame": 0,
+      "frames": 4,
+      "mode": 0,
+      "delay": 0,
+      "raw": "02000000950048000000180018000000000000cf000400000000000000000000"
+     },
+     {
+      "id": 208,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 149,
+      "y": 82,
+      "sprite": 28,
+      "spriteB": 28,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "020000009500520000001c001c000000000000d0000100000000000000000000"
+     },
+     {
+      "id": 211,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 94,
+      "y": 0,
+      "sprite": 29,
+      "spriteB": 29,
+      "frame": 0,
+      "frames": 6,
+      "mode": 3,
+      "delay": 25,
+      "raw": "020000005e00000000001d001d000000000003d3190600000000000000000000"
+     },
+     {
+      "id": 212,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 149,
+      "y": 0,
+      "sprite": 35,
+      "spriteB": 35,
+      "frame": 0,
+      "frames": 6,
+      "mode": 3,
+      "delay": 20,
+      "raw": "02000000950000000000230023000000000003d4140600000000000000000000"
+     },
+     {
+      "id": 213,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 145,
+      "y": 46,
+      "sprite": 41,
+      "spriteB": 41,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0200000091002e000000290029000000000000d5000100000000000000000000"
+     }
+    ]
+   },
+   {
+    "tilemapAt": 50188,
+    "objects": [
+     {
+      "id": 205,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 195,
+      "y": 77,
+      "sprite": 158,
+      "spriteB": 158,
+      "frame": 0,
+      "frames": 5,
+      "mode": 0,
+      "delay": 0,
+      "raw": "02000000c3004d0000009e009e000000000000cd000500000000000000000000"
+     },
+     {
+      "id": 206,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 195,
+      "y": 87,
+      "sprite": 163,
+      "spriteB": 163,
+      "frame": 0,
+      "frames": 3,
+      "mode": 0,
+      "delay": 0,
+      "raw": "02000000c30057000000a300a3000000000000ce000300000000000000000000"
+     },
+     {
+      "id": 209,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 57,
+      "y": 77,
+      "sprite": 166,
+      "spriteB": 166,
+      "frame": 0,
+      "frames": 3,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0200000039004d000000a600a6000000000000d1000300000000000000000000"
+     },
+     {
+      "id": 210,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 0,
+      "x": 57,
+      "y": 87,
+      "sprite": 169,
+      "spriteB": 169,
+      "frame": 0,
+      "frames": 3,
+      "mode": 0,
+      "delay": 0,
+      "raw": "02000000390057000000a900a9000000000000d2000300000000000000000000"
+     }
+    ]
+   },
+   {
+    "tilemapAt": 65271,
+    "objects": []
+   }
+  ],
+  "actors": [],
+  "palette": "00fc00fcfcfcecd0b4e0c4a8d8b89cccac90c0a484b89878ac8c6ca484649878589070508464487c5c40705438684c305c442c543c2c483428402c243824202c201c2418181c1414b87458b46c50b0684cac6448a85c40a4583ca054389c503498483094442c9040288c3c2480341c783018702c146428105c200c541c084818044014043810002c0c00240c00fc00fce0fcfcd0f4f8c0ecf8b4e0f4a4d0f4a07c00946c00885c007c5000704000643800582c00502400401c00fc00fcfc00fc8800009880688c746080685478604c6c5444604c405440384c3830ccc400fc5800dc3438a000006868004c4c00303000f4f4f4ececece4e4e4dcdcdcd4d4d4ccccccc8c8c8c0c0c0b8b8b8b0b0b0a8a8a8a0a0a09c9c9c9494948c8c8c8484847c7c7c7474747070706868686060605858585050504848484040403c3c3c3434342c2c2c2424241c1c1c141414000000bcccd8acbccc9cb0bc90a4b08098a4748c9868808c5c7480506874445c683c505c304850283c4420303818242c101c20"
+ }
+}

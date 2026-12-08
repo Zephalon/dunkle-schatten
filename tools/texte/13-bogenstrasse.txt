@@ -1,0 +1,213 @@
+# Bogenstraße (room-13)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Sefa, Figur#3
+
+## Dinge
+
+[Klingel / Betrachte]
+= Von den Namen her würde ich sagen, daß hier Ausländer oder so wohnen.
+- Erer. Bogenstraße 14. Hier wohnt Sefa.
+- Ausländer oder so, hab ich gesagt. Dabei spielt Sefa seit Jahren beim FC.
+
+[Klingel / Benutze]
+= Wieso sollte ich hier klingeln?
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Klingel / Nimm]
+# kein eigener Text
+- Eine Klingel ohne Haus nützt mir nichts.
+
+[Klingel / Sprich mit]
+# kein eigener Text
+
+[Verkehrszeichen / Betrachte]
+= Wenn ich den Führerschein mache, muß ich die alle auswendig lernen.
+- Bis dahin dauert's noch. Erst mal kommt die Lehre.
+
+[Verkehrszeichen / Benutze]
+= Soll ich dran hochklettern?
+- Von oben sieht die Bogenstraße auch nicht anders aus.
+
+[Verkehrszeichen / Nimm]
+= Aus dem Boden reißen?
+- Das wär Sachbeschädigung. Und ein Schild im Zimmer brauch ich nicht.
+
+[Verkehrszeichen / Sprich mit]
+# kein eigener Text
+- Ja, ja. Ich bleib ja schon stehen.
+
+[Garage / Betrachte]
+= Die Garage ist zu.
+- Immer noch zu. Garagen sind selten spannend.
+
+[Garage / Benutze]
+= Ich schnüffle doch nicht in andrer Leute Garagen rum!
+- Was da drin steht, geht mich nichts an.
+
+[Garage / Nimm]
+# kein eigener Text
+- Eine Garage. Nehmen. Alles klar.
+
+[Garage / Sprich mit]
+# kein eigener Text
+- Sesam, öffne dich!
+- Nee. Bleibt zu.
+
+## Einzeltexte
+
+[Text 1]
+= Sefa ist doch vorhin zum Training gegangen!
+
+[Text 6]
+= Ich will Sefa doch nicht um diese Zeit aus dem Bett klingeln!
+
+[Text 7]
+= Es ist viel zu spät, um noch bei Sefa herumzuklingeln!
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Figur#3: * Ding-Dong! *
+ 1 Sefa: Ja?
+ 2 Karsten: Tschuldigung, Du bist doch der Sefa Erer?
+ 3 Sefa: Was willst Du denn von mir?
+ 4 Karsten: Was abholen.
+ 5 Sefa: Bist Du der Karsten?
+ 6 Karsten: Ja.
+ 7 Sefa: Freut mich, dich kennenzulernen. Ralf hat mich vorhin angerufen!
+ 8 Karsten: Haben Sie den Bohrer?
+ 9 Sefa: Sag lieber Du zu mir.
+   + Das mit dem Schlüssel war echt sehr nett von dir.
+   + Der Ralf ist es sonst eher gewohnt, dumm angemacht zu werden.
+10 Karsten: Wieso 'n das?
+11 Sefa: Na ja, wegen dem Rollstuhl!
+   + Letztens hat irgendein dummer Penner ihm gesagt, daß man so jemanden klatschen sollte.
+   + Wär ich dabeigewesen, dann hätte der was auf die Fresse gekriegt!
+12 Karsten: Mist auch!
+13 Sefa: Was willste da machen?
+14 Karsten: Sag mal, Sefa, darf ich dich mal was fragen?
+15 Sefa: Aber klar doch.
+16 Karsten: Wo hast Du denn so gut Deutsch gelernt?
+   + Ich hätte dich jetzt echt nie für 'nen Türken gehalten.
+17 Sefa: * Grins! *
+   + Meine Verwandten zu Hause glauben auch manchmal, daß ich eher ein Deutscher bin.
+   + Mein Türkisch is' nämlich nicht so sonderlich berühmt.
+   # Auswahl 18, 19, 20
+18 ? Ich dachte, Du bist ein echter Türke!
+   # weiter bei 21, einmalig
+19 ? Gibts denn da keinen Zoff zu Hause?
+   # weiter bei 26, einmalig
+20 ? Kennst Du zufällig den Herrn Hajem?
+   # weiter bei 31, einmalig
+   ? Und im Verein? Bist Du da der Türke?
+   Sefa: Auf dem Platz bin ich der Libero.
+   + Auswärts ruft schon mal einer was von der Tribüne.
+   + Dann gewinnen wir halt. Das ist die beste Antwort.
+   Karsten: Und wenn ihr verliert?
+   Sefa: * Grins! *
+   + Dann hab ich schlecht gespielt, und der Idiot ist immer noch ein Idiot.
+21 Sefa: Das ist ein bißchen schwierig.
+   + Ich bin 1965 hier in Deutschland geboren und war seitdem immer nur mal auf Kurzurlaub in der Türkei!
+22 Karsten: Dann bist Du Deutscher?
+23 Sefa: Ich bin irgendwie beides!
+   + Ich will auch später mal wieder in meine Heimat zurück, weißt Du?
+   + Aber Deutschland ist irgendwie auch so was wie mein Heimatland.
+24 Karsten: Das ist echt schwer zu verstehen.
+25 Sefa: Ich verstehs manchmal auch nicht.
+   + Aber jetzt weißt Du, weswegen ich besser Deutsch als Türkisch kann.
+   # Auswahl 18, 19, 20
+26 Sefa: Nee, Zoff eigentlich nicht.
+   + Das mit den Familien ist bei uns auch ganz anders als bei euch.
+   + Wenn wir in der Türkei sind, dann laden uns irgendwelche wildfremden Vettern und Onkels zu sich ein...
+27 Karsten: Und die kennst Du gar nicht?
+28 Sefa: Nee, das sind die Brüder von Vater oder auch von Mutter.
+   + Aber ich war letztes Jahr auch für drei Wochen alleine drüben.
+   + Da hab ich zehntausend Leute kennengelernt, war total irre.
+29 Karsten: Und dein Türkisch?
+30 Sefa: Das war halt ein bißchen ein Problem. Aber die wußten ja alle, woher ich gekommen bin!
+   # Auswahl 18, 19, 20
+31 Sefa: Ja, klar.
+   + Da kaufen wir immer Fleisch.
+32 Karsten: Fleisch?
+33 Sefa: Geschächtetes Fleisch.
+34 Karsten: Der Herr Hajem spricht auf jeden Fall lange nicht so ein gutes Deutsch wie Du!
+35 Sefa: Mein Vater auch nicht.
+   + Für die älteren Leute ist das auch ein bißchen schwieriger.
+   + Hups, Mist!
+36 Karsten: Moment, ich heb's auf!
+37 Sefa: Danke!
+38 Karsten: Toller Anhänger. Ist der aus echtem Gold?
+39 Sefa: Nur vergoldet.
+   + Den hab ich aus der Türkei.
+40 Karsten: Sag mal...
+41 Sefa: Ja?
+   # Auswahl 42, 43, 44
+42 ? Du spielst doch auch Fußball, was?
+   # weiter bei 45, einmalig
+43 ? Wohnen hier im Haus lauter Türken?
+   # weiter bei 54, einmalig
+44 ? Kannst Du mir den Bohrer geben?
+   # weiter bei 59, einmalig
+   ? Was machst Du eigentlich beruflich?
+   ! sefa-beruf
+   Sefa: Gas- und Wasserinstallateur. Geselle.
+   + Wenn bei euch mal die Heizung streikt, komm vielleicht ich.
+   Karsten: Und der Fußball?
+   Sefa: Der kommt nach Feierabend. Leben kann davon bei uns im Verein keiner.
+45 Sefa: Ja, hier im Verein.
+46 Karsten: Ich hab dich nämlich schon mal beim Bolzen gesehen.
+   + Du bist echt verdammt gut!
+47 Sefa: Na, ja...
+48 Karsten: Doch, ganz ehrlich!
+   + Du hast doch letzten Sonntag den Ausgleichstreffer geschossen!
+49 Sefa: Weil der Rudi saugut vorgelegt hat!
+50 Karsten: Der Rudi Schohmberg?
+51 Sefa: Ja.
+   + Ist 'n toller Kumpel.
+52 Karsten: Ach, noch was...
+53 Sefa: Ja?
+   # Auswahl 42, 43, 44
+54 Sefa: Klar, die ganze Familie!
+   + Mein Vater hat das Haus hier vor Jahren gekauft.
+55 Karsten: Nicht übel!
+56 Sefa: Hat sich dafür auch ganz schön kaputtgerackert.
+   + Hat über dreißig Jahre im Hoch- und Tiefbau gearbeitet.
+57 Karsten: Au, weia!
+   + Heftiger Job, was?
+58 Sefa: Das kannst Du aber glauben!
+   # Auswahl 42, 43, 44
+59 Sefa: Aber klar doch.
+60 Karsten: Ich würd mich gern noch länger unterhalten...
+   + Aber ich muß jetzt los!
+61 Sefa: Ich hab jetzt auch Training.
+   + So, da ist der Bohrer!
+62 Karsten: Danke, Sefa.
+   + Der Ralf hat dir ja erzählt, wozu ich den Bohrer brauche, was?
+63 Sefa: Ja, für euer Jugendzentrum.
+64 Karsten: Du bist natürlich zur Einweihungsfeier und auch sonst ganz herzlich eingeladen!
+65 Sefa: Ich komm gerne.
+66 Karsten: So, jetzt muß ich abflattern!
+   + Machs mal gut und tschau!
+67 Sefa: Tschüß, Karsten.
+   # Ende
+
+[Gespräch 2]
+0 Figur#3: * Ding-Dong! *
+1 Karsten: Anscheinend ist Sefa gerade nicht zu Hause!
+  # Ende
+
+[Gespräch 3]
+0 Figur#3: * Ding-Dong! *
+1 Karsten: Sefa ist wahrscheinlich gerade nicht zu Hause!
+  # Ende
+
+[Gespräch 4]
+0 Figur#3: * Ding-Dong! *
+1 Karsten: Wahrscheinlich ist Sefa jetzt beim Fußballtraining!
+  # Ende
+
+[Gespräch 5]
+0 Figur#3: * Ding-Dong! *
+1 Karsten: Kann sein, daß Sefa gerade beim Fußballtraining ist!
+  # Ende

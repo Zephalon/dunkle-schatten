@@ -1,0 +1,1958 @@
+# Raumtexte des Originals (Dunkle Schatten, 1994): fester Index, einmal aus den Spieldaten abgezogen. Das Skript dazu liegt nicht mehr im Repository; die Datei wird nicht neu erzeugt, damit die Zitate stimmen.
+# Format: Index| Text. Die erste Spalte ist der Index, den die anderen Dokumente zitieren (ohne Vorsatz); er ist keine Zeilennummer.
+# Ein Zeilenumbruch im Spiel steht hier als Leerzeichen. Nur lesbare Texte. Ein einzelnes Zeichen vor dem Text ist ein Stil-Byte des Originals.
+# Bearbeitet werden die Texte in tools/texte/ (Ablauf in tools/texte/README.md), nie hier.
+0| Ich werd lieber zuerst mal die Nägel besorgen, wie ich's versprochen habe!
+1| Nee, nee... Ein Versprechen muß man halten, und ich will erst mal diese Nägel besorgen!
+2| Der Laden von Herrn Hajem ist anscheinend gerade geschlossen!
+3| Herr Hajems Laden ist immer noch geschlossen!
+4| Das Jugendzentrum ist geschlossen. Anscheinend ist gerade keiner da!
+5| Sieht ganz so aus, als wären meine Leutchen immer noch nicht da.
+6| Ich glaub, es is 'n bißchen zu spät, um Ralf zu besuchen!
+7| Es ist schon zu spät. Vielleicht schlag ich morgen mal bei Ralf auf.
+8| So spät arbeiten die nicht mehr an unserem Jugendzentrum!
+9| Jetzt ist es zu spät. Ich kann ja morgen früh mal hier vorbeischauen!
+10| Um die Zeit hat Herr Hajem doch schon längst zu!
+11| Wie ich schon mal sagte: Herr Hajem hat bereits zu!
+12| Um die Zeit ist das Monopol schon geschlossen!
+13| Das Monopol macht erst morgen wieder auf, klar?
+14| Die Autowerkstatt ist doch so spät nicht mehr geöffnet!
+15| Und noch mal für die Langsamen: Die Werkstatt ist jetzt zuuuu!
+16| Ich kann doch um diese Zeit nicht mehr ins Krankenhaus!
+17| Hey, wenn ich jetzt ins Krankenhaus gehe, denken die womöglich, ich hab was und lassen mich nicht mehr raus!
+18| So 'n Pech! Die Besuchszeiten sind gerade eben vorbei!
+19| Es ist immer noch keine Besuchszeit!
+20| Zuerst mal sollte ich ein paar Kröten organisieren!
+21| Ohne Cash hat's wenig Sinn, bei Herrn Hajem vorbeizuschauen.
+22| Ralf ist zur Zeit wohl nicht zu Hause.
+23| Ralf ist anscheinend immer noch nicht zu Hause.
+24| Ich weiß nicht, was ich jetzt bei Ralf machen soll.
+25| Ich kann doch dem Ralf nicht ständig auf 'n Wecker gehen!
+26| Keine Ahnung, was ich jetzt bei Herrn Hajem kaufen könnte.
+27| Ich hab immer noch keinen Schimmer, was ich bei Herrn Hajem kaufen könnte.
+28| Herr Hajem hat anscheinend wegen einer Familienfeier geschlossen.
+29| Herr Hajem hat immer noch wegen der Familienfeier geschlossen.
+30| Keinen Bock, mich noch mal mit dem Stauf und seinen Kumpels zu streiten.
+31| Ich hab schon mal gesagt, daß ich keinen Bock auf Staufs Kumpel hab!
+32| Der Ralf ist bestimmt schon im Jugendzentrum!
+33| Ich denke, ich sollte besser langsam ins Jugendzentrum.
+34| Sieht so aus, als hätte das Monopol jetzt zu!
+35| Das Monopol ist immer noch zu!
+36| So ganz ohne Geschenke möchte ich Sefa nicht gerne besuchen!
+37| Ich sagte bereits, daß ich für Sefa erst 'n paar Geschenke kaufen will!
+38| Die Autowerkstatt hat wohl zur Zeit nicht auf!
+39| Die Werkstatt ist immer noch geschlossen.
+40| Laß uns lieber ins Jugendzentrum gehen!
+41| Ich will jetzt nicht nach Hause, sondern endlich ins Jugendzentrum!
+42| Am fünften Tag wollen wir das Jugendzentrum einweihen!
+43| Türkischer Laden
+44| Ralfs Wohnung
+45| Am fünften Tag soll die Einweihung vom Jugendzentrum losgehen!
+47| fMist, ich hab total verpennt. Wohl wegen der Ferienluft! Dabei fangen wir heute an, unser neues Jugendzentrum aufzubauen!
+48| xIch glaub, ich mach mich dann mal fix auf die Socken!
+49| fWas soll ich denn jetzt schon in der Falle?
+50| dMann, da ist ja meine Taschenlampe!
+51| `Die hab ich schon seit Monaten gesucht!
+52| dMein Werkzeugkasten!
+53| Den können die Kumpels im Zentrum sicher gut brauchen!
+54| fDas mit der Kohle bei Vater war ja nicht so pralle, was?
+55| oJetzt werd ich erst mal 'ne Runde abschnarchen und morgen weitersehen.
+56| fNeuer Morgen, neues Glück.
+57| xGestern abend bei Vater hab ich ja wohl die Nullkarte gezogen!
+58| fWar eben ein ganz beschissener Tag heute.
+59| Vielleicht sollte ich dem Sefa morgen was ins Krankenhaus bringen?
+60| gIrgendwas, was ihm Freude macht.
+61| oUnd jetzt ab in die Falle!
+62| fNa, dann auf ein Neues!
+63| gAlso, mir reichts für heute.
+64| oIch werf mich in die Kiste!
+65| fMorgenstund hat Blei im Mund!
+66| gDer Tag ist gelaufen!
+67| fMann, das war ja 'n Zoff gestern! Vater is' wohl echt durchgeknallt. Irgendwas muß ich mal unternehmen, sonst wird das hier immer schlimmer!
+68| dDie Schublade ist leer!
+69| In die Küche
+70| Da sind meine Klamotten drin.
+71| Nee, den laß ich mal lieber zu.
+72| Da muß ich noch 'n paar Muskeln ansetzen.
+73| In das Bett lege ich mich abends rein.
+74| Ich bin kein Möbelpacker!
+75| Könnte mal wieder aufgeräumt werden.
+76| Und dann die Arme brechen?
+77| Ich hab keinen Bock, den Tisch aufzuräumen.
+78| Eine Schublade von meinem Schreibtisch.
+79| Ich mach doch meinen Tisch nicht kaputt.
+80| Mein alter Werkzeugkasten.
+81| Ich sollte ihn mal an mich nehmen, was?
+82| Was so ein bißchen Grün ausmachen kann.
+83| Die steht gut da.
+84| Ein Bild von meiner Lieblingsband. Ist echt 'ne starke Truppe!
+85| Das bleibt hängen!
+86| Das ist zum anschauen.
+87| Erschreckender Anblick!
+88| Der bleibt hier!
+89| Der ist zum reinschauen.
+90| "Spieglein, Spieglein an der Wand, ich bin der Schönste im ganzen Land!" Nur, damit er nicht irgendwann mal was Falsches von sich gibt.
+91| Öde Aussicht!
+92| Das bleibt hier!
+93| Ich laß es doch lieber geschlossen.
+94| Au, weia! Da siehts aber wieder chaotisch aus...
+95| Lieber nichts anrühren. Sonst fällt das ganze Zeug aus dem Regal raus!
+96| Soll ich mich da reinsetzen oder was?
+97| Mit dem Ding hab ich mir schon mal fast sämtliche Knochen gebrochen.
+98| Ich laß es heute lieber mal stehen.
+99| Ähm - hier im Zimmer?
+100| KKK ooooo 55
+101| KKK ooooo KKK
+102| 5KK ooooo KKK
+103| oo KKKKKKKKKKK5ooo5K5
+104| ooooooolhmoooo 55
+111| eMoin, Mutter!
+112| Sieh an, der Herr Wegener! Schon auf den dürren Beinen?
+113| Ich hab den Wecker total überhört!
+114| Auf dürren und wackligen Beinen!
+115| Guter Spruch für dein Alter, Mutti!
+116| Wecker? Junge, wir haben Mittag. Ich dachte schon, wir sehen uns heute überhaupt nicht mehr!
+117| Kein Wunder! Wir haben Mittag und Du hast heute noch gar nicht gegessen!
+118| Schlechter Anblick für dein Alter, mein Sohn!
+120| Ich hab's eilig, Mutti. Wir wollten doch in den Ferien unser Jugendzentrum aufbauen! Und ausgerechnet am allerersten Tag krieg ich die Haxen nicht aus'm Bett!
+121| Jetzt wird erst mal was gegessen! Mit leerem Bauch kommst Du mir hier nicht aus dem Haus!
+122| No chance, no time, Mutti. Ich muß schnellstens fort!
+123| üNa, Du mußt's ja wissen, Karsten!
+124| fKeinen Bock, jetzt ins Wohnzimmer zu gehen!
+125| üIch will ins Jugendzentrum!
+126| fDa komm ich doch her! Ich will jetzt endlich
+127| ülos ins Jugendzentrum!
+128| Ich dachte, Du hast's so eilig mit deinem Jugendzentrum?
+129| Hab ich auch!
+130| Willst Du nicht doch lieber noch was essen?
+131| Nee, lieber nicht!
+132| eNa, Karsten! Was muffelst Du denn rum?
+133| Ich bin stinksauer. Hab den Kumpels versprochen, Nägel mitzubringen, und jetzt gibt Vati mir das Geld nicht.
+134| Und deswegen hast Du Vati jetzt genervt? Du weißt doch, daß er um diese Zeit immer Fernsehen sieht. Hätte das denn nicht Zeit gehabt bis morgen?
+135| Nee, das ist unheimlich eilig. Wegen der Einweihungsfete. Bis dahin muß alles fertig sein. Und ich hab versprochen, die Nägel zu besorgen.
+136| Mag ja sein, aber die Chance hast Du jetzt verpaßt. Störst Vati, wenn seine Lieblingssendung gerade läuft. Ungeschickt läßt grüßen!
+137| Ich brauch doch nur ein paar Mark!
+138| Nur einen Vorschuß aufs Taschengeld?
+139| Gib deinem Herzen doch 'nen Stoß!
+140| Ich weiß nicht. Eigentlich nicht. Aber laß uns morgen darüber reden. Jetzt wird es Zeit, daß Du ins Bett kommst. Schlaf gut mein Junge.
+141| Gute Nacht Mutti.
+142| xUnd ich brauch das Geld wirklich ganz dringend.
+143| Oh, keiner da?
+144| dWas is'n das für ein Zettel?
+146| "Wir sind zum Einkaufen und kommen erst später wieder."
+147| "Im Kühlschrank ist noch ein Rest Erbsensuppe von gestern."
+148| "Gruß und Kuß, Mutti."
+149| fErbsensuppe von gestern? Is' ja total ekelhaft! Der Mist ist, daß ich Mutti jetzt nicht nach der Kohle fragen kann!
+150| Und was mach ich jetzt?
+151| eAch, Mutti, wo wart ihr solange? Ich brauch doch dringend das Geld. Die anderen warten auf die Nägel: Und ich hab doch versprochen, sie zu besorgen.
+152| Wir waren einkaufen. Und im übrigen hättest Du dir das früher überlegen sollen. Man verspricht nichts, wenn man nicht sicher ist, daß man es halten kann.
+153| Was ist denn los, Mutti? Du bist ja total vergrätzt.
+154| Das Geld ist ja nicht für mich, sondern für 'ne tolle Sache.
+155| Mußtest Du deinen Vater gestern bei seiner Lieblingssendung nerven? Der hat noch den ganzen Abend rumgemotzt.
+156| Tut mir leid. Aber genervt hab ich ihn doch gar nicht! Ich wollte nur ein paar Märker von ihm. Für die Nägel und die alte Fabrikhalle. Da machen wir unser Jugendzentrum draus.
+157| Ist ja schön und gut. Aber Du weißt doch, wie schwer Vater für das Geld arbeiten muß. Und dann kommst Du mit so was.
+158| Wenn er was braucht, ist immer genug Geld da.
+159| Sonst sagt ihr immer, wir sollen von der Straße runter.
+160| Red bloß nicht so über deinen Vater. Der tut alles für uns.
+161| Eigentlich hast Du recht, aber wir sind wirklich knapp bei Kasse.
+162| Aber fürs Autowaschen an der Tankstelle ist Geld da. Würd ich ja glatt machen, aber...
+163| Bis Samstag kann ich nicht warten. Wir brauchen die Nägel heute.
+164| Wenn Du mir versprichst, den Wagen zu waschen...
+165| ...bekommst Du das Geld von mir. Als Vorschuß aufs Taschengeld. Aber sag Vater nichts.
+166| Soviel? Find ich riesig, Mutti. Danke.
+167| Dann mach dich auf den Weg. Ich muß die Küche aufräumen. Oder willst Du mir helfen?
+168| üHeute nicht, aber morgen bestimmt.
+169| eHi, Mutter!
+170| Na, Sohn - was gibts denn?
+171| Ach, nichts.
+172| eNa, hast Du viel zu tun?
+173| Du kannst mir ja gerne beim Abspülen helfen!
+174| Echt großzügiges Angebot, Mutti, aber ich verzichte doch lieber.
+175| fIch will Mutter jetzt lieber nicht beim Arbeiten stören.
+176| gBleib lieber da draußen!
+177| Wieso denn, Mutti?
+178| Weil Vater da schläft!
+179| fWenn ich Vater beim Pennen störe, hat der immer 'ne Stinklaune!
+180| fNee, ich weiß nicht, ob Vater jetzt schon aufgestanden ist.
+181| fDas lassen wir mal lieber. Vater schläft vielleicht noch.
+182| eWas ist denn mit dir los, Mutti? Keinen Bock auf Spaß?
+183| Ach, hör bloß auf! Iß dein Abendbrot.
+184| Und Du und Vater?
+185| Bleib mir weg mit dem. Der ist wieder unerträglich. Hockt vor der Glotze und meckert.
+186| Was streßt den denn schon wieder?
+187| In der Firma gibts Ärger. Und dann hat er rausgekriegt, daß ich dir dein Taschengeld schon gegeben habe.
+188| Und deshalb dreht der so ab?
+189| Er kann es eben nicht leiden, wenn ich dir nachgebe. "Du verwöhnst den Bengel viel zu sehr", hat er getobt.
+190| Der hat sich überhaupt nicht mehr eingekriegt. Aber diesmal reichts. Morgen fahr ich zu meiner Schwester. Ihr müßt ein paar Tage ohne mich auskommen.
+191| Überlegs dir doch noch mal. Soll ich mit Vater sprechen?
+192| Mach, was Du willst! Aber wenn der sich nicht entschuldigt, rede ich kein Wort mehr mit ihm.
+193| Weißt Du, wo er jetzt ist?
+194| Wo wohl? Vor der Glotze oder vielleicht auch schon bei seinem Stammtisch.
+195| fDas ist keine gute Idee! Ich glaub, ich rede mal lieber sofort mit Vater!
+196| fNein! Ich sollte lieber etliches mit meinem Alten abklären!
+197| fIch glaub, ich geh am besten gleich ins Bett!
+198| Ich hab so 'ne Wut auf die Schweine, die das Haus vom Sefa angezündet haben.
+199| Am liebsten würd ich...
+200| xAch, lassen wir's lieber.
+201| fDas war ja 'ne echt gute Sache mit dem Mike! Aber ich geh trotzdem
+202| xgleich auf mein Zimmer!
+203| eHey, Überraschung!
+204| Guten Morgen, mein Sohn.
+205| Ich freu mich, daß Du wieder da bist, Mutti. Mit Vater alles klar?
+206| So halbwegs! Schon erstaunlich, was so ein paar Tage ohne den Hausesel ausmachen!
+207| Aber Mutti! Für mich bist Du aber nicht der Hausesel.
+208| Ich kenn euch Männer doch! Willst Du nicht was essen?
+209| Nee, ich habs eilig.
+210| Irgendwann werden sie mir meinen Sohn verhungert nach Hause bringen!
+211| Dein Sohn steht noch unter der Schockwirkung von Erbsensuppe!
+212| "Nährwirkung" wolltest Du ja wohl sagen?
+213| Hör ich Widersprüche?
+214| Nee, aber ich muß jetzt!
+215| Komm aber nicht zu spät nach eurer Einweihung nach Hause!
+216| Na gut, ich werd nicht so genau auf die Uhr schauen.
+217| Danke, Mutti.
+218| üTschüß, Karsten!
+219| `Da sind Mutters Gummihandschuhe, die sie immer beim Spülen benutzt. Die kann ich vielleicht irgendwann einmal brauchen.
+220| Zu meinem Zimmer
+221| Ins Wohnzimmer
+222| Da ist ein Teil vom Geschirr drin.
+223| Können vor Lachen!
+224| Ich will jetzt nichts essen, und deshalb brauch ich kein Geschirr.
+225| Unser Küchentisch. An dem essen wir immer zusammen.
+226| Ich bin kein Möbelpacker.
+227| Ich hab keinen Bock, mich jetzt an den Tisch zu setzen.
+228| Unser Schrank mit Geschirr und anderem Zeug drin.
+229| So was nimmt man nicht auf die leichte Schulter!
+230| Ich laß ihn lieber zu.
+231| Das sind ganz normale Pfannen, wie sie in jeder Küche rumhängen.
+232| Die braucht Mutti doch, wenn Vater abends vom Stammtisch nach Hause kommt. (Kleiner Scherz!)
+233| Ich will jetzt keine Eier braten!
+234| Ein absolut normaler Herd.
+235| Und dann einen Bruch heben!
+236| Ich will jetzt kein Essen kochen, capito?
+237| Das ist unser Kühlschrank. In diesem Schrank frieren wir all unser Essen ein. Es ist ein schöner Schrank. Er funktioniert auch noch einwandfrei! (Ich hoffe, das reicht.)
+238| Viel zu schwer, Mensch!
+239| Der bleibt zu!
+240| Eine ganz normale Spüle.
+241| Abspülen find ich total ätzend!
+242| Das ist Mutti.
+243| Willste mich auf den Arm nehmen?
+250| +'%   oooooooooooooooonnnonooonoojeo
+251| gHallo Vater, hast Du mal einen Moment Zeit?
+252| Wenn Du's kurz machst! Das Quiz fängt gleich an.
+253| Wir stricken die alte Fabrik zum Jugenzentrum um. Kannst Du mir Geld für ein paar Nägel geben?
+254| Das hat gerade noch gefehlt! Noch ein Platz mehr für euch zum herumgammeln.
+255| Nicht gammeln: Musik hören! Geht hier ja nicht.
+256| In meiner Bude ist ja kein Platz für 'ne richtige Fete.
+257| Du sagst doch sonst, wir sollten nicht nur reden, sondern was tun.
+258| Du brauchst die Kiste ja nicht so aufzudrehen. Wofür hast Du denn eigentlich Kopfhörer?
+259| Ihr müßt ja auch nicht ständig zusammenhocken. Tu lieber was mehr für die Schule.
+260| Da ist was dran. Aber doch nicht für so was! Außerdem, wofür hast Du denn dein Taschengeld?
+261| Davon habe ich mir doch die CD von den "Ace of Space" gekauft.
+262| Für so was hast Du Geld!
+263| Die muß man eben heute haben.
+264| Die machen doch tolle Musik.
+265| Die brauche ich für mein Englisch.
+266| Bekomme ich jetzt das Geld?
+267| Musik nennst Du das?
+268| Vokabeln lernen wäre noch besser.
+269| Wenn dir die Sache so wichtig ist, dann verdiene es dir doch.
+270| Und zieh endlich Leine. Das Quiz fängt jetzt an.
+271| Ich könnte dir ja am Samstag den Wagen waschen.
+272| Dann kriegst Du am Samstag auch das Geld.
+273| Ich brauche es aber schon morgen. Sonst kommen wir nicht weiter.
+274| yDann kommt ihr halt nicht weiter! Und stör jetzt nicht mehr.
+275| gN' Abend, Vater. Was is'n mit Mutti los?
+276| Sei still und setz dich. Die Nachrichten haben gerade eben angefangen. Solltest Du dir ruhig mal öfter ansehen. Wo Du doch immer überall mitreden willst.
+277| Das hab ich noch niemals behauptet!
+278| Ich schau mir die fast jeden Tag an!
+279| Was ist eigentlich mit Mutter los?
+280| Aber Du tust immer so, als ob Du alles wüßtest!
+281| Stimmt doch gar nicht. Aber egal... Hab ich was verpaßt?
+282| So? Davon hab ich bisher nicht viel bemerkt!
+283| Hab ich heute schon was Wichtiges verpaßt?
+284| Das geht dich nix an!
+285| Ruhe! Ich will jetzt nicht darüber reden, klar?
+286| Kam schon was Interessantes?
+287| Eigentlich nicht. Aber da ham'se hier ganz in der Nähe 'ne neue Fabrik eröffnet. Total modern. Und gute Arbeitsplätze.
+288| Das stand gestern schon in der Zeitung. Die sollen auch Lehrstellen haben. Vielleicht kann ich mich nächstes Jahr da bewerben.
+289| Wenn die dich überhaupt nehmen. Bei der Arbeitslosigkeit haben die doch freie Wahl.
+290| Schlecht bin ich ja nicht, und die haben ja auch bereits gesagt, daß es immer mehr Arbeitsplätze gibt - wenn auch langsam.
+291| Wäre echt mal an der Zeit, die ganzen Ausländer rauswerfen.
+292| Die nehmen uns doch nur die Arbeitsplätze weg.
+293| Das glaubst Du ja selber nicht!
+294| Was haben die denn damit zu tun?
+295| Da bin ich mir nicht so sicher.
+296| Und ob ich das glaube!
+297| Woher weißt 'n das?
+298| Na, ich bin mir sehr sicher!
+299| Und wieso, bitteschön?
+300| Das weiß doch jeder. Die kommen zu hunderttausenden her und dann leben sie voll auf unsere Kosten.
+301| Das ist doch Blödsinn. Entweder die nehmen uns die Arbeitsplätze weg, oder die leben auf unsere Kosten!
+302| Die haben hier jedenfalls nichts zu suchen.
+303| Und wir im Ausland?
+304| Was soll das denn wieder?
+305| Wo waren wir die letzten Jahre denn im Urlaub?
+306| Urlaub ist ja ganz was anderes. Die können uns ja auch besuchen, für ein paar Tage oder Wochen...
+307| Tun sie aber immer weniger. Weil die sich in Deutschland bald nicht mehr auf die Straße trauen! Hast Du vielleicht in Mallorca Angst gehabt?
+308| Natürlich nicht. Da haben wir ja auch in einer Pension mit einer deutschen Chefin gewohnt.
+309| Richtig, und die Boutique, wo Du für Mutter eingekauft hast, gehörte 'ner Frau aus Bochum.
+310| Was soll das jetzt?
+311| Da war das doch für dich ganz normal, daß Deutsche seit Jahren auf der Insel leben und arbeiten.
+312| Wir gehen auch manchmal zum Luigi Pizza essen.
+313| Für dich ist wohl der Luigi ein guter Ausländer und der Türke von der Müllabfuhr ein schlechter?
+314| Der Luigi nimmt ja auch keinem den Arbeitsplatz weg.
+315| Und die Türken auch nicht. Weißt Du überhaupt, wieviele Ausländer bei uns leben und welche zweitklassigen Arbeiten die meisten von denen machen?
+316| Weißt Du's denn?
+317| Schau mal hier! Das steht alles in der Broschüre, die ich aus der Schule mitgebracht habe.
+318| Was da schon drinsteht!
+319| Ein paar ziemlich wichtige Sachen!
+320| Die Wahrheit über die Ausländer!
+321| Na los, lies es eben einfach mal!
+322| Und zwar Sachen, die Du längst wissen würdest, wenn Du mal was anderes als nur Sport in der Zeitung lesen würdest!
+323| Ich weiß genug!
+324| Klar, von deinen dummschwätzenden Freunden vom Stammtisch, nicht wahr?
+325| Was soll ich denn damit?
+326| Typisch Vater! Was der Bauer nicht kennt...
+327| Du redest schon wie deine Mutter.
+328| Zu der könntest Du auch freundlicher sein.
+329| Die hat auch noch 'n bißchen mehr Verstand!
+330| Scheint aber bei dir alles nichts zu fruchten!
+331| Jetzt hab ich deine Unverschämten aber satt. Und überhaupt, die Geschichte mit deinem Taschengeld! Das machst Du nicht noch mal. Und jetzt ab auf dein Zimmer. Vielleicht bist Du morgen wieder vernünftig.
+332| Spinnst Du, oder was?
+333| * Klatsch! *
+334| fAm besten, ich fahr mit Mutti zu Tante Ellen.
+336| dIch komm ja schon!
+337| pKarsten Wegener? Ja? Hallo, Tom!
+338| Was für Probleme hast Du?
+339| Das ist heftig. Klar helf ich dir, ist doch Ehrensache.
+340| Gut, im Monopol. Heute mittag, ja? Klar, ich komme bestimmt.
+341| Auf jeden Fall! Halt die Ohren steif! Tschüß!
+342| fSieht aus, als hätte Tom ganz schön Trouble mit seinen Alten!
+343| fKeinen Schimmer, wen ich jetzt anrufen könnte.
+344| fIch hab keinen Bock, mich jetzt an die Quasselstrippe zu hängen.
+345| fLaß uns lieber was anderes machen als rumzutelefonieren!
+346| eNerviges Geschrammel!
+347| dBin ja schon da!
+348| pKarsten Wegener? Ja? Grüß dich, Jörg!
+349| Was für 'ne Überraschung?
+350| Ich hab dir auch was zu erzählen!
+351| Nee, was Unangenehmes. Dann bei dir, ja? Klar, ich komme bald.
+353| eHallo, allerseits! Stör ich euch gerade?
+354| gNein, komm ruhig rein!
+355| oIch war ja erst mal überrascht, als dein Freund plötzlich auftauchte...
+356| dAber wir unterhalten uns hier ganz gut!
+357| gDa haben Sie völlig recht, Mike. Im übrigen habe ich das mit der alten Fabrik völlig falsch eingeschätzt! Hätte nie gedacht, daß Karsten so früh in den Ferien aufsteht. Ist sonst 'n richtiger Morgenmuffel.
+358| Von wem hab ich das wohl?
+359| Ja, ja... Aber sag mal, wie Du auf die Idee gekommen bist, mir deinen Freund hier "auf den Hals zu hetzen"?
+360| dNichts für ungut, Mike...
+361| * Grins! * Hab schon verstanden.
+362| gWeil ich deine Sprüche über die Ausländer so nervig finde.
+363| gWeil Du deine schlechte Laune so oft an mir und Mutti ausläßt.
+364| gWeil ich das Gefühl habe, wir reden ständig aneinander vorbei.
+365| gWeil ich gehofft habe, daß Mike uns ein wenig helfen kann...
+366| Wenn Du bessere weißt, schieß los! Vielleicht kann Mike dir helfen.
+367| dEigentlich würde ich lieber Ihnen und Karsten beim Verständigen helfen. Als eine Art neutraler Beobachter.
+368| gSoweit kommt's noch! Familiensachen mit vollkommen Fremden zu diskutieren!
+369| dIch will keinem zu nahe treten, aber so 'ne Riesensache scheints nicht zu sein.
+370| gWenn Du meinst, daß das hier uns helfen kann, solls mir recht sein!
+371| dBeim Start helfe ich gerne. Aber den Rest schaffen Sie und Karsten ganz von allein.
+372| gOkay. Dann sollten wir anfangen.
+373| dAm besten sagt Karsten mal, was ihn am meisten stört.
+374| Also, wenn ich ehrlich sein soll, daß Vati immer die dummen Sprüche nachbetet, die er abends an seinem Stammtisch hört.
+375| Wie kommst Du drauf, daß dein Vater was "nachbetet"?
+376| }Immer, wenn Mutti mich in seine Kneipe schickt, um ihn zum Abendessen zu holen, dann bekomme ich das ganze Gesülze mit.
+377| fSchon wieder Telefon!
+378| pKarsten Wegener? Wer? Frank Stauf?
+379| Was willst Du von mir?
+380| Willst Du mich verarschen?
+381| Gut, aber wir treffen uns ganz offen im Monopol!
+382| Ja, bis dann... Ade!
+383| fKeine Ahnung, was Stauf ausgerechnet von mir will!
+384| fWer das wieder ist?
+385| * Schrill! *
+386| pHier ist Karsten Wegener!
+387| Nein, der ist momentan nicht zu sprechen!
+388| Ja, versuchen Sie's dann am besten noch einmal.
+389| Auf Wiedersehen.
+390| fWar nur was für Vater.
+391| dKomme schon!
+392| pKarsten Wegener?
+393| Nein, hier ist bestimmt nicht
+394| Ja, ist schon gut.
+395| Nein, nein...
+396| fWohl verwählt.
+397| eDieses Telefon!
+398| dNur mit der Ruhe!
+399| pHier Karsten Wegener!
+400| fHat einfach aufgelegt!
+401| dDas ist 'ne Menge Holz, das Du da auskippst. Glaubst Du, dein Vater unterschreibt das alles?
+402| Widersprochen hat er nie!
+403| gWarum auch? Ist ja 'ne Menge Wahres dran, will ich mal sagen.
+404| dDann sollten wir wirklich drüber reden. Herr Wegener, wie ist das mit der Arbeit in Ihrem Betrieb. Sind da Ausländer beschäftigt?
+405| gSogar ziemlich viele!
+406| Sie sind doch Lagerverwalter?
+407| Woher kommen die Ausländer so?
+408| Aus Jugoslawien und der Türkei.
+409| Keine Deutschen?
+410| Ein paar Frauen und ein Gabelstaplerfahrer.
+411| Und arbeiten die Ausländer gut?
+412| Ja, sonst würd ich sie feuern.
+413| Sie stellen ein und feuern?
+414| Im Lager hab ich das Sagen.
+415| Und sie nehmen keine Deutschen?
+416| Für die Arbeit?
+417| Ist wohl zu schmutzig und zu schlecht bezahlt?
+418| Sieh mal an! Woher weißt Du das denn, Du Klugscheißer?
+419| Aber Recht hat der Karsten, oder sehen Sie das anders.
+420| Und "Ihre" Ausländer, die nehmen keinem den Job weg?
+421| So gesehen nicht. Aber jeder weiß, hier leben 7 Millionen Ausländer. Und wir haben Millionen Arbeitslose. Das muß doch irgendwie zusammenhängen.
+422| Arbeitslose Lehrer oder Ingenieure zum Beispiel. Hätten Sie für die Arbeit?
+423| Was soll denn das. Die sind sich doch zu fein dafür.
+424| Und denen nehmen die Ausländer die Arbeitsplätze weg? Oder den arbeitslosen Piloten? Oder den Kumpels in den Gruben?
+425| Da arbeiten doch selbst massenhaft Ausländer.
+426| Und die leiden auch darunter, wenn ein Betrieb zugemacht wird.
+427| Klingt richtig. Für die Fälle.
+428| Was sagt denn euer Betriebsrat zu den Ausländern? Wenn ihr mehr zahlt, könntet ihr doch Deutsche anheuern.
+429| So einfach ist das nicht. Wir halten uns ja kaum über Wasser. Geld für mehr Löhne ist nicht.
+430| Sehen Sie, Herr Wegener, so einfach ist das nicht.
+431| Aber irgendjemand muß doch schuld sein, wenns so schiefläuft wie jetzt!
+432| dGenau das ist der Punkt. Wenns schwierig wird, muß eben ein Sündenbock her.
+433| Da ist was dran.
+434| Sitzt eigentlich bei Ihnen in der Chefetage ein Ausländer?
+435| gBestimmt nicht.
+436| Und in der Betriebsverwaltung?
+437| Ich glaube, ein Italiener. Aber der hat ja auch eine deutsche Frau und Kinder.
+438| Aber Du sagst doch selbst immer, "Die Ausländer nehmen uns die Frauen weg!"
+439| Der ist doch fast 'n Deutscher!
+440| dAber vorher war der ein Ausländer. Meinen Sie wirklich, ein Paß kann Menschen in zwei Kategorien teilen?
+441| gSo hab ich das noch gar nicht gesehen. Und ich hab ja auch nicht soviel Zeit, mich damit zu beschäftigen. Dafür sind doch die Politiker da und auch die Presse.
+442| Du fragst doch auch keinen Politiker, wenn es um deine Arbeiter im Betrieb geht.
+443| Je mehr man übereinander weiß, desto weniger erschreckt einen, was bei anderen anders ist.
+444| Aber die Türken, das sind doch alles Moslems?
+445| Mag sein. Aber stören die Sie beim Beten?
+446| Nee, aber die andere Kultur. Die Frauen mit ihren Kopftüchern! Und dann hocken die auch immer zu vielen zusammen!
+447| dHaben Sie sich nicht auch manchmal eine große Familie gewünscht? So wie das früher auch bei uns üblich war? Wo einer dem anderen hilft.
+448| gIch denke mal darüber nach. Und Karsten, Du gehst  jetzt ab in die Falle. Es ist spät geworden.
+449| War keine schlechte Idee, mal über alles zu sprechen, glaub ich.
+450| Finde ich auch. Aber mit mir gehts eben auch schon mal durch. Und alles wissen kann ich auch nicht immer!
+451| Wenn das Mutti gehört hätte.
+452| Die hab ich übrigens angerufen. Mutter ist morgen auch wieder da.
+453| Das ist 'n Knaller. Danke Vati. Gute Nacht.
+454| yGute Nacht, Mike.
+455| "Deutsche Eiche"", sagt Vater immer und streichelt dann drüber.
+456| Der wiegt Tonnen!
+457| Da gibts nichts Interessantes.
+458| Das ist das rote Telefon direkt nach Washington!
+459| Das laß ich lieber.
+460| Unsere Glotze, vor der Vater abends immer hängt.
+461| Soll ich den zum Pfandhaus bringen?
+462| Nee, keinen Bock jetzt.
+463| Vaters Fernsehsessel.
+464| Nee, in dem Ding sinkt man immer so nach unten.
+465| Eins von den kitschigen Bildern, auf die Vater so abfährt.
+466| Das faß ich nicht an.
+467| Hallo Karsten. Ich hätte nicht gedacht, daß Du dich so bald meldest. Hast Du was auf dem Herzen?
+468| Tja, ich hab mir gedacht, wo Sie früher doch Motorrad gefahren sind, haben Sie selbst viel an Ihrer Maschine gebastelt.
+469| Stimmt. War auch ganz einfach für mich. Ich hab früher als Elektriker gearbeitet. Hab sogar den Meister gemacht. Und im übrigen kannst Du mich ruhig duzen.
+470| Wird gemacht, Meister.
+471| Und wie kann ich dir helfen?
+472| Wir bauen doch die Fabrik zum Jugendzentrum aus, und...
+473| Davon hab ich gehört. Wollten wir früher auch schon mal angehen. Da hat aber keiner mitgemacht.
+474| Wußte ich gar nicht. Bei uns klappts jedenfalls. Nur an Werkzeug sind wir knapp.
+475| Was braucht ihr denn?
+476| Vor allem eine Bohrmaschine.
+477| So ein Pech! Die hab ich einem Freund ausgeliehen. Dem Sefa Erer. Wenn Du dich für Fußball interessierst, müßtest Du den kennen.
+478| Klar doch. Der ist doch der Libero von unserem Club. Viele von uns gehen nur zum FC, um den zu sehen. Dufter Typ und immer gut drauf.
+479| Ich kann ihn ja einfach mal anrufen und sagen, daß Du die Maschine holst.
+480| Das wäre super, Meister! Ich geh gleich mal los.
+481| Weißt Du denn, wo der Sefa wohnt?
+482| Huch, hab ich ganz vergessen.
+483| In der Bogenstraße 14.
+484| Danke Ralf. Vielleicht kommst Du ja auch mal in der Fabrik vorbei. Jemand wie dich mit Durchblick könnten wir noch ganz gut brauchen. Machs gut!
+485| gHallo, Ralf!
+486| Hallo, Karsten. Mit Sefa das hat geklappt?
+487| Ja! Woher kennst Du den eigentlich?
+488| Ein Bruder von Sefa hat in dem Betrieb gelernt, in dem ich Jungmeister war. Der hat mich mal zu einem Familienfest nach Hause genommen. Seitdem bin ich mit Sefa befreundet. Das war, bevor ich den Unfall hatte.
+489| Wie is'n das passiert?
+490| Auch wenns komisch klingt: Früher war ich so 'n richtig harter Kerl, wenn ich aus dem Blaumann gestiegen bin.
+491| Schwere Maschinen, jede Menge Mütter und häufig unter Strom. Gab mächtig Randale, wenn wir gut drauf waren.
+492| Danach siehst Du aber gar nicht aus.
+493| Damals schon. Wollte anders sein als die andern. Selbst als die Kumpels.
+494| Zum Bleistift?
+495| Die fanden es beknackt, daß ich mit Sefa befreundet war. Na ja, und dann hat's mich mit der Maschine von der Straße gehauen.
+496| Ist das lange her?
+497| Wie ist das passiert?
+498| Warst Du da alleine?
+499| Jetzt drei Jahre.
+500| Keine Ahnung! War 'n bißchen naß auf der Straße und plötzlich ist es geschehen.
+501| Nein, aber der Braut ist zum Glück nichts geschehen.
+502| Zuerst dachte ich, das wird wieder. Mit einer Querschnittslähmung!
+503| Als es dann doch nicht klappte, war ich für meine Kumpel der Krüppel. Die sind dann nicht mehr gekommen. Aber der Sefa! Obwohl ich eigentlich nichts mehr wollte, nur noch Schluß machen!
+504| Mensch Ralf, und heute biste so 'n bäriger Typ.
+505| War 'ne harte Zeit. Der Sefa hat mir gezeigt, daß man mit Training auch aus so einem kaputten Körper noch 'ne Menge herausholen kann. Und vergessen hab ich auch nicht, was ich gelernt hab. Ich mach zur Zeit nämlich gerade 'ne Umschulung.
+506| Und deine Freunde?
+507| Das ist so 'ne Sache. Sind fast alles neue Freunde. Liegt aber auch an mir. Mir machen jetzt andere Sachen Spaß. Nur das mit den Maschinen hat nicht aufgehört.
+508| Ich seh's. Hast da ja ein starkes Poster.
+509| So 'n Bock wie den hatte ich früher.
+510| Und was bedeutet das andere Poster?
+511| FAIRSTÄNDNIS? Das ist so 'ne Aktion: Für die Menschenwürde und gegen Fremdenhaß. Normal hab ich mit Politik ja nichts am Hut. Aber das Ding da ist okay.
+512| Hat das nicht auch was mit den Lichter- ketten zu tun und den Trikots der Fußbal- ler mit "Mein Freund ist ein Ausländer"?
+513| Irgendwie schon. Da machen viele mit. Auch Schulen und Betriebe. Geht auch um mehr als um die Sache mit den Ausländern. Wenn Du beispielsweise siehst, wie oft ich von irgendwelchen Idioten angemacht werde.
+514| Und was wollen die von dir?
+515| Die stinken einen einfach an: "Scheißkrüppel, dich müßte man klatschen." Und mit Schwulen und den Pennern machen die's genauso.
+516| Das ist ja wirklich bescheuert!
+517| Und das läßt Du mit dir machen?
+518| Aber Du warst doch früher ganz normal!
+519| Ist eben so.
+520| Und was machst Du, wenn die dich mal anmachen?
+521| Früher hätte ich solchen Typen einfach eins in die Fresse gehauen. Aber eins hab ich gelernt...
+522| Und das wäre?
+523| Frust, Zoff und Alkohol - und schon geht was schief. Außerdem...
+524| Ja, und? Meinst Du denn, es macht einen Unterschied, ob einer von Geburt an gelähmt ist oder durch Unfall?
+525| Nee, natürlich nicht.
+526| Das meine ich doch auch!
+527| Aber was willst Du gegen solche Typen unternehmen?
+528| Weißt Du Karsten. Ich kann mich ja ganz gut wehren. Bin ja auch noch ganz gut in Form. Aber bei uns in der Selbsthilfegruppe gibts eben auch Ältere und Schwächere.
+529| Und was machen die?
+530| Die hoffen immer, daß ihnen jemand hilft. Aber die meisten schauen weg.
+531| Ist ja 'ne Riesensauerei. Wußte ich gar nicht so. Vielleicht sollten wir im Jugendtreff mal drüber sprechen.
+532| Keine schlechte Idee. Reden hilft schon viel.
+533| Das stimmt. Ralf, ich muß jetzt weiter. Also, machs mal weiterhin gut!
+534| Aber nicht ohne die Lichtorgel. Die hab ich früher mal gebaut. Könnt ihr doch sicher für die Fabrik gebrauchen.
+535| Mensch, danke! Ist ja ein affengeiles Gerät. Und komm wirklich mal bei uns vorbei.
+536| Ich werd mirs überlegen! Tschau, Karsten!
+537| üKopf hoch, Meister!
+538| Das sind irgendwelche Fotos von Motorrad-Treffs und so.
+539| Ich beklau doch keinen Kumpel!
+540| Ich guck ja schon.
+541| Wow - was für 'ne Rakete!
+542| Das Motorrad ist nicht echt, das ist nur'n Bild an der Wand!
+543| Ein FAIRSTÄNDNIS-Plakat.
+549| gMal sehen, ob einer da ist.
+550| Anscheinend nicht.
+551| fDa hab ich wohl Pech gehabt.
+552| gVielleicht ist jetzt jemand zu Hause, was?
+553| Scheinbar immer noch nicht.
+554| fVergessen wirs!
+555| fDa ist keiner da. Ich habs doch schon ein paarmal probiert!
+556| gMal sehen, ob Jörg da ist.
+557| Ach, Du bists, Karsten.
+558| Tagchen, Frau Tauber.
+559| Jörg ist zur Zeit nicht zu Hause. Soll ich ihm was von dir ausrichten?
+560| Nein, war nichts Wichtiges.
+561| Dann machs gut, Karsten.
+562| Auf Wiedersehen, Frau Tauber.
+563| gVielleicht ist Jörg jetzt da.
+564| gHallo, Karsten.
+565| Der Jörg ist immer noch nicht da.
+566| Pech gehabt, Karsten.
+567| Danke auf jeden Fall.
+568| fIch will Frau Tauber nicht auf die Nerven gehn!
+569| gGuten Tag, Karsten.
+570| Guten Tag, Frau Tauber. Ist Jörg zufällig da?
+571| Ja, aber der hat Hausarrest und ist jetzt nicht zu sprechen.
+572| Jawohl, der Jörg hat uns gestern unheimlich geärgert!
+573| Dann verziehe ich mich lieber! Auf Wiedersehen, Frau Tauber.
+574| Auf Wiedersehen, Karsten.
+575| Ich merk schon, das ist nicht mein Tag. Jetzt ist auch noch der Jörg geblockt. Hätte vielleicht 'ne Idee gehabt, wie ich an die Nägel komme.
+576| gDu schon wieder?
+577| Sorry, Frau Tauber. Hausarrest vorbei?
+578| Nein, und das wird sich bis morgen auch nicht ändern!
+579| Das kann Jörg dir morgen ja erzählen.
+580| Dann gehe ich mal wieder. Auf Wiedersehen, Frau Tauber.
+581| fNee, ich will Frau Tauber lieber nicht wütend machen!
+582| fJörg ist beim Knechten und nicht zu Hause im Zimmer!
+583| fJörg ist auf Maloche und nicht zu Hause!
+584| fIch sagte doch schon: Jörg ist nicht zu Hause!
+585| fUm die Zeit kann ich bei Jörg doch nicht auflaufen!
+586| fIch hab schon mal gesagt, daß es zu spät ist, Jörg zu besuchen!
+587| eKann ich Ihnen helfen?
+588| oDas wäre toll. Ich suche nämlich meinen Haustürschlüssel. Muß ihn verloren haben.
+589| Wenn ich das wüßte. Ich kurve schon die ganze Zeit hier rum.
+590| Vielleicht steckt er noch in der Haustür?
+591| Was haben Sie denn heute alles so getan?
+592| Ich könnte Ihnen ja beim Suchen helfen!
+593| Da hab ich nachgeschaut. War aber leider nicht da.
+594| Ich hab ein paar Kleinigkeiten eingekauft. Was zu essen, 'ne Zeitung und noch so ein paar Sachen.
+595| Das wäre prima. Vier Augen sehen mehr als zwei.
+596| Bis dann. Und vielen Dank.
+597| Da bist Du ja schon wieder. Hast Du die Schlüssel?
+598| Klar. Die lagen vor dem Kiosk. Der Typ hat sie mir gegeben. Sagt, er kennt Sie.
+599| Mensch, da hab ich ja 'n Riesendusel gehabt, was? Hätte sonst blaß ausgesehen, so ganz ohne Schlüssel, wo die Vermieterin in Urlaub ist. Hast Du prima gemacht.
+600| War doch nichts. Hauptsache, Sie kommen jetzt wieder rein.
+601| Trotzdem. Tut nicht jeder. Vielleicht hast Du Lust, mich mal zu besuchen. Und wenn Du mal Hilfe brauchst: Kannst dich immer an mich wenden. Auch wenn ich im Rollstuhl sitze.
+602| Ist gekauft. Ich troll mich jetzt. Tschau.
+603| üBis bald. Und nochmals vielen Dank.
+604| fHat Jörg vorhin nicht gesagt, daß er gleich zu diesem Mike will?
+605| gNa ja, probieren wirs.
+606| gAch, Du bist es, Karsten.
+607| Tagchen, Frau Tauber. Ist Jörg noch zu Hause?
+608| Nein, der ist zu Mike gegangen. Wegen seiner neuen Lehrstelle.
+609| Hatte ich ganz vergessen.
+610| fJörg ist bei Mike! Ist das jetzt klar?
+611| gNanu, Karsten?
+612| Nein, die sind doch alle schon im Jugendzentrum.
+613| Verflixt! Das hab ich ganz vergessen.
+614| Dann beeile dich, Karsten.
+615| Werd ich machen, Frau Tauber.
+616| fIch sollte lieber mal fix ins Jugendzentrum wetzen!
+617| gVielleicht hab ich jetzt ja mehr Glück.
+618| Ach, Du bist es, Karsten.
+619| Tagchen, Frau Tauber. Ist Jörg jetzt zu sprechen?
+620| Ja, komm doch rein.
+621| Danke, Frau Tauber.
+622| Tag, Frau Tauber. Ich möchte gerne zu Jörg.
+623| Dann komm doch rein, Karsten.
+624| Jörgs Wohnung
+625| Keine Ahnung, wer hier eigentlich wohnt.
+626| Ich klingle doch nicht bei fremden Leuten rum!
+627| Toller Flitzer!
+628| Ich bin kein Autodieb.
+629| Ich hab noch keinen Führerschein, Mensch.
+633| (&  xvppvkkokk
+648| gMensch, ich glaubs nicht. Dich gibts ja tatsächlich noch. Hat deine Mutter dich wegen der Pickel nicht rausgelassen?
+649| Laß den Scheiß. Sollte so 'ne Art von Trainigscamp in Sachen Erziehung sein: "Sei lieb zu deinem Nächsten, auch wenn er dich dumm anpupt."
+650| Was war denn los?
+651| Ich will gerade rein in den kleinen türkischen Laden... Rempelt mich doch so 'ne Minusnummer an und macht auch noch die Klappe auf.
+652| Was hat er denn zu dir gesagt?
+653| Weiß ich doch nicht! War irgendso 'n Kauderwelsch. Klang wie so "Özürdilerim". Muß irgend'ne Sauerei sein.
+654| Du bist 'n Ochse. Und dann?
+655| Dann hab ich ihm eine getitscht. Der hat gleich losgeheult.
+656| Ich wollte türmen, aber der Alte aus dem Laden hat mich gekriegt!
+657| Haste nie gehört, wenn der Mehmed beim Fußball "Özürdilerim" sagt?
+658| Das heißt "Entschuldige"...
+659| Der entschuldigt sich, und Du haust ihm dann voll eine vor 'n Koffer!
+660| Stimmt das? Mensch, dann war das ja wirklich Bockmist. Jetzt steh ich aber blöd da! Hätt ich das bloß vorher gewußt!
+661| Was heißt hier "typisch"?
+662| Zuerst schießen, dann fragen.
+663| Du und die Ausländer!
+664| Jetzt tu nicht so entsetzt!
+665| Du weißt, daß ich immer spontan reagiere.
+666| Spontan? Deine Sicherungen sind zu schwach Mann, tu was dran!
+667| Yoga vielleicht?
+668| Quatsch! Bleib einfach cooler.
+669| Biggi sagt auch immer, daß ich mal richtig Ärger kriegen werde.
+670| Bestimmt nicht mit dem Hajem!
+671| Hey, was soll das denn heißen? Da mach ich keinen Unterschied.
+672| Weil dir egal ist, mit wem Du Zoff hast!
+673| Na, sag ich doch.
+674| Aber so 'n Türke hat null Chance, dir irgendetwas zu erklären.
+675| Sei froh, daß es der Sohn vom Hajem gewesen ist, Mann.
+676| Wie meinst Du das?
+677| Du tust ja so, als sei dir was Schlimmes passiert.
+678| Stehst Du gern wie 'n Esel da?
+679| Nee, aber eine ohne Grund aufs Gesicht zu bekommen, ist ja wohl noch härter.
+680| Und dann ausgerechnet den Sohn vom alten Hajem!
+681| Kennst Du den denn so gut?
+682| Ich hab vorhin 'ne Action erlebt, da war der Hajem total cool drauf. Der Frank war ziemlich angetörnt und hat Terror im Laden gemacht.
+683| Der ist auch fertig, der Typ! Hängt meist allein rum. Hat aber echt geile CDs.
+684| Triffste den öfters?
+685| Ja, aber nur wegen der Musik! Der ist doch 'n richtiger Exot.
+686| Wollte ja nur wissen, ob man mit dem noch reden kann.
+687| Geht so. Wenn der nicht gerade gefrustet ist. Oder breit. Oder mit seinen Kumpels rumzieht.
+688| Noch was anderes... Die Biggi könnte doch eigentlich mit ihrer Band bei der Fete in der Fabrik loslegen.
+689| Ich kann sie ja mal fragen. Könnte klappen. Gib der 'n Mikro und die fetzt voll los.
+690| Das wär gut. Ich mach mal wieder den Flattermann.
+691| Okay, wir sehn uns.
+692| xAber sicher.
+693| Hi, Karsten! Hey, was is'n los? Du siehst gar nicht gut aus!
+694| Erzähl ich dir nachher.
+695| Okay! Stell dir vor, wozu meine nervige Schwester gut ist!
+696| Ich hab endlich 'ne Lehrstelle!
+697| Schwesterlein hat nämlich seit kurzem einen Freund.
+698| Der Freund heißt Mike und ist 'n Streetworker.
+699| Schafft der bei der Stadt oder was?
+700| Und was, bitte, is'n "Streetworker"?
+701| Ist das so 'ne Art Straßenarbeiter?
+702| Ja, beim Jugendamt. Streetworker ist so was wie 'n Betreuer für Jugendliche.
+703| Der arbeitet fürs Jugendamt und kümmert sich um Jugendliche.
+704| Und der hat dir die Lehre besorgt?
+705| Genau. Und zwar beim Strubick seiner Autowerkstatt.
+706| Gar nicht schlecht.
+707| Jetzt sag mal, was mit dir los is', Mann!
+708| Kennst Du den Erer von unserm Kickerverein?
+709| Genau. Der liegt im Krankenhaus.
+710| Was hat er denn?
+711| Gestern haben so 'n paar Idioten in der Bogenstraße...
+712| Ja, da wohnt er. Die Verrückten haben das Haus von Erers gestern angezündet!
+713| Der Sefa wäre fast dabei draufgegangen.
+714| Ach Du große Scheiße.
+715| Gibt einem irgendwie zu denken.
+716| Das is' wohl wahr. Ich mach zwar manchmal Witze über Türken, aber sowas...
+717| Na ja, lassen wirs mal...
+718| Der wird doch durchkommen?
+719| Glaub ich schon. Ich hab aber auch noch Trouble mit meinem Alten. Mutter is' abgehauen.
+720| Dreck! Is' nicht so dein Tag, was?
+721| Nee, weniger.
+722| Hey, red doch mal mit dem Mike über die Sache.
+723| Wie komm ich denn an den ran?
+724| Der is' heut mittag bestimmt im Monopol!
+725| Ich werde mal sehen.
+726| Übrigens, ich hab noch 'ne geile CD ausgeliehen. Willste mal reinhören?
+727| Was isses denn?
+728| So 'n komisches Teil vom Stauf. "Froidenfoier" heißt die Band und die fetzen ziemlich heftig einen ab!
+729| Das ist aber 'n blöder Name.
+730| Na, da bin ich aber gespannt!
+731| Ich muß aber dringend fort!
+732| Ja, is' auch irgendwie nicht richtig geschrieben.
+733| Klingt halt ungewöhnlicher!
+734| Sei kein Frosch! Dauert ja nicht lang.
+735| Na gut, was solls!
+736| oSchaltest Du mal an?
+737| Fetter Sound!
+738| Hätte ich dem Stauf auch nicht zugetraut!
+739| Da hat der sich echt mal wieder was Geiles zugelegt. Sag mal, singen die Deutsch?
+740| Der Sänger grunzt ja echt wie 'n abgestochenes Schwein. Da versteht man kein Wort.
+741| Scheißegal, Hauptsache, geht voll ab!
+742| Kann ich mal die Hülle sehn?
+743| Aber klar doch!
+744| "Froidenfoier" - "Knüppelhart!"? Echt ein doofer Name und 'n blöder Titel irgendwie.
+745| * Blätter! * Scheiße, was is'n das?
+746| Haste mal die Texte gelesen?
+747| "Ali, laß dich doch einsalzen! Mustafa, verpiss dich schnell!" "Wir wer'n euch die Knochen falzen! Heute gehts euch schon ans Fell!" Mann, ist das übel! "Warum klaut ihr uns die Arbeit? Warum könnt ihr nicht verstehn?" "Ihr habt hier nichts mehr zu suchen! Solltet gleich nach Hause gehn!"
+748| gWas is' das für 'n Dreck, Mann?
+749| Äh, tut mir leid. Ich hab das echt nicht...
+750| Der Stauf is' voll der Prolo! Das ist total krankes Zeug.
+751| Reg dich doch nicht so auf!
+752| Kapierst Du eigentlich nicht?
+753| `Solange Leute solche Lieder singen, brennen bei uns die Häuser ab!
+754| gReg dich ab, Karsten!
+755| oNee, ich geh am besten gleich.
+756| oSchmeiß bloß diese Idioten-CD weg!
+757| oSo 'ne geile Mucke und so Scheißtexte!
+758| Laß den Mist, Karsten. Ich find den Text ja auch total krank, Mensch. Ich werd dem Stauf die CD morgen um die Ohren hauen! Und ich hör mir die auch nicht mehr an...
+759| Is' auch echt besser so. Schon komisch, daß Typen, die so scharfe Musik machen, dann so abgedreht sind, was?
+760| Das kann ich nicht bringen, die gehört doch dem Stauf!
+761| Okay, hast ja Recht.
+762| Ich schlag sie ihm morgen aber um seine Ohren, klar?
+763| Versteh ich auch nicht.
+764| Die müssen echt krank sein.
+765| Ja, ich werd die CD morgen gleich wieder zurückgeben.
+766| Das wär vielleicht gar nicht schlecht.
+767| Du, Karsten, ich muß gleich los und mich mit Mike treffen.
+768| Ich hab auch noch was vor.
+769| Dann bis bald, was?
+770| Hey, alles klar?
+771| Alles klar, Jörg. Ich wünsch dir alles Gute mit der Lehrstelle.
+772| Danke. Dann machs gut!
+773| xMachs auch gut!
+774| Auf die Straße
+775| Jörgs ganzer Stolz.
+776| Ich beklau doch keine Kumpels!
+777| Irgendeine von Jörgs wahnsinnigen Speed-Gore-Hardcore-Splatter-Bands!
+780| gMoin, Klaus!
+781| Morgen? Wir haben Mittag!
+782| Ich hab irgendwie verpennt!
+783| Ich hab meinen Wecker überhört!
+784| Ich hab den Weg nicht gefunden!
+785| Egal. Hauptsache, Du bist da!
+786| Kann am ersten Ferientag auch schon mal passieren.
+787| Sie haben gerade eine tolle Waschmaschine gewonnen!
+788| Sehr witzig!
+789| Ich hab auch schon viel originellere Ausreden gehört!
+790| Nun gut, was solls!
+791| Ich wollte eigentlich mal fragen, ob ich euch irgendwas helfen kann!
+792| Du, wir sind knapp an Werkzeug. Hast Du was zu Hause, was Du für 'ne Weile entbehren kannst?
+793| Was braucht ihr denn so?
+794| Eigentlich so ziemlich alles.
+795| Schau mal, der ganze Kram hier muß abmontiert werden.
+796| No sweat! Ich schau mal nach.
+797| Mal sehen, was sich machen läßt.
+798| Na, ich weiß nich' so recht!
+799| Das wäre prima, Karsten!
+800| Ist ja nur für ein paar Tage!
+801| Komm schon, Schnullerbacke! Laß uns hier nicht hängen.
+802| Auf keinen Fall!
+803| Na, dann wäre das ja gebongt.
+804| Und wie siehts sonst aus?
+805| Eigentlich ganz gut.
+806| Heike hüpft irgendwo hinten in der Gegend herum und die andern sind alle hier und da am ackern!
+807| Na, dann will ich auch nicht nachstehen! Mit dem Jugendzentrum hast Du echt 'ne geile Idee gehabt, Klaus! Ich wetz mal ab und schau mich nach dem Werkzeug um.
+808| üIch drück die Daumen!
+810| gTach, Herr Hajem!
+811| Gute Tag, Karsten. Kann ich wie helfen?
+812| Haben Sie zufällig Nägel?
+813| Na, ja... Nägel für die Wand. Mit dem Hammer und so.
+814| Ah, Nägel. Ich hab Nägel hier. Aber nur kleine für Bilder und sowas!
+815| Nee, ich bräuchte schon so richtig große Nägel. So um die fünfzehn Zentimeter!
+816| Füünfzeeen? Was vorhast, Karsten?
+817| Für unser neues Jugendzentrum.
+818| Ah, ich weiß! Mein Sohn erzählen! Gut, ich kann bestellen die Nägel auf morgen! Kosten zwölf Mark.
+819| Sin' große Nägel!
+820| Da haben Sie recht.
+821| (Verdammt, wie soll ich denn an das viele Geld herankommen!)
+822| gSoll ich bestelle?
+823| Ja, bitte. Sobald ich morgen das Geld habe, komme ich hier vorbei!
+824| Ist gut, Karsten.
+825| Tschüß, Herr Hajem!
+826| üTschüß, Karsten.
+827| Guten Tag. Kann ich Ihnen helfen bei einkaufen?
+828| Kaufen? Bei Türken hab ich noch nie gekauft. Wenn mir was gefällt, nehm ichs mit. Verstehste Alter!
+829| Was wegnehmen? In meine Geschäft?
+830| Ist schon ein Klasse-Laden. Richtig geil. Wäre schade, wenn wir hier mal aufräumen müßten.
+831| Was soll das heißen? Du willst drohen?
+832| Drohen? Ich? Nee! Ich will nur Rabatt für den Schnaps hier.
+833| 100 Prozent.
+834| Und sorg dafür, daß Du bald wieder neuen Raki hast.
+835| Hör sofort auf. Wer kauft bei mir, bezahlt. Auch für kaputte Sachen.
+836| Bei Türken zahle ich nie. Meine Freunde auch nicht. Wir sollten dich öfter besuchen. Vielleicht wirst Du dann netter.
+837| eHeh, Frank, was soll der Scheiß? Bist Du verrückt geworden? Laß doch die Flaschen ganz.
+838| Du hier? Halt dich da raus! Sind doch nur Kanaken!
+839| Da triffst Du's aber haarscharf. "Kanake" heißt "Mensch". Der Begriff stammt von Hawai, weißte? Südsee, Macker! Palmen! Aber so was geht wohl nicht in deine Birne.
+840| Nöl nich' rum. Die haben hier eben nichts zu suchen.
+841| Und was suchst Du hier? Mensch, Du stinkst ja auch schon wieder nach Alkohol. Hätt ich mir denken können, wie Du rumlaberst. Hau bloß ab!
+842| Mann bist Du ätzend. Du trinkst wohl immer noch Kakao. Ich mach mich vom Acker. Und Du hast nichts gesehen, sonst wirds verdammt heavy für dich!
+843| Das ist Verbrecher!
+844| gMacht alles kaputt und droht. Kennst Du den Verrückte?
+845| Nee, ich bin gerade erst gekommen.
+846| Vielleicht. Ich weiß nicht so genau.
+847| Leider ja. Ist aber nicht mein Freund!
+848| Du mußt doch gesehen habe? Willst mich verschaukeln? Warum deckst Du den?
+849| Ich deck den doch gar nicht. Ich hab nichts gesehen, ehrlich! Ich will nur die Nägel abholen.
+850| Und ich geb dir die Nägel nicht. Kauf woanders oder erinnerst dich. Und jetzt raus!
+851| üIch geh ja schon!
+852| Was soll heißen? Du gesprochen mit dem Verrückte!
+853| Ja, aber vielleicht hab ich mich ja auch geirrt.
+854| Erzähl mir nix. Du jung. Du gute Augen. Und der auch sprechen mit dir.
+855| Man muß sich aber auch nicht in alles einmischen.
+856| Ahh? Muß man nicht? Hast Du etwa Angst?
+857| Nein! Doch! Ach, ich weiß nicht. Tut mir leid. Ist ein ganz mieser Typ aus meiner Klasse. Zieht mit Rechtsradikalen rum. Und trinkt. Der hat immer Streß mit seinen Alten.
+858| Glaubst Du, er wiederkommt?
+859| Nein. Der hat jetzt mächtig Schiß. Stark ist der nur mit anderen. Wollen Sie ihn anzeigen?
+860| Vielleicht, der hat soviel Angst, daß er nicht wiederkommt. Ich zeig ihn nicht an, nicht diesmal, aber...
+861| Das nächste Mal?
+862| Hier deine Nägel sind.
+863| Danke. Im Jugendzentrum warten schon alle drauf.
+864| Können meine Söhne auch da kommen?
+865| Warum nicht? Da kann jeder kommen. Und mithelfen kann auch jeder.
+866| Sind die Nägel so richtig?
+867| Danke. Ich glaube schon. Sonst bring ich sie gleich wieder zurück.
+868| Gut. Du siehst Verrückte manchmal?
+869| Kann sein. Wieso?
+870| Sag ihm, ich nicht anzeigen heute. Aber wenn nochmal Stunk macht, dann ich gehe zu Polizei.
+871| Okay! Vielleicht hilfts wirklich. Find ich riesig von Ihnen. Tut mir wirklich leid, was passiert ist.
+872| Hier, Ihr Geld.
+873| Danke. Hier acht Mark zurück.
+874| Danke. Bis neulich.
+875| Tschüß Karsten!
+876| üUnd komm ruhig mal wieder hier vorbei.
+877| Und was ist das für ein Typ?
+878| Einer aus meiner Klasse. Ziemlich mies. Läuft mit Rechtsradikalen rum. Und trinkt immer. Der hat Streß mit seinen Alten.
+879| Glaubst Du, der kommt wieder?
+880| Nein. Der hat jetzt mächtig Schiß. Wollen Sie ihn nun anzeigen?
+881| Vielleicht, der hat soviel Angst, daß er nicht mehr wiederkommt. Ich zeig ihn nicht an, nicht diesmal, aber...
+882| Ich werds ihm ausrichten! Find ich riesig von Ihnen. Tut mir wirklich leid, was passiert ist.
+883| Hier deine Nägel, Karsten.
+884| jHier, Ihr Geld.
+885| Ich dir schenken die Nägel, brauchst nicht zu zahlen. Ich finde Zentrum eine gute Idee von euch.
+886| Vielen Dank! Find ich echt super von Ihnen. Tschau!
+887| Tschüß Karsten. Und komm ruhig mal wieder einmal bei mir vorbei.
+888| üMach ich gerne, Herr Hajem!
+889| gWieder da, Karsten? Jetzt was gesehen?
+890| Ja. Sie haben ja Recht. Aber der ist aus meiner Klasse.
+891| Ist Freund von dir?
+892| Nein! Im Gegenteil. Ist ein ziemlich mieser Typ. Zieht auch ständig mit Rechtsradikalen rum und säuft. Hat Streß mit seinen Alten.
+893| Ahh, und Du hast Angst? Schaust weg, weil Angst, ja? Ich kann verstehen.
+894| Stimmt. Aber richtig ist es nicht. Tut mir leid.
+895| Hauptsache, Du ehrlich zu mir. Ist ja nicht viel passiert vorhin. Hier deine Nägel sind!
+896| Danke. Ich glaube schon. Sonst bring ich sie gleich zurück.
+897| Sag ihm, ich nicht anzeigen heute. Aber wenn nochmal Stunk macht, dann ich gehe zu Polizei.
+898| Okay, vielleicht hilfts wirklich.
+899| Hier, ihr Geld.
+900| Hier, acht Mark zurück.
+901| Danke. Bis neulich.
+902| üWiedersehen Karsten.
+903| gGuten Tag, Herr Hajem! Ich brauch ein paar türkische Süßigkeiten. Ich kenne mich aber damit nicht aus.
+904| Macht gar nichts Karsten. Ich helfe gerne. Sind für dich?
+905| Nein, für Sefa, den Libero. Der liegt im Krankenhaus.
+906| Das ist eine böse Geschichte. Hoffentlich Sefa, der kommt durch.
+907| Das müssen Verrückte gewesen sein.
+908| Viele Verrückte heute. Wenn ich nach Deutschland gekommen bin, dann wir nie hatten Angst.
+909| Wann war das?
+910| War Anfang der 60er Jahre. Ich und meine Frau. Dann Söhne sind hier in Deutschland geboren
+911| Ich weiß. Ein Freund hat neulich einen von denen ziemlich angerempelt.
+912| Er sich entschuldigt hat. Hat Hakan nicht verstanden, wenn der was gesagt hat.
+913| Der Jörg ist ziemlich spontan. Auch anderen gegenüber.
+914| Ist gut jetzt. Auch Hakan - hätte besser aufgepaßt, wenn er aus mein Geschäft gelaufen. Hast Du Besoffene wieder gesehen?
+915| Kommt nicht oft vor bei deutsche Kunden so was.
+916| Kaufen viele Deutsche hier?
+917| Klar. Kaufen Spezialitäten, die nur bei mir zu haben.
+918| Eigentlich komisch, daß man solche Sachen haben will, aber nicht die Menschen, die sie herstellen.
+919| Viele vielleicht nur Angst vor Fremdheit. Bei uns, wir mögen Griechen nicht. Aber alle essen Oliven hier aus Griechenland - auch wir.
+920| Hier hab ich "Lokum"! Das ist "Türkische Honig"! Den kannst Du kaufen Sefa. Essen die meiste Türken sehr gerne.
+921| Danke, Herr Hajem. Was kostet das?
+922| Ich dir schenken für Sefa.
+923| Danke, Herr Hajem. Aber das ist ein Geschenk und dafür möchte ich auch bezahlen.
+924| So? Ich verstehen, Karsten. Da hast Du recht. Das macht vier Mark.
+925| Bitte sehr, Herr Hajem.
+926| Danke, Karsten.
+927| Tschau, Herr Hajem.
+928| Das ist Herr Hajem, ein türkischer Ladenbesitzer.
+929| Sehen wie Feigen aus.
+930| Ich mag das Zeug nicht.
+931| Ich kann doch Herrn Hajem nicht einfach die Feigen wegfressen!
+932| Das ist ein süßes Zeug aus Sesam, schmeckt unheimlich gut.
+933| Nee, heute nicht.
+934| Dazu müßte ich's erst kaufen.
+935| Da sind 'ne Menge Nahrungsmittel und so drin aufgestapelt. Olivenöl, Rindfleischdosen und noch massig anderes Zeug.
+936| Was soll ich mit dem Regal?
+937| Ein Regal mit irgendwelchen Lebensmitteln und anderen Sachen. Tomatenmark, Erbsen, Oliven, Wasserflaschen und so weiter.
+938| Ich sehe nichts, was ich gebrauchen könnte.
+939| Sehen wie Melonen aus.
+940| Muß jetzt nicht sein.
+941| Ich kann doch Herrn Hajem nicht einfach die Melonen wegfressen!
+942| Das ist eine türkische Fahne. Wahrscheinlich als Erinnerung.
+943| Die gehört Herrn Hajem.
+956| ####dcghighhhhIK ##EcdhhighhhhHI
+957| hhgh@BB@BGEG  DDihhh@BB@BGEGZZZZihhh@BB@BGEGZZZZihhh@BB@BGEGZZZZihhg@BB@BGEGZZZZihhh@B
+958| iHGGaGGIIIIIIiiiiIHH HHIÄPiiii
+962| Mensch Karsten, da bist Du ja. Du, ich hab Riesenterror zu Hause. Meine Alten wollen mich unbedingt in die Lehre stecken.
+963| Und? Was ist so schlimm daran. Ich bin nächstes Jahr dran.
+964| Bei dir ist das ja auch was anderes. Du willst das ja auch. Versteh ich ja. Bist ja dann auch viel flüssiger als jetzt.
+965| Du tickst wohl nicht richtig. Deshalb doch nicht. Ich bin eben technisch begabt. Und in der High-Tech-Fabrik, die jetzt fertig ist, hab ich wahrscheinlich die Chance, das absolut Modernste von der Pike auf zu lernen.
+966| Komm runter vom Baum. Hab ich doch nicht so ernst gemeint. Ich wollte nur sagen, ich würde eben gerne weiter zur Schule gehen. Vielleicht aufs Gymnasium.
+967| Du? Wo Du seit Jahren am Abgrund entlangschrappst? Haste jedenfalls immer erzählt.
+968| Stimmt schon. Aber seit ein paar Monaten hab ich echt Bock auf Schule.
+969| Du meinst wohl auf Nicole. Will die nicht auch aufs Gymnasium?
+970| Kann sein. Ist ja auch egal. Wenn meine Alten blocken, läuft eh nichts.
+971| Vielleicht können wir mal mit meinem Lehrer, dem Becker, sprechen. Den finden deine Eltern doch auch gut. Dein Bruder hatte den früher mal.
+972| Den kenn ich auch noch. Entschuldigt, wenn ich mich so einfach einmische. Ich hab euer Gespräch gehört. Der Becker war richtig Klasse. Wenn eine von uns ein Problem hatte, in der Schule oder mit den Eltern, der hat immer irgendwie geholfen.
+973| Irgendeiner von Eurer Clique hat mir gesagt, der ist jetzt trotz der Ferien immer mal wieder kurz in der Schule.
+974| Vielleicht muß der nachsitzen.
+975| Deine Witze waren auch schon mal besser.
+976| Ich wollts euch nur sagen. Und Tom, laß die Ohren nicht hängen. Wenn Du echt weiter zur Schule...
+977| ...gehen willst, gibts sicher auch eine Möglichkeit dazu - mit oder ohne Nicole.
+978| Jetzt muß ich aber schleunigst nach Hause, sonst gibts noch mehr Zoff.
+979| üUnd den kann ich jetzt überhaupt nicht brauchen.
+980| eHallo, Anja.
+981| Hallo, Karsten.
+982| Na, wie läuft denn der Laden?
+983| Heute schon jemand dagewesen?
+984| Nicht viel los. Von deinen Kumpels war heute auch keiner da.
+985| Nee, niemand von deiner Blase.
+986| Na, dann geh ich jetzt mal wieder!
+987| Machs gut, Karsten!
+988| Machs besser, Anja.
+989| Na, alles klar heute?
+990| Schon jemand gesehen?
+991| Es geht einigermaßen. Aber deine Kumpels hab ich heute noch nicht gesehen.
+992| Niemand, den Du kennst.
+993| Nun, dann werde ich jetzt mal wieder weiterziehen!
+994| Wie gehts uns denn heute?
+995| War heute jemand da?
+996| Keine Ahnung, wie's dir geht, aber mir gehts eigentlich gut. Von deiner Blase hab ich heute aber noch niemanden gesehen.
+997| Nee, ich hab keinen von deinen Kumpels ausgemacht.
+998| Na, dann werde ich jetzt mal wieder abzischen!
+999| Bleib sauber!
+1000| fIch weiß nicht, worüber ich jetzt mit Anja sprechen soll!
+1001| eDas wird hier sicher wieder voll heute abend.
+1002| fWo bloß Mike ist?
+1003| eAch Du grüne Scheiße! Da ist ja Frank. Und seine ekligen Kumpels sind auch da. So kann man mit dem sicher nicht reden!
+1004| Guckt mal Männer, die Ratte, die mich bei dem Türken angemacht hat. Schmeißt ihn raus. Ausländerfreunde brauchen wir hier nicht.
+1005| Mensch, Du warst doch besoffen, da rumzurandalieren. Außerdem...
+1006| Ich hab dich nicht angemacht!
+1007| Ich hab dich nicht verpfiffen!
+1008| Übrigens zeigt der Hajem dich nicht an!
+1009| Nee? Und weshalb haben wir jetzt keinen Freischnaps?
+1010| Die Türken stinken euch! Aber ihren Schnaps trinkt ihr?
+1011| Schnaps ist Schnaps. Da schaun wir nicht auf den Paß!
+1012| Woll'n doch mal sehen, was Du von der Dröhnung verträgst.
+1013| Streitet euch doch draußen!
+1014| Laßt mich in Ruhe!
+1015| üIch trink nicht mit euch. Und ich gehe auch.
+1016| Hast wohl die Hosen voll, was? Für Verräter gibts 'ne Spezialbehandlung.
+1017| Vor euch hab'ich keine Angst. Ihr blast euch ja doch bloß auf.
+1018| Du Muttersöhnchen! Pfeifst dir wohl im Dunklen Mut zu!
+1019| Mal gucken, wie der pfeift, wenn der mal getreten wird.
+1020| Verräter kann ich auch nicht leiden!
+1021| Was heißt Verrat? Randale bleibt Randale.
+1022| üAber ich geh ja schon.
+1023| Hilft dem Türken aber nichts. Wenn wir wollen, machen wir Schaschlik aus dem.
+1024| Laß den doch in Ruhe. Der will doch überhaupt nichts von dir.
+1025| Uns reichts, daß der hier rumstinkt und rumschmarotzt.
+1026| Laßt uns erst mit dem hier spielen und dann mit dem Türken.
+1027| Der Türke wird schon seine Gründe haben zu kneifen. Hat vielleicht selbst Dreck am Stecken.
+1028| Ihr rafft überhaupt nichts. Und von euch laß ich mich nicht weiter anmachen. Außerdem hab ich wesentlich wichtigere Dinge zu tun... Hör mal Anja, ist Mike hier?
+1029| Du rufst jetzt wohl nach deinem Kindermädchen.
+1030| Der braucht wohl 'ne Abreibung. Mischen wir den Laden mal richtig auf.
+1031| Laßt euch doch von den paar Typen den Abend nicht versauen. Was die mit mir und dem Türken machen, machen die auch mit euch.
+1032| Du brauchst jetzt mal dringend was aufs Maul.
+1033| Und wer sich sonst noch muckt, kann sich gleich daneben legen.
+1034| Guckt mal, diese Bürgersöhnchen. Kneifen alle den Schwanz ein.
+1035| Ich könnte mich beölen. Die machen sich doch alle ins Hemd. Richtige Softies. Leute, schmeißt ihr doch den Karsten raus. Wir machen uns an so was doch nicht die Hände an dem Typen dreckig.
+1036| Leute, da hört ihr's! Die Idioten trampeln auf euch rum, und ihr sollt ihnen auch noch die Hände küssen. Ihr seid doch keine Schafe. Kriegt denn keiner die Zähne auseinander?
+1037| Recht hat der Karsten. Das lassen wir uns nicht bieten. Die sollen abdampfen.
+1038| Mensch, wir sind doch viel mehr als die. Die sollen den Abflug machen.
+1039| Haut den Glatzen auf die Tatzen. Wir wollen Spaß, keinen Terror.
+1040| Immer schön cool bleiben Leute, war doch nicht so gemeint...
+1041| Werdet bloß nicht abartig. Wir haben bloß rumgeblödelt.
+1042| Dreht bloß nicht ab. Wir wollen keine Randale.
+1043| Mann, nervt mich das alles. Macht doch, was ihr wollt. Ich hab auf so was echt bald keinen Bock mehr.
+1044| Entweder ihr checkt das jetzt und seid friedlich oder ihr macht 'ne Biege. Stimmt doch, Leute?
+1045| Die sollen die Flatter machen!
+1046| Die sind doch fertig!
+1047| Dicke Backen und nichts im Kopf!
+1048| Laßt die doch. So klein passen die auch noch unter die Theke!
+1049| Das hast Du Klasse gemacht, Karsten.
+1050| oDas war ganz schön heiß. Hätte auch schief gehen können.
+1051| Stimmt! Ich wollte schon fast die Bullen rufen. Aber wenn einer sich traut was zu sagen, hat er schon fast gewonnen. Jedenfalls wenn er wie Du die anderen weckt. Die hast Du ja richtig an der Ehre gepackt.
+1052| Trotzdem, für heute reichts mir. Eigentlich suche ich den Mike.
+1053| Da kommst Du zu spät. Der ist mit Jörg unterwegs. Zur neuen Lehrstelle, glaub ich.
+1054| Kriegst Du mit denen nachher keinen Ärger?
+1055| Bis jetzt noch nie. Die wissen, dann brauchen 'se nicht mehr hier aufzutauchen. Sonst gehts ja auch mit denen. Möchte wissen, was die heute gestochen hat.
+1056| Die merken vielleicht, daß sie bei den meisten immer mehr abstinken. Aber ich muß jetzt. Tschau, Anja.
+1057| fDas laß ich mir doch von den Typen nicht gefallen!
+1058| eGuckt mal Männer, die Ratte, die mich bei dem Türken angemacht hat. Da ist er schon wieder!
+1059| Mensch, Frank! Ich hab dir doch vorhin schon die Sache erklärt...
+1060| Vor euch hab ich keine Angst. Ihr blast euch ja doch bloß auf.
+1061| Anja hat mir gesagt, daß Du der Karsten bist. Du willst mich sprechen?
+1062| Stimmt. Ich lauf mir schon den ganzen Tag die Hacken ab, um Sie zu treffen.
+1063| Sag Mike zu mir, und dann sag mir kurz, um was es geht. Ich hab jetzt nicht viel Zeit. Aber heute abend können wir länger miteinander reden.
+1064| Ich hab totalen Streß mit meinem Alten. Der sitzt ständig vor der Glotze... ...quatscht den größten Blödsinn... ...über Gott und die Welt und...
+1065| Mensch Karsten, ich will ja nicht unhöflich sein. Aber hast Du's nicht für jetzt ein klein bißchen knapper?
+1066| Okay. Wir haben uns über die "Fabrik" gestritten, über die Ausländer, und wie er mit der Mutti umgeht. Und der Jörg meint, Sie...
+1067| * Räusper! * Du könntest mal mit meinem Vater reden.
+1068| Wenn der Jörg das meint. Aber Scherz beiseite: Heute abend paßt das ganz gut. Irgendwann gegen sieben am besten. Ist dein Vater dann da?
+1069| Normalerweise ja. Ist heute auch 'ne gute Zeit. Da läuft ausnahmsweise der Kasten noch nicht. Weils da kein Quiz gibt.
+1070| Okay, dann machs mal gut.
+1071| üDanke Mike.
+1072| eSo, da bin ich.
+1074| Okay, ich weiß, daß Du nicht so viel von mir hältst, aber...
+1075| * Schluck! * Ich hab 'n großes Problem!
+1076| Wir haben alle unsere Probleme!
+1077| Leider hab ich nicht viel Zeit.
+1078| Okay, dann schieß mal los!
+1079| Scheiße, machs mir doch nicht so verdammt schwer.
+1080| Ich brauch nur ganz kurz!
+1081| Es ist wegen meiner Kumpels und so...
+1082| Die Typen, mit denen Du letztens hier warst?
+1083| Ich bin seit kurzem nicht mehr mit denen zusammen!
+1084| Haben sie dich rausgeworfen?
+1085| Dann erzähl mal, was los war!
+1086| Nein, ich bin gegangen.
+1087| Na ja, ich hab mit dem Jörg mal über so 'n paar Dinge gequatscht. Unter anderem über die Bogenstraße und so.
+1088| Der Jörg hat mir die CD zurückgegeben und mir so 'n Spruch von dir gesagt...
+1089| Was hab ich denn gesagt?
+1090| Na ja, daß, solange solche Lieder gesungen werden, bei uns auch...
+1091| Häuser abbrennen?
+1092| Genau. Und da hab ich an die Sache mit Sefa Erer denken müssen. Und an den Scheißdreck, den ich beim Türken abgezogen habe.
+1093| Und deine Kumpels?
+1094| Ich hab denen einfach abends gesagt, ich steige jetzt aus.
+1095| Na ja, der eine wollte mir sofort was aufs Maul hauen... Aber die andern haben nur gesagt, ich soll verschwinden.
+1096| Und was jetzt?
+1097| Scheiße, ich weiß nicht. Jetzt kenn ich doch außer dem Jörg fast keinen mehr. Und jetzt, wo der arbeitet, da hat er so wenig Zeit.
+1098| Und wie soll ich dir helfen?
+1099| Und wie sieht's zu Hause aus?
+1100| Dann komm doch mit zu uns!
+1101| Weiß nicht. Ist vielleicht auch zuviel von dir verlangt.
+1102| Machst Du Witze? Du weißt doch, daß alle "Prolo" zu mir sagen... Kein Vater und mit meiner Mutter komm ich überhaupt nicht klar...
+1103| Wer ist uns?
+1104| Na, die vielen anderen in der Stadt, die jetzt das Jugendzentrum bauen.
+1105| Das kann ich nicht!
+1106| Versprich mir, daß Du ganz ruhig bleibst?
+1107| Laß erst mal hören.
+1108| Okay, ich versprechs.
+1109| Nee, dann sag ich nichts!
+1110| Ich hatte damals so 'ne Idee, wie wir euch stören könnten!
+1111| Ja, mit Buttersäure.
+1112| Was so stinkt wie Kotze?
+1113| Ja. Ich hatte so 'n Glas von dem Zeug in der Schule geklaut...
+1114| Bist Du irre, oder was?
+1115| Hey, bleib ruhig und laß mich erst mal ausreden.
+1116| Okay, red weiter.
+1117| Das Zeug ist in 'nem alten Schuppen im Wald versteckt.
+1118| Meine Ex-Kumpels wollen das Ganze heute abend steigen lassen.
+1119| Du meinst, die schmeißen das Ding ins Jugendzentrum 'rein?
+1120| Ja, so was in der Art.
+1121| Ganz im Ernst?
+1122| Die machen das bestimmt.
+1123| Sag mal, haben die auch was mit der Bogenstraße zu tun?
+1124| Nee, das glaub ich nicht. Aber zugeschaut ham'se und fanden das wohl auch ganz geil.
+1125| Total krank!
+1126| Mir is' es auf jeden Fall irgendwie zu viel geworden. Ich will nicht irgendwann mal so weit runterkommen, jemanden abzufackeln!
+1127| nMhh... Und was jetzt?
+1128| Ich hab den Schlüssel von dem Schuppen mit der Buttersäure.
+1129| Ich geb ihn dir, weil ich mich nicht alleine in den Wald traue...
+1130| Angst vor'm bösen Wolf?
+1131| Idiot. Wenn mich meine Ex-Kumpels dabei erwischen, dann gehts mir dreckig!
+1132| Scheiße, ich weiß, daß es blöd ist, aber ich trau mich eben nicht! Nimm den Schlüssel oder nimm ihn eben nicht, Mann!
+1133| Okay, gib ihn her.
+1134| Dann sollte ich wohl mal schleunigst losgehen!
+1135| Ja, was denn noch?
+1136| Der Schuppen liegt ziemlich versteckt im Wald.
+1137| Ich kann dir 'ne Karte malen, wenn Du was zum Zeichnen hast.
+1138| Nee, ich finde den Weg schon alleine.
+1139| Mist, ich hab gerade nichts bei mir.
+1140| eNa, hast Du was?
+1141| Nee, aber mir fällt schon noch was ein!
+1142| eIch bräuchte noch 'n Stift oder so was.
+1143| Ich werd einen für dich auftreiben.
+1144| eHast Du was, wo ich die Karte draufmalen könnte?
+1145| Da ist ein Kugelschreiber.
+1146| Gut. Jetzt brauch ich nur noch 'n Fetzen Papier.
+1147| Hier kannst Du auf die Rückseite zeichnen.
+1148| Okay, dann brauch ich nur noch 'nen Bleistift oder so.
+1149| War noch was?
+1150| "Erbsensuppe von gestern?"
+1151| eHättest Du mal 'n Kuli oder was anderes zum Schreiben?
+1152| Danke, Anja.
+1153| Gern geschehen.
+1154| eOkay, gib mal her.
+1155| Wo ist der Schuppen denn?
+1157| Ich seh schon...
+1158| Und da durch den Wald!
+1160| Ganz gut versteckt.
+1161| Hier ist die Karte.
+1162| Dann geh ich mal.
+1163| Das ganze Teil tut mir echt leid, Karsten.
+1164| Hey, bei uns hat jeder die Chance, noch mal ganz von vorne anzufangen, klar?
+1165| Danke, Mann.
+1166| üFind ich geil von dir!
+1167| fIch glaub nicht, daß Frank damit 'ne Karte zeichnen kann!
+1168| Ich hab doch schon genug mit Tom herumgequatscht.
+1169| Das ist Anja, die "Chefin" vom Monopol.
+1170| Ein Gast eben.
+1171| Sieht nicht so aus, als hätte der Bock zu quasseln.
+1172| Zwei Typen eben.
+1173| Nee, ich will die beiden nicht stören.
+1174| Mike, der Streetworker.
+1175| dTag Herr Becker. Was tun Sie denn in den Ferien hier?
+1176| Das könnte ich dich auch fragen, Karsten.
+1177| Ist reiner Zufall, daß ich hier vorbeikomme. Ich hab mich gerade mit einem Freund hier in der Nähe getroffen, der Probleme hat.
+1178| Und? Hast Du ihm helfen können?
+1179| Weiß ich nicht. Der möchte gerne aufs Gymnasium. Seine Alten wollen aber, daß er eine Lehre macht.
+1180| Kenne ich deinen Freund?
+1181| Kann sein. Tom Hamacher heißt der. Ist eine Klasse über mir. Sein Bruder war mal bei Ihnen in der Klasse. Ein Streber ist der nicht. Hat eine Ehrenrunde hinter sich. Jetzt will er es aber wissen.
+1182| Wenn Du willst, kannst Du ihn ja in den nächsten Tagen mal mitbringen. Vielleicht kann ich ihm helfen. Die Eltern sind doch ganz vernünftig, wenn ich mich richtig erinnere.
+1183| Sind Sie denn jetzt ständig hier?
+1184| Nicht immer, aber immer mal wieder. Du hast ja mitbekommen, wie in der Woche vor den Ferien die ganze Wand dahinten so verschmiert worden ist.
+1185| Sieht wirklich ein bißchen übel aus. Aber so grau, wie die vorher war, muß die doch auch nicht wieder werden. Oder? War ziemlich trostlos.
+1186| Da hast Du recht. Wären jetzt nicht Ferien, könnte ich sie mit euch übermalen und gleichzeitig könnten wir über diese Sprüche reden.
+1187| Die hab ich mir noch gar nicht so genau angeguckt. Sowas finden Sie ja überall.
+1188| Grafitti können toll sein. Jedenfalls einige. Aber die Sprüche da hinten sind saudumm und gefährlich. Die müssen weg. Und das bald.
+1189| Vielleicht können wir Ihnen ja doch noch helfen. Ein paar von uns sind hiergeblieben. Wir bauen die alte Fabrikhalle zu einem Jugendzentrum um.
+1190| Aber dann habt ihr ja sicher keine Zeit?
+1191| Doch. Nicht immer, aber immer öfter...
+1192| * Grins! * Zum Beispiel, wenn uns das Material ausgeht. Haben Sie eigentlich Farbe?
+1193| Ich müßte eigentlich noch welche haben. Kannst Du auch welche besorgen?
+1194| Das wäre prima.
+1195| Mit den anderen kann ich ja überlegen, was auf die Wand paßt! Grafittimäßig und so, mit 'n paar Gags. Tschau Herr Becker.
+1196| üMachs gut Karsten.
+1197| dAnscheinend keiner da...
+1198| dGähnende Leere, wohin das Hühnerauge schaut!
+1199| dKein Mensch zu sehen...
+1200| dTagchen, Herr Becker!
+1201| Tag, Karsten. Du hast wohl richtig Heimweh nach der Schule? Kommt ihr mit der Fabrik weiter?
+1202| Läuft wie geschmiert. Immer mehr Leute helfen uns. Sogar 'ne Lichtorgel haben wir schon gestiftet bekommen.
+1203| Glück muß der Mensch haben. Könnte ich auch gebrauchen. Die Farbe, die ich mitgebracht habe, ist völlig vertrocknet. Ich habe den Eimer im letzten Herbst wohl nicht richtig verschlossen.
+1204| Wo ich eh schon hier bin, kann ich mich auch gleich mit den Problemen auseinan- dersetzen, die hinter den Sprüchen stecken. Ich denke, daß ich in der Bibliothek einiges dazu finde.
+1205| Ich hab mir übrigens was ausgedacht. Da gabs so 'n Plakat, das hatte mir mal ganz gut gefallen.
+1206| Und was war da drauf?
+1207| So Sprüche wie "Dein Christus ein Jude, dein Auto ein Japaner" und andere ganz ähnliche Vergleiche.
+1208| Das habe ich schon mal gesehen.
+1209| Aber 'n Auto hat keiner von uns und auch die anderen Vergleiche passen nicht ganz. Ich hab dann einfach neue Texte gemacht.
+1210| Mensch Karsten, so kenne ich dich gar nicht. Wenn Du immer soviel Interesse zeigen würdest, könntest Du noch besser stehen.
+1211| Ach, Herr Becker, muß ja nicht sein. Außerdem, die Geschichte hier geht mir echt unter die Haut. Und den meisten, mit denen ich darüber geredet habe, auch.
+1212| Dann wird ja was Vernünftiges dabei herausgekommen sein. Ich laß mich von dir überraschen.
+1213| Ich muß dann wieder, Herr Becker!
+1214| dHallo, Herr Becker!
+1215| Na, Karsten.
+1216| Haben Sie schon neue Farbe?
+1217| Leider nein.
+1218| Vielleicht kann ich ja irgendwas deichseln.
+1219| üDas wäre nett.
+1220| dNa, Karsten, hast Du schon was "gedeichselt"?
+1221| Zur Not muß ich eben welche in der Stadt besorgen.
+1222| Lassen Sie mich erst noch mal weitersehen.
+1223| dGlück gehabt?
+1224| Leider nicht. Aber ich geb nicht so schnell auf.
+1225| üDas finde ich toll von dir.
+1226| fSo, das wäre gebongt. Hätte nicht gedacht, daß das so leicht ging. Aber mit der Farbe vom Strubick war das wirklich ein Klacks.
+1227| gDer Becker scheint ja noch dazusein.
+1228| dHallo Karsten! Ich wollte gerade nach Hause gehen. Wie siehst Du denn aus? Hast dich aber mächtig vollgekleckert.
+1229| Ich wollte möglichst schnell fertig sein: Ging dann eben was daneben! Wollen Sie mal sehen? Die Grafitti kann ja noch jemand nacharbeiten... ... 'n richtiger Künstler bin ich schließlich nicht!
+1230| Ich schau mir die Wand gleich an. Aber hier ist erst einmal ein Verstärker für Eure "Fabrik". Der hat 'ne kleine Macke. Ist aber sonst noch richtige Qualitätsarbeit.
+1231| Das find ich geil!
+1232| Du meinst, das findest Du toll.
+1233| Klar Herr Becker: Ist mir nur so rausgerutscht. Ist wirklich 'ne astreine Action von Ihnen.
+1234| Na, dann bin ich aber mal auf deine tollen Sprüche gespannt. Oder sind die etwa auch "geil"?
+1235| Klar Herr Becker, die fetzen richtig rein.
+1236| Dann hast Du ja schon einen Teil der Aufgaben gemacht, die ihr im neuen Schuljahr bekommt! So nach dem Motto: "Nur blöde Sprüche, oder steckt mehr dahinter?"
+1237| Find ich prima! Zu Hause krieg ich davon auch 'ne ganze Menge zu hören.
+1238| Wir sprechen noch darüber Karsten. Aber jetzt muß ich nach Hause. Meine Frau wartet mit dem Essen.
+1239| üTschau Herr Becker!
+1240| dGuten Abend, Herr Becker!
+1241| Na Karsten, noch unterwegs?
+1242| Immer im Dienst, Herr Becker. Haben Ihnen unsere Sprüche gefallen?
+1243| Ja, die sind ja richtig originell. Was hast Du denn da unter dem Arm?
+1244| Ich hab hier 'ne Kiste mit Flugblättern und Aufklebern, die ich gefunden hab.
+1245| Und die lagen einfach so rum?
+1246| Kann man nicht so direkt sagen. Sie kennen doch die alte Villa drüben im Park. Da treffen sich die Rechten und die Typen, die mit denen rumhängen. Da hab ich's her.
+1247| Woher weißt Du das alles?
+1248| Das möchte ich Ihnen nicht sagen. Sie sollten das auch schnell wieder vergessen. Seit die Sache mit dem Hausbrand in der Bogenstraße passiert ist, geht mir nämlich ganz schön die Muffe.
+1249| Mensch Karsten, wenn das echt Kriminelle sind, dann laß lieber die Finger davon. Das ist 'ne Sache für die Kripo.
+1250| Da paß ich schon auf!
+1251| So? Kennst Du die Typen etwa?
+1252| Die gehen mir meistens ziemlich auf 'n Geist!
+1253| Manchmal denk ich, das sind arme Schweine!
+1254| Die gröhlen ständig nach dem Führer rum!
+1255| Die haben alle Zoff zu Hause, und Streß in der Schule. Oder in der Lehre. Die leben auf 'nem anderen Stern. Außerdem wollen die immer 'nen starken Mann, der alles regelt.
+1256| Das ist schlimm.
+1257| Woher kommt so was eigentlich?
+1258| Da gibt's tausend Bücher drüber. Kurz gesagt: Wer das so will, will Verantwortung abschieben.
+1259| Und wenn den Leuten dann irgendwann die Richtung nicht mehr paßt?
+1260| Dann wird stramm gestanden..
+1261| Aber Ordnung muß doch sein? Sonst ist doch nur Chaos.
+1262| Ihr habt doch auch einen "Häuptling" bei euch im Jugendzentrum?
+1263| So 'ne Art - den Klaus. Der ist schon älter. Vom Jugendamt. Aber 'n Klassetyp. Wir bestimmen da alles mit - jedenfalls das meiste.
+1264| Und? Kann der machen, was er will?
+1265| Also, meistens schon.
+1266| Na ja, nicht immer.
+1267| Weil wir's gutfinden.
+1268| Manchmal kommt sein Chef.
+1269| Meistens kriegt der Klaus das hin. Selbst wenn sein Boß sagt: "So geht das aber nicht." Wegen der Gesetze, oder wegen irgendwelcher Stadträte.
+1270| Und wie kriegt der Klaus das hin?
+1271| Der kennt sich eben aus. Und dann hat der eben oft die besseren Argumente.
+1272| Da ist übrigens noch so ein Grund, warum so viele nach dem Starken Mann rufen.
+1273| Für viele ist das Leben heute zu kompliziert. Zu Hause, im Beruf, in der Freizeit. Für viele ist die ganze Welt in Unordnung.
+1274| Und deshalb warten viele nur darauf, daß ihnen jemand die Welt erklärt. Je einfacher, je besser. Aber auf die vielen richtig schwierigen Fragen gibt es keine leichten Antworten. Wer das Gegenteil behauptet, lügt, und das meistens mit Absicht.
+1275| Wer für alles Patentlösungen hat, sagt doch eigentlich... "Ich nehme dir das Denken ab: Du mußt nur glauben und tun, was ich dir sage!" Weißt Du, je einfacher die Parole, um so verdächtiger. Je extremer eine Meinung, um so eher verachtet sie die Meinung anderer.
+1276| Also, wenn Sie nächstens sagen, "Das ist alles ganz einfach!", dann glaub ich Ihnen kein Wort.
+1277| Ist genau so gemeint. Laß dich nie überreden, sondern nur überzeugen.
+1278| Schon überredet.
+1279| Klar. Selberdenken ist "geil" -  wenn ich eure Sprache "gecheckt" habe.
+1280| Mann, Herr Becker. Mit Ihnen kann man ja toll reden.
+1281| Keine Blumen, Karsten. Ich muß jetzt nach Hause. Meine Frau wartet mit dem Essen. Tschüß, Karsten.
+1282| üWiedersehen, Herr Becker.
+1283| fDa muß ich erst mal näher rangehen!
+1284| Ziemlich beschissene Sprüche auf dieser blöden Mauer! Dagegen sollte man mal wirklich irgendwas tun!
+1285| Sieht doch schon besser aus! Und ergibt auch viel mehr Sinn.
+1286| Nee! Die Sprüche sind doch geil, wieso noch mal übermalen?
+1287| knprrtutu utpm
+1289| uttuuttt   u[ttsuu
+1290| stttuuts u  [tuu
+1292| mmmorttttttt!  [[ut
+1293| utuu  t[ttttu
+1294| qrsstutttutuuttuttttttt ut  uttttttttuuttro
+1295| mmmmnqrstttuttttttutututttttstt utr!utttttttttttttqnT
+1296| mmmmnnorstutttttsttttuututuuututt  tstttttttttttttuttroT
+1297| ttutttttututtutttutttuttuttsqoorttuttvuuutttuuttutttutuuututts uusttttuttttttttutttsT
+1298| tttsuttttuuuttuttttttttttutttuuuttttt utttttuttutttttstttttT
+1299| tututttttututttttvttttttututtstututtttutttstttttutttstuuututtt tutttuuttttttttttuttkT
+1300| PututttututtutttvDwvvttutttttttutttuuututttuututttttuttuuuutt tututttutttttttttkkR
+1301| Puuutsrrttttuuuvuwwvvtttttttttuttuuuttttutttttutttttttttuuutu tutttttuuttt
+1302| Dutommjmmmosuutvuwuvvvuvtvtttttuttutttttttuuttttuutuuttuts u uttr
+1303| mmotuvuvtvvuvtuuutttttuutttttttttuuttttttttttutt suu rqo
+1304| tttsttttuttrtk FF
+1305| dHallo, Jörg!
+1306| Hallo, Karsten!
+1307| Ich dachte, ich kann Mike hier noch treffen.
+1308| Schiet, da hast Du jetzt aber Pech gehabt. Gerade vor ein paar Minuten ist er gegangen!
+1309| Vielleicht treff ich ihn ja nachher noch im Monopol.
+1310| Wie ist der Job?
+1311| Strubick is' in Ordnung.
+1312| Hups, da kommt er!
+1313| So, Jörg, dann wollen wir mal richtig loslegen.
+1314| Herr Strubick, das ist mein Freund, der Karsten.
+1315| Tag, Herr Strubick.
+1316| Tag, Karsten. Na, wolltest Du mal schauen, ob der Jörg denn noch lebt?
+1317| Eigentlich such ich den Mike und dachte, der wäre jetzt noch hier.
+1318| War er bis gerade eben.
+1319| Na ja, dann geh ich mal am besten wieder.
+1320| Tja, ich muß den Jörg jetzt mal hier ein wenig einführen.
+1321| Tschüß, Karsten. Jörg?
+1322| gJa, Herr Strubick?
+1323| eIch zeig dir jetzt mal, was wir mit alten Lackfarben machen. Die müssen nämlich entsorgt werden, weil die auch zum Sondermüll gehören.
+1324| gWie das Öl?
+1325| Richtig, Jörg.
+1326| fWie fast alles, was in so einer Werkstatt anfällt.
+1327| üIch verzieh mich!
+1328| üIch will hier lieber nicht dauernd stören!
+1329| üIch glaub, es macht keinen guten Eindruck, wenn ich hier immer rumhänge!
+1330| üIch will Jörg nicht in Schwierigkeiten bringen, indem ich hier immer reinplatze!
+1331| dTag, Herr Strubick! Da bin ich nochmal.
+1332| Der Jörg muß gerade hinten aufräumen. Ist was passiert?
+1333| Eigentlich wollte ich Sie mal eben was fragen.
+1334| Sie haben doch sicher auch Sprühfarben und so?
+1335| Ja, habe ich.
+1336| Bei uns in der Schule haben irgendwelche Leute die Wände mit blöden Sprüchen bemalt...
+1337| Das hab ich schon von meinem Sohn gehört.
+1338| Na ja, da ist ein Lehrer von uns, der will die gerne überpinseln...
+1339| Und Du suchst Farbe?
+1340| Seine ist vertrocknet und ich hab versprochen, mich mal umzusehen.
+1341| Find ich toll, daß Du dich in den Ferien um sowas kümmerst.
+1342| Komm doch später mal vorbei, dann sehe ich, was sich da machen läßt.
+1343| Danke, Herr Strubick!
+1344| üIst schon gut, Karsten.
+1345| Mensch, was machst Du denn hier, Karsten? Wenn der Strubick sieht, daß ich die ganze Zeit nur mit dir herumquassle...
+1346| Quatsch nicht so 'n Mist. Ich such den Chef selber!
+1347| Ja, dein Boß will mir ein paar Farben für unsern Schulhof geben.
+1348| Erzähl ich dir später.
+1349| Der Chef ist gerade nicht da. Kommt aber bald wieder zurück.
+1350| Okay, bis später.
+1351| üMachs besser.
+1352| dTag, Herr Strubick! Da bin ich wieder.
+1353| Hallo, Karsten. Hier, mach mal die Taschen weit auf - ich habe da was für dich.
+1354| Soviele Farben? Vielen Dank, Herr Strubick!
+1355| Gern geschehen. Und richte deinem Lehrer einen Gruß aus!
+1356| Das werd ich machen.
+1357| Tschüß, Karsten.
+1358| üWiedersehen, Herr Strubick!
+1359| dMorgen, Jörg! Ist dein Chef da?
+1360| Nee, ist fortgefahren.
+1361| Dann sag ihm doch, der Herr Becker hätte sich sehr gefreut!
+1362| Na, wegen den Farben.
+1363| Das wars dann schon.
+1364| Warte mal, Karsten. Gestern abend hat der Stauf noch seine CD bei mir geholt!
+1365| Ich hab so 'n bißchen erzählt, worüber wir uns unterhalten haben.
+1366| Der Stauf hat irgendein ziemlich heftiges Problem! Der würde sich gerne mal mit dir im Monopol treffen. Meinte, er ruft heute auch mal bei dir an.
+1367| Was hat der denn?
+1368| Keine Ahnung.
+1369| Meinste, das is 'n Trick?
+1370| Nee, der war gestern echt ziemlich fertig.
+1371| Na gut, ich werd mal sehen, was sich da machen läßt.
+1372| Na, dann machs gut.
+1373| üMachs besser, Jörg.
+1374| Herr Strubick
+1375| Das ist Herr Strubick, der Besitzer der Autowerkstatt.
+1377| dTschuldigung, Du bist doch der Sefa Erer?
+1378| Was willst Du denn von mir?
+1379| Was abholen.
+1380| Bist Du der Karsten?
+1381| Freut mich, dich kennenzulernen. Ralf hat mich vorhin angerufen!
+1382| Haben Sie den Bohrer?
+1383| Sag lieber Du zu mir. Das mit dem Schlüssel war echt sehr nett von dir. Der Ralf ist es sonst eher gewohnt, dumm angemacht zu werden.
+1384| Wieso 'n das?
+1385| Na ja, wegen dem Rollstuhl! Letztens hat irgendein dummer Penner ihm gesagt, daß man so jemanden klatschen sollte. Wär ich dabeigewesen, dann hätte der was auf die Fresse gekriegt!
+1386| Was willste da machen?
+1387| Sag mal, Sefa, darf ich dich mal was fragen?
+1388| Aber klar doch.
+1389| Wo hast Du denn so gut Deutsch gelernt? Ich hätte dich jetzt echt nie für 'nen Türken gehalten.
+1390| * Grins! * Meine Verwandten zu Hause glauben auch manchmal, daß ich eher ein Deutscher bin. Mein Türkisch is' nämlich nicht so sonderlich berühmt.
+1391| Ich dachte, Du bist ein echter Türke!
+1392| Gibts denn da keinen Zoff zu Hause?
+1393| Kennst Du zufällig den Herrn Hajem?
+1394| Das ist ein bißchen schwierig. Ich bin 1965 hier in Deutschland geboren und war seitdem immer nur mal auf Kurzurlaub in der Türkei!
+1395| Dann bist Du Deutscher?
+1396| Ich bin irgendwie beides! Ich will auch später mal wieder in meine Heimat zurück, weißt Du? Aber Deutschland ist irgendwie auch so was wie mein Heimatland.
+1397| Das ist echt schwer zu verstehen.
+1398| Ich verstehs manchmal auch nicht. Aber jetzt weißt Du, weswegen ich besser Deutsch als Türkisch kann.
+1399| Nee, Zoff eigentlich nicht. Das mit den Familien ist bei uns auch ganz anders als bei euch. Wenn wir in der Türkei sind, dann laden uns irgendwelche wildfremden Vettern und Onkels zu sich ein...
+1400| Und die kennst Du gar nicht?
+1401| Nee, das sind die Brüder von Vater oder auch von Mutter. Aber ich war letztes Jahr auch für drei Wochen alleine drüben. Da hab ich zehntausend Leute kennengelernt, war total irre.
+1402| Und dein Türkisch?
+1403| Das war halt ein bißchen ein Problem. Aber die wußten ja alle, woher ich gekommen bin!
+1404| Ja, klar. Da kaufen wir immer Fleisch.
+1405| Geschächtetes Fleisch.
+1406| Der Herr Hajem spricht auf jeden Fall lange nicht so ein gutes Deutsch wie Du!
+1407| Mein Vater auch nicht. Für die älteren Leute ist das auch ein bißchen schwieriger.
+1408| Moment, ich heb's auf!
+1409| Toller Anhänger. Ist der aus echtem Gold?
+1410| Nur vergoldet. Den hab ich aus der Türkei.
+1411| Du spielst doch auch Fußball, was?
+1412| Wohnen hier im Haus lauter Türken?
+1413| Kannst Du mir den Bohrer geben?
+1414| Ja, hier im Verein.
+1415| Ich hab dich nämlich schon mal beim Bolzen gesehen. Du bist echt verdammt gut!
+1416| Doch, ganz ehrlich! Du hast doch letzten Sonntag den Ausgleichstreffer geschossen!
+1417| Weil der Rudi saugut vorgelegt hat!
+1418| Der Rudi Schohmberg?
+1419| Ja. Ist 'n toller Kumpel.
+1421| Klar, die ganze Familie! Mein Vater hat das Haus hier vor Jahren gekauft.
+1422| Hat sich dafür auch ganz schön kaputtgerackert. Hat über dreißig Jahre im Hoch- und Tiefbau gearbeitet.
+1423| Au, weia! Heftiger Job, was?
+1424| Das kannst Du aber glauben!
+1425| Ich würd mich gern noch länger unterhalten... Aber ich muß jetzt los!
+1426| Ich hab jetzt auch Training.
+1427| So, da ist der Bohrer!
+1428| dDanke, Sefa. Der Ralf hat dir ja erzählt, wozu ich den Bohrer brauche, was?
+1429| Ja, für euer Jugendzentrum.
+1430| Du bist natürlich zur Einweihungsfeier und auch sonst ganz herzlich eingeladen!
+1431| Ich komm gerne.
+1432| So, jetzt muß ich abflattern! Machs mal gut und tschau!
+1433| fSefa ist doch vorhin zum Training gegangen!
+1434| fAnscheinend ist Sefa gerade nicht zu Hause!
+1435| fSefa ist wahrscheinlich gerade nicht zu Hause!
+1436| fWahrscheinlich ist Sefa jetzt beim Fußballtraining!
+1437| fKann sein, daß Sefa gerade beim Fußballtraining ist!
+1438| fIch will Sefa doch nicht um diese Zeit aus dem Bett klingeln!
+1439| fEs ist viel zu spät, um noch bei Sefa herumzuklingeln!
+1440| Von den Namen her würde ich sagen, daß hier Ausländer oder so wohnen.
+1441| Wieso sollte ich hier klingeln?
+1442| Wenn ich den Führerschein mache, muß  ich die alle auswendig lernen.
+1443| Aus dem Boden reißen?
+1444| Soll ich dran hochklettern?
+1445| Die Garage ist zu.
+1446| Ich schnüffle doch nicht in andrer Leute Garagen rum!
+1447| eMein Gott, das sieht ja aus wie im Krieg.
+1448| Das ist Krieg! Von ein paar Verrückten gegen den Rest der Welt.
+1449| War das Brandstiftung?
+1450| Schlimmer noch! Die haben erst mit Steinen geworfen und dann noch mit Molotowcocktails.
+1451| Und keiner hat die abgehalten? Was ist denn genau passiert?
+1452| Das kann ich nicht sagen. Wir hatten ja alle Hände voll zu tun, die Menschen rauszuholen und das Feuer zu löschen. Die ganze Straße hätte abbrennen können.
+1453| Wohnt da nicht Sefa Erer, der Libero unserer Fußballmannschaft?
+1454| Ja. Den haben wir sofort ins Krankenhaus gebracht. Der war bewußtlos. Hat sicher 'ne Rauchvergiftung und Verbrennungen, meint der Notarzt. Könnte aber auch mehr sein.
+1455| Und sonst ist niemanden was passiert?
+1456| Wie durch ein Wunder. Eine Nachbarin hat alles mitbekommen und uns sofort alarmiert: "112". Deshalb waren wir so schnell da.
+1457| Aber zu retten war der Schuppen dann doch nicht mehr?
+1458| Vielleicht doch, wenn die uns nicht gestört hätten. Die vielen Schaulustigen - wie die Geier. Und dann die anderen...
+1459| Welche anderen?
+1460| Da war eine Gruppe, von denen der dahinten immer noch dasteht! Die haben noch richtig gebrüllt und geklatscht. "Gebt's denen!" haben die gerufen; "Heizt denen mal so richtig ein!". Die haben sich von uns überhaupt nicht stören lassen. So was sollte man bestrafen.
+1461| Vielleicht hat das sonst kein anderer gespannt.
+1462| Ein paar von denen kannte ich, vom Fußball und aus der Kneipe. Hätte nie gedacht, daß die bei so was mitmachen. Klar, am Sportplatz schreien die auch mit. Das ist ja harmlos. Aber das hier...
+1463| Der Typ da wirkt aber irgendwie kaputt. Sehen Sie, wie der auf 'n Boden stiert?
+1464| Sieht so aus, als ob er mit sich selbst spricht. Verstehst Du, was er sagt?
+1465| Nur Bruchstücke.
+1466| Die sollen alle hier verschwinden, diese... Aber das wollte ich nicht... Kein Feuer... Keine brennenden Menschen...
+1467| Vielleicht sollte ich wirklich dafür sorgen, daß zumindest der nicht so einfach davonkommt. Verdient hätten die alle 'ne fette Strafe!
+1468| Und ob! Da war'n doch Menschen drin. Das war ja schon fast Mord!
+1469| Und zur Brandstiftung haben die Typen ja auch direkt aufgerufen. Du hast Recht. Die zeige ich an!
+1470| Und ich muß weiter. Das hier ist kein Ort, wo man gerne bleibt!
+1471| Ich bin auch froh, daß wir hier gleich fertig sind.
+1472| * Flüster! * Entschuldigung.
+1473| Liegt hier Sefa Erer?
+1474| Ja. Sind Sie ein Verwandter?
+1475| Nein, ein Freund. Eigentlich kenn ich ihn erst seit ein paar Tagen.
+1476| fWie gehts ihm denn?
+1477| Er hat großes Glück gehabt, Ihr Freund. Die Feuerwehr hat ihn gerade noch zur rechten Zeit rausgeholt.
+1478| gHäh, wieso denn?
+1479| Er hat wohl in der plötzlichen Panik den Weg raus nicht gefunden. So etwas passiert sehr häufig bei Hausbränden. Ein paar Minuten später und er wäre mitten im Flur erstickt.
+1480| Er ist noch stillgelegt. Der braucht jetzt nämlich viel Ruhe!
+1481| Dann will ich mal nicht weiter stören.
+1482| Gute Nacht, Herr ... ?
+1483| Karsten heiß ich.
+1484| üDann gute Nacht, Karsten.
+1485| * Wisper! * Hallo?
+1486| Ich hab noch was vergessen.
+1487| Gehts ihm wirklich gut?
+1488| Mach dir keine Sorgen. Er ist hier gut aufgehoben.
+1489| üGute Nacht.
+1490| * Flüster! * Schwester?
+1491| Ja, Karsten?
+1492| Wann kann ich denn den Sefa eigentlich besuchen?
+1493| Morgen ist er bestimmt einigermaßen auf den Beinen. Aber es ist jetzt spät und Du solltest auch nach Hause!
+1494| Karsten? Hey, das ist aber mal eine angenehme Überraschung!
+1495| Danke, soweit gut. Finde ich wirklich toll, daß Du mich besuchen kommst!
+1496| Ähm... Ich hab dir was zum Lesen mitgebracht.
+1497| Oh, das neue Fußballmagazin!
+1498| Und was zum Essen.
+1499| Hey, toll! Hast Du den extra bei Herrn Hajem gekauft?
+1500| Na ja, ich wußte nicht, was Du denn überhaupt so magst...
+1501| Lokum esse ich sehr gerne. Prima.
+1502| Und wie gehts dir so?
+1503| Ganz gut. Zwar Kopfweh wie verrückt, aber das geht bald vorbei. Morgen werd ich entlassen.
+1504| Dann muß ich mal sehen, wie's zu Hause so bei mir aussieht.
+1505| Schade, daß Du nicht bei der Einweihung dabei sein kannst...
+1506| Wer sagt das denn? Meine Familie ist ja zur Zeit sowieso in Urlaub... Und viel machen kann ich da morgen auch nicht.
+1507| Dann kommst Du?
+1508| Aber sicher!
+1509| Toll! Da wird sich Ralf ja riesig freuen!
+1510| Der hat hier schon angerufen. Ich werde in den nächsten Tagen bei ihm unterkommen.
+1511| nMhh... Gefällt dir das Magazin?
+1512| Da steht was über ausländische Fußballer in Deutschland drin!
+1513| 9Laß mich mal sehen.
+1514| 7Was steht da denn?
+1515| 8Knapp 200 ausländische Fußballer...
+1517| 7Immerhin fast zehn davon aus der Türkei!
+1518| 9Stehst Du auch drin?
+1519| * Grins! * Nee, so weit bin ich leider noch nicht! Aber wer weiß...
+1520| Du schaffst das bestimmt!
+1521| Ich tu mein Bestes!
+1522| Sag mal, hat die Polizei schon was über Verdächtige und so gesagt?
+1523| Bisher wissen die noch ziemlich wenig. Aber...
+1524| * Grübel! * Ich hab da so 'nen Verdacht.
+1525| Am Waldrand gibts eine alte Ruine, wo sich öfters...
+1526| Das alte Haus?
+1527| Ja. Da treffen sich öfters ein paar ziemlich miese Typen.
+1528| Mit denen haben wir schon ab und zu mal Ärger gehabt.
+1529| Na ja, teilweise. Es geht schon ziemlich in die Richtung. Die saufen da im Wald und wenn die dann zu sind... Na, ja...
+1530| Dann sind die schon mal durch die Gegend gezogen und haben gezofft!
+1531| Ich hab hier was für dich, Karsten.
+1532| Hey, das ist doch dieser tolle Schlüsselanhänger.
+1533| Sei mir nicht böse, Karsten. Aber mein Schädel brummt immer noch ganz fürchterlich.
+1534| Ist doch klar, Sefa! Wir sehn uns dann morgen?
+1535| Auf jeden Fall. Machs mal gut, Karsten.
+1536| üMachs besser, Sefa.
+1538| fWozu denn? Ich hab doch zur Zeit sowieso keine Knete!
+1539| Was solls denn sein?
+1540| Hamm' Sie zufällig Nägel?
+1541| Nägel? Ich bin 'n Zeitungskiosk und kein Eisengroßhandel!
+1542| Mist, jetzt muß ich in die Stadt latschen!
+1543| Du kannst's auch mal beim Türken probieren. Der verkauft doch alles Mögliche!
+1544| Na, klar! Da hätte ich ja auch von selbst drauf kommen können!
+1545| Na, auf Herrn Hajem! So heißt der "Türke" nämlich!
+1546| Ach, nee! Kennst Du denn vielleicht?
+1547| Klar - sein Sohn ist bei mir in der Schule. Und ich kauf da schon ab und zu mal ein, weil der hier so in der Nähe ist.
+1548| Na, dann versuch mal dein Glück dort.
+1549| fIch sollte lieber mal bei Herrn Hajem nach den Nägeln fragen. Und auf Zeitschriften und so hab ich zur Zeit keinen Bock.
+1550| fDer Kiosk ist geschlossen! Vielleicht ein andermal.
+1551| dHaben Sie vielleicht einen Schlüsselbund gefunden.
+1552| Hast Du einen verloren?
+1553| Ich nicht, aber ein Rollstuhlfahrer. Der hat mich gebeten mitzusuchen.
+1554| Den kenne ich. Der war früher so 'n richtiger Motorradrocker. Mit Fahren und Schrauben ist es vorbei. Der holt hier täglich seine Zeitung. Heute auch.
+1555| Du hast Glück. Eben hat ein Kunde die Schlüssel gefunden. Direkt vor dem Kiosk. Müssen beim Bezahlen einfach rausgefallen sein. Hier hast Du sie.
+1556| `Danke schön. Ich bring sie ihm sofort zurück. Der sucht schon die ganze Zeit.
+1557| Schönen Tag auch.
+1558| fIch sollte den Schlüssel lieber mal zurückbringen, anstatt hier noch stundenlang rumzuquatschen!
+1559| fIch weiß nicht, was ich momentan kaufen könnte.
+1560| fIch will mein Taschengeld nicht für irgendwelches Zeug verplempern!
+1561| dIch sehe nichts, was mich zur Zeit interessiert!
+1562| dTagchen. Ich hätte gerne das neue Fußball-Magazin.
+1563| Hier, bitte.
+1564| Das macht zwei fuffzig.
+1565| `Ich habs sogar klein.
+1567| Übrigens, in der Bogenstraße ist gestern ein Haus abgebrannt!
+1568| War so 'n Türkenhaus.
+1569| Aha, ein "Türkenhaus"?
+1570| Klar, wohnte 'ne ganze Familie drin. Sind jetzt aber in Urlaub!
+1571| Der älteste Sohn von der Familie wäre gestern fast im Haus erstickt!
+1572| Der ist mein Freund. Ich besuch ihn heute noch im Krankenhaus.
+1573| Oh, das hab ich nicht gewußt. Ich wünsch ihm gute Besserung!
+1574| Danke, ich werds ausrichten.
+1575| Das tut mir wirklich leid.
+1576| fIch hab das Magazin doch. Was sollte ich denn jetzt noch kaufen?
+1577| dEntschuldigung, darf ich mal ganz kurz stören?
+1578| Moment, Erich.
+1579| Was darfs denn sein?
+1580| dIch weiß, ist 'ne dumme Frage, aber haben Sie Batterien?
+1581| Hab ich zufällig. Willst Du die großen?
+1582| Ja, eine bitte.
+1583| Hier, Meister!
+1584| `Hier ist das Geld.
+1585| Danke. Sag mal, Du bist doch der Freund von dem Türken?
+1586| Sie meinen den Sefa Erer?
+1587| Ja, den meine ich. Mein Freund Erich hier ist bei der Kriminalpolizei oder so...
+1588| gDu kennst Herrn Erer?
+1589| Eigentlich erst seit kurzem.
+1590| nMhhh... Dann kannst Du mir also nichts Näheres erzählen? Beispielsweise, ob Herr Erer in der Vergangenheit bereits bedroht wurde?
+1591| Dazu kann ich Ihnen leider nichts sagen. Wissen Sie denn schon, wer das mit dem Haus war?
+1592| Anscheinend eine Bande von professionellen Randalemachern.
+1593| Einschlägig bekannte Leute.
+1594| Ach, so... Und was passiert jetzt?
+1595| Das darf ich dir nicht sagen, weil das laufende Ermittlungen sind. Aber wenn alles klappt, kannst Du's bald in der Zeitung lesen.
+1596| Ich hoffe, die wandern ins Kittchen!
+1597| Die gehören einfach weg von der Straße!
+1598| Sind die eigentlich von hier?
+1599| Dazu kann ich nichts sagen. Aber wenn wir Beweise haben, gibts auf jeden Fall einen Prozeß!
+1600| Das muß dann das Gericht entscheiden, was dort im einzelnen zu tun ist.
+1601| Na, soviel kann ich dir gerade noch verraten... Die Täter sind wahrscheinlich nicht hier aus der Stadt.
+1602| Wenigstens etwas!
+1603| Tja, Karl, langsam wirds auch wieder Zeit.
+1604| Danke für die Auskunft!
+1605| Gern geschehen. Ich hoffe, der Herr Erer hat die Sache gut überstanden!
+1606| Hat er wohl.
+1607| üAuf Wiedersehen!
+1608| fIch sollte mich mal lieber schnell auf den Weg zum Schuppen machen!
+1609| Das ist anscheinend Karl, der Besitzer des Kiosks.
+1611| Dieser blöde Stauf!
+1612| Ich hau ihm die dumme Fresse ein!
+1613| Quatsch nicht rum!
+1614| Der Stauf is'n Schisser und wenn er die Hosen voll hat, soll er gehen!
+1615| So ganz ohne Denkzettel?
+1616| Mann, reg dich endlich ab!
+1617| Ich hab gedacht, wir machen uns hier 'n Lauen bis abends...
+1618| Und Du nervst mit dem blöden Stauf in Gegend rum!
+1619| Ist doch auch wahr, Leute!
+1620| Schnauze, will jemand noch was zum Saufen?
+1621| Klar, her mit der Dose!
+1622| Is' da draußen wer?
+1623| Quatsch, wer denn?
+1624| Dachte, ich hätte da gerade eben was gehört!
+1625| Kannst ja mal nachsehen.
+1626| Vielleicht der Stauf.
+1627| Oh, Mann, bist Du blöööde!
+1628| Das wird 'n Spaß heute abend werden!
+1629| Voll die Stinkbombe, Mann!
+1630| Das Zeug riecht echt wie gerade frisch rausgekotzt!
+1631| Die werden sich freuen.
+1632| Wer holt das Glas?
+1633| Das mach ich jetzt gleich.
+1634| Gut! Wir andern werden dann schon mal vorgehen und 'n bißchen Randale machen.
+1635| Und mitten im Getümmel schmeißt Du das Ding los!
+1636| Voll gegen die Wand, Mann.
+1637| Quatsch, Idiot! Wenn die das merken, kommen wir da nicht mehr lebend raus.
+1638| Wie wärs auf'm Klo?
+1639| Da stinkts doch sowieso!
+1640| Hey, Du mußt nicht immer von zu Hause auf andere schließen.
+1641| Hey, Schnauze!
+1642| Piss dich nicht an.
+1643| Holst Du dann das Glas?
+1644| Ey, laß mich zuerst den Stoff austrinken!
+1645| Prost, auf heute Abend!
+1646| Alle auf "ex", Leute!
+1648| Ha, ha, der Idiot! Hat sich den Kittel total bekleckert!
+1649| Mach dir nicht noch in die Hosen, klar?
+1650| Ruhe, Mann! Kann jedem mal passieren!
+1651| * Rülps! * Auf Deutschland!
+1652| Und tolle Feten!
+1653| Und Allohool!
+1654| Und Stinkbomben!
+1655| Prost, Du Stinkbombe!
+1656| Verreck doch dran!
+1657| Was'n los, Mann?
+1658| Reich mir noch mal 'ne Ladung Sprit!
+1659| Und heute abend hängst Du dann rum wie Pik Sieben, was?
+1660| Außerdem sind das die letzten Dosen!
+1661| Hey, is' doch scheißegal!
+1662| Klar, Du hast ja auch nix dafür bezahlt, Idiot!
+1663| Na, und? Zahl ich eben nächstes Mal!
+1664| Was gibt's zu lachen?
+1665| Von was denn, häh?
+1666| Genau, von was denn?
+1667| Kann ich was dafür, daß ich nirgendwo 'nen Job kriege?
+1668| Bist halt einfach zu blöde!
+1669| Selber blöde!
+1670| Ey, hört doch auf hier herumzustreiten! Ist halt Bockmist zur Zeit mit Lehrstellen und sowas.
+1671| Ziemlich schwierige Sache.
+1672| Mein Alter muß vielleicht auch nächsten Monat gehen.
+1673| Das kenn ich von zu Hause! Meiner dreht nur noch durch und rastet total aus!
+1674| Es knallt halt ab und zu!
+1675| Dann knall halt zurück.
+1676| Aber klar! Mein Alter bricht mir sämtliche Knochen kaputt!
+1677| Laß uns von was anderem reden... Das Rumgefruste hier ödet mich so langsam an!
+1678| Weil Du eben doof bist!
+1679| Was war das?
+1680| Hey, hört auf!
+1681| Themawechsel, klar?
+1682| fDa sind irgendwelche Typen drin. Da gehe ich lieber nicht hinein.
+1683| eZum Schuppen geht es rechts an der alten Ruine vorbei in den Wald.
+1684| In die Ruine
+1685| In dem Wagen siehts aber ziemlich dreckig aus.
+1686| Ich werd mich hüten!
+1687| Dann platzt meine Tasche.
+1689| Das Herstellen, Einführen und Verbreiten - künftig auch das Ausführen - von Propagandamaterial von Parteien und Vereinigungen, die wegen Verfassungswidrigkeit verboten sind, ist strafbar! Das Strafmaß: Freiheitsstrafe bis zu drei Jahren. Das gilt ebenfalls für die Verwendung und Verbreitung von Kennzeichen verfassungswidriger Organisa- tionen wie für das Hakenkreuz oder den Hitlergruß, künftig auch für andere Kennzeichen, die diesen sehr stark ähneln.
+1691| Wer zum Haß gegen Teile der Bevölkerung, zum Beispiel gegen Türken, aufstachelt oder zu Gewaltmaßnahmen gegen sie auf- fordert, dem droht eine Freiheitsstrafe von drei Monaten bis zu fünf Jahren. Das gilt auch für den, der die Menschenwürde anderer dadurch angreift, daß er Bevölkerungsteile beschimpft, verächtlich macht und verleumdet. Auch das öffentliche Billigen, Leugnen oder Verharmlosen des nationalsozialistischen Völker- mordes, die "Auschwitzlüge", ist strafbar.
+1693| 1993 wurden 1.609 fremdenfeindlich motivierte Gewalttaten bekannt: 20 Tötungsdelikte, 3 Sprengstoffanschläge, 284 Brandanschläge, 36 Landfriedensbrüche, 727 Körperver- letzungen, 539 Sachbeschädigungen mit Gewaltanwendung. Bei den Tätern handelt es sich vorwiegend um männliche Jugendliche unter 20 Jahren.   (Aus dem Verfassungsschutzbericht 1993.)
+1694| Aus der Ruine
+1695| Da sind irgendwelche komischen Broschüren und Flugblätter drin! "Ich bin stolz, ein Deutscher zu sein!" So wie's bei denen aussieht? Ob die anderen Deutschen auch stolz auf diese Typen sind? Was steht denn da: "Deutschland den Deutschen!" Klingt ziemlich blöd. Bayern den Bayern. Sachsen den Sachsen. Disneyland den Mickeymäusen. Und hier: "Das III. Reich lebt!" Und Millionen Menschen sind tot. Am besten, ich nehm die Kiste mal mit. Muß ich dem Becker zeigen.
+1696| Ich sollte sie nehmen.
+1697| Die müssen ja saufen wie die Blöden. Anders läßt sich das Chaos hier auch nicht ertragen.
+1698| Pfui Deibel!
+1699| Nee, die faß ich nicht an.
+1700| Würd ich am liebsten von der Wand abkratzen.
+1701| Hui, unsere "ordentlichen Deutschen" haben 'nen Besen! Aber nie benutzt!
+1702| Nee, der ist total dreckig.
+1703| Die sollen ihren Dreck hier selber wegfegen!
+1704| Mensch, was für ne Bruchbude. Gottseidank kann ich genug sehen. Das ist ja das reinste Rattennest.
+1705| dNa also, geht doch!
+1706| }Dann mal rein in die gute Stube!
+1707| fVor der Tür hängt ein dickes Vorhängeschloß.
+1708| Ich glaube, ohne 'ne Karte oder so finde ich hier nie irgendwas. Wenn ich eine Weile durch das Dickicht gehe, komme ich ganz bestimmt wieder in die Stadt.
+1709| fVielleicht sollte ich die Karte von Frank mal anschauen.
+1710| fDie Tür ist schon offen!
+1711| Sieht noch ziemlich stabil aus, das Ding.
+1714| HIEH=NNLJHFGGJ* LGHIIJMLKKKIJT*'KMKJMNOMJINLH--JORJKPMPKJMJMKSNGRQNOJOQLNMJMIKMHROQLNRPMMOIIEEFFQNRRROPPPQ?MKIEEMLROQQLKLN%M#KEvNLROPNKK+RNGEIKFMIPMPNJ>ONIeBNKHzNOQN-<NPKedBHLKQQOLT%NONMFAAsELTTRSRN
+1715| fMist, ist zu dunkel hier. Ich kann gar nichts erkennen!
+1716| fDreck! Die Blödlampe geht nicht!
+1718| fMist, die Batterien müssen irgendwie alle sein!
+1719| fIch brauch neue Batterien!
+1720| dAha, da ist das Glas ja. Voll das ekelhafte Zeug, Mann!
+1721| Scheint ein altes Blechdach zu sein.
+1722| Und mir die Arme brechen?
+1723| Soll ich mich da drunter verstecken?
+1724| Irgendwelche Bretter.
+1725| Kein Interesse.
+1726| Was soll ich damit?
+1727| Ein alter Holzofen, der bestimmt nicht mehr geht.
+1728| Alte Öfen wiegen viel!
+1729| Hier ein Feuerchen machen? Ich glaube, es geht los!
+1730| Sehen aus wie alte Stangen aus Holz.
+1731| Soll ich hier im Schuppen vielleicht stabhochspringen?
+1732| Sieht aus wie ein Jauchetank.
+1733| Ekelhafter Gedanke!
+1734| Ein alter Traktor.
+1735| Bin ich Supermann?
+1736| Anscheinend ist hier ein ganzes Holzlager!
+1737| Irgendwelche alten Kisten und Kartons mit irgendwas drin.
+1738| Nee, die sind total dreckig.
+1739| Da faß ich nicht rein!
+1740| Ein alter Tisch mit irgendwelchem Zeug drauf.
+1741| Nee, lieber nicht.
+1742| Draufsetzen oder was?
+1743| Ein Regenfaß mit Stöcken oder Stangen drin.
+1744| Nee, da stinkts schon so vermodert raus.
+1745| Da bade ich nicht drin!
+1746| Das Glas mit Buttersäure!
+1747| Nee, da ist irgendwas übergelaufen. Das faß ich niemals so einfach an.
+1748| Ein Schluck und Du lachst Brezeln!
+1767| Alles Schmarotzer, die Ausländer.
+1768| Die nehmen uns die Arbeit weg.
+1769| Recht hast Du Karl, die Wohnungen auch.
+1770| }Die stellen unseren Frauen nach.
+1805| gDas ging aber schnell!
+1806| Was, bitte, ging aber schnell?
+1807| Klar, da bin ich schon wieder!
+1808| Ich glaub, ich hab was vergessen!
+1809| Na, das mit dem Werkzeug!
+1810| Schiet, das hab ich jetzt ganz verschwitzt! Sorry, Mann, ich schwirr gleich mal wieder ab!
+1811| üBis später, Karsten.
+1812| Das Werkzeug, Mann!
+1813| Das Werkzeug vielleicht?
+1814| Keine Panik! Ich schau gleich danach.
+1815| üDas wäre echt toll!
+1816| oNa, hast Du was?
+1817| Jau - einen ganzen Kasten!
+1818| Das ist riesig, Karsten.
+1819| Den könnt ihr haben, bis das Zentrum fertig ist. Ist nämlich mein eigener!
+1820| Toll. Ich werd das ganze Zeug nachher mit Klebeband markieren, daß am Ende nicht das Chaos ausbricht!
+1821| Ich hab solche Sachen ja schon öfter mal durchgezogen. Da lernst Du mit der Zeit, auch auf sowas achtzugeben.
+1822| Kann ich noch was tun?
+1823| Nee, wir haben eigentlich genug Leute hier. Aber mir fällt da gerade noch was ein!
+1824| fUargh, getroffen!
+1825| gScherz beiseite, Karsten. Mir ist gerade eingefallen, daß Du dich noch um die Nägel kümmern wolltest, die wir morgen brauchen!
+1826| Was denn für Nägel, bitte?
+1827| Mist, das hab ich verschwitzt!
+1828| Was war das noch mal gewesen?
+1829| Na, für den Aufbau hinter der Tanzbühne, weißt Du noch?
+1830| Hatten wir vor 'ner Woche bei dem Treffen im Monopol abgesprochen!
+1831| Da muß ich wohl geistig abwesend gewesen sein!
+1832| Also, an deinen Körper kann ich mich gerade noch so erinnern. Der saß nämlich in der Nähe von Anette, stimmts?
+1833| nUhm... Kann schon sein!
+1834| Ich ahne den Grund deiner geistigen Abwesenheit langsam.
+1835| Du hast sie die ganze Zeit unheimlich angestarrt!
+1836| dIch - - angestarrt - - Anette?
+1837| Aber höchstens fünf Minuten!
+1838| Hey, ich bin auch nur ein Mann!
+1839| gAls wärst Du hypnotisiert.
+1840| Ich hab mich auf das konzentriert, was Du damals alles gesagt hast!
+1841| Ein Blackout!
+1842| Dein Zeitgefühl läßt aber sehr zu wünschen übrig!
+1843| Ich hab ein gutes Zeitgefühl!
+1844| Außer, wenn Annette dabei ist!
+1845| Ein vergeßlicher Mann!
+1846| Aber ein Mann!
+1847| In Ansätzen!
+1848| * Ächz! * Eins zu Null für dich. Ich werd die Nägel so schnell wie möglich besorgen, Ehrenwort!
+1849| Klar, weiß ich doch.
+1850| Ich bin auch nur deshalb so sehr dahinter her, weil wir ohne die Dinger morgen nicht weiterkommen.
+1851| Kannst dich auf mich verlassen, Klaus!
+1852| Alles, klar. Wir sehen uns dann?
+1853| üAber sicher!
+1854| gKann ich mal stören?
+1855| Aber klar doch. Was gibts denn, Karsten?
+1856| Ich hab da ein Problem!
+1857| Na, ja... Ich hab gerade bei Herrn Hajem die Nägel bestellt.
+1858| Bei Herrn Hajem? Ich wußte gar nicht, daß der auch Nägel im Laden hat!
+1859| Die großen Teile hat er normalerweise auch nicht. Aber er hat mir versprochen, sie bis morgen zu bestellen.
+1860| Und wo liegt das Problem?
+1861| Das Problem heißt "Zwölf Mark"!
+1862| Die Dinger sind schweineteuer!
+1863| Das Problem ist, daß ich pleite bin!
+1864| Zwölf Mark? Du bist pleite, was?
+1865| Könnte man so sagen.
+1866| Aber wir hatten das doch alles abgesprochen!
+1867| Wieviel kosten die denn?
+1868| Zwölf Ocken, Mann!
+1869| Ist ja nicht die Welt.
+1870| Für jemand, der total pleite ist, irgendwie schon!
+1871| Du meinst "kein Geld"?
+1872| So könnte man's nennen! Außerdem...
+1873| Sicher, hatten wir. Aber ich hab das doch total vergessen mit diesen Nägeln!
+1874| Frag mal deine Eltern!
+1875| Mein Alter wird mir ganz schön was erzählen!
+1876| Ich kann das Geld für die Nägel nicht aus unserer Kasse nehmen!
+1877| Du weißt ja, die anderen haben auch alle ihre Sachen gekauft! Das wäre unfair...
+1878| Stopp, stopp! Ist mir klar, daß ich das nicht machen kann.
+1880| Wenns gar nicht anders geht, dann müßten wir...
+1881| Nichts da, vergiß es! Wie steh ich denn da? Ich werd eben meine Alten mal versuchen, anzupumpen!
+1882| Dann viel Glück dabei.
+1883| Kann ich brauchen! Wir seh'n uns dann morgen?
+1884| Klar. Wir machen hier jetzt auch für heute dicht. Machs gut, Karsten!
+1885| üMachs besser!
+1886| gNa, Karsten, alles klar?
+1887| Ich hab die Nägel! Mann, ihr seid aber schon ganz schön weit!
+1888| Da staunst Du, was?
+1889| Hier, die Nägel.
+1890| * Räusper! * Wars schlimm mit dem Geld?
+1891| Dank Mutti alles paletti!
+1893| Sprich dich aus!
+1894| Jetzt haben wir ein Problem!
+1895| Bernd wollte einen Bohrer von seinem Vater mitbringen, aber der hat es dann nicht erlaubt. Die Sache mit dem Jugendzentrum hat dem alten Herrn nicht gepaßt!
+1896| Mein Alter hat auch schon deswegen rumgemault.
+1897| * Murmel! * (Diese verdammten Vorurteile.)
+1898| Was gibts da zu wispern?
+1899| Ach, nichts, Karsten. Ich überlege nur, wie wir jetzt an den Bohrer kommen.
+1900| Ich werd mal die Fühler danach ausstrecken, Klaus!
+1901| Das wäre sehr nett.
+1902| üIst doch Ehrensache!
+1903| gHallo, Heike!
+1904| Hallo, Karsten. Was läuft?
+1905| Ich versuche einen Bohrer für uns hier aufzutreiben. Hab aber bisher eher Pech gehabt!
+1906| Aber ich werd nicht so einfach aufgeben!
+1907| Das finde ich toll, daß Du dich hier so engagierst, Karsten!
+1908| Hey, ist doch für uns alle!
+1909| Okay, machs gut!
+1910| gEin Bohrer für die Damen und Herren vom Jugendzentrum!
+1911| Spitze! Wie hast Du denn das nur hingekriegt?
+1912| Irre Story! Ich sag nur, daß ein vergeßlicher Rollstuhlfahrer und ein türkischer Fußballspieler mitgemacht haben...
+1913| Upps! Hört sich wild an!
+1914| Ich werds dir irgendwann mal etwas genauer erzählen! Ich muß jetzt nämlich heim!
+1915| Okay und danke nochmals! Wir sehen uns morgen?
+1916| Dann machs mal gut, Karsten!
+1917| Machs besser, Heike. Und grüß den Klaus!
+1918| üAber klar, Karsten.
+1919| gSurprise, surprise!
+1920| Hallo, Karsten. Was ist denn los?
+1921| Schau und staune!
+1922| Das ist ja eine Lichtorgel!
+1923| Das geilste Techno-Teil weit und breit, mein Lieber!
+1924| Jetzt bin ich aber platt!
+1925| Hast Du 'ne Disco ausgeräumt?
+1926| Nee, hab ich von Ralf, dem Rollstuhlfahrer mit dem Bohrer!
+1927| Heiße Sache! Ich hoffe, Du hast diesen Ralf auch zu uns eingeladen?
+1928| Klar doch. Er meinte, wenn er Zeit hat, dann rollt er mal hier vorbei!
+1929| Scheint ein toller Typ zu sein.
+1930| Braucht ihr noch Hilfe?
+1931| Nee, wir kommen gut voran.
+1932| Man siehts auch!
+1933| So, ich werd die Lichtorgel mal gleich nach hinten bringen!
+1934| Tu das mal, Klaus. Ich verdrück mich dann mal!
+1935| Machs gut, Mann mit dem goldenen Organisationshändchen!
+1936| üMachs mal besser, Klaus!
+1937| gNa, was steht an?
+1938| Eigentlich nicht. Wir kommen zur Zeit ziemlich gut voran.
+1939| Sieht mir auch so aus. Dann schwirr ich ab!
+1940| Machs gut, Karsten.
+1941| üMachs besser, Klaus!
+1942| gNa, wie läuft der Laden?
+1943| Könnte nicht besser sein!
+1944| Dann kann ich wohl nix für euch tun, was?
+1945| Absolut nichts. Aber danke fürs Angebot!
+1947| Ich werds mir merken, wenn was Dringendes anfällt!
+1948| Dann troll ich mich mal!
+1949| gTagchen, Leute!
+1950| oHallo, Karsten.
+1951| Ich hab gerade nichts zu tun und wollte mal fragen, wie's so aussieht?
+1952| Also braucht ihr meine Hilfe momentan nicht?
+1953| Nein, nicht nötig.
+1954| Okay, dann werde ich mich mal wieder auf die Socken machen.
+1955| üMachts besser, Leute.
+1956| gHallo, Klaus!
+1957| gHallo, Karsten!
+1958| gIhr kommt wohl gut voran?
+1959| Klar. Helfen auch alle mit.
+1960| Braucht ihr noch was?
+1961| Zur Zeit ist alles da.
+1962| Dann geh ich mal wieder.
+1963| üMachs besser, Klaus.
+1964| üMachs besser, Heike!
+1965| Absolut nichts. Aber danke für's Angebot!
+1966| gTagchen, Heike!
+1967| Ich hab gerade nichts zu tun und wollte mal fragen, wie's so ausieht?
+1968| Ihr kommt wohl gut voran?
+1969| üMachs besser, Heike.
+1970| gHier, mit einem schönen Gruß von Herrn Becker für uns!
+1971| Hey, stark! Ein richtiger Verstärker!
+1972| Ein alter aus dem Musikzimmer, den die Schule nicht mehr braucht.
+1973| Wie kommst Du denn in den Ferien zur Schule?
+1974| Erzähl ich dir später mal.
+1975| Was sagst Du übrigens zu unseren Fortschritten?
+1976| Sieht immer besser aus.
+1977| Zusammen schaffen wir das! Und Du wirst ab sofort zu unserem Außendienst-Besorger ernannt. Ich finde das wirklich toll, was Du so alles für uns tust.
+1978| Na ja, wie Du gesagt hast: Zusammen schaffen wir das!
+1979| Okay, Karsten. Wir machen für heute Schluß.
+1980| Gut! Ich hab auch noch was sehr Wichtiges vor.
+1981| Dann machs gut, Karsten
+1982| gMorgen, Heike! Na, schon alles bereit für die Einweihung?
+1983| Bald, Karsten! Du, da war vorhin so 'n komischer Typ da, der nach dir gefragt hat.
+1984| Im Rollstuhl?
+1985| Quatsch, ich meine doch nicht Ralf. Obwohl der gestern auch mal da war! Hat mir Klaus erzählt.
+1986| Meinte einfach, er käme mal vorbeigerollt, um mitzuhelfen.
+1987| Sehr cool! Hat nämlich ohne weiteres den Verstärker von der Schule gefixt.
+1988| War da was kaputt?
+1989| Anscheinend ein Wackler auf dem rechten Kanal und 'ne Röhre durch. Die Röhre bringt er heute noch vorbei!
+1990| Und wer hat dann nach mir gefragt?
+1991| Ein gewisser Frank Stauf, der dich "unheimlich dringend" sprechen will!
+1992| Was ist mit dem los? Schien total verwirrt.
+1993| Keine Ahnung. Ich kenne den auch gar nicht so richtig.
+1994| Auf jeden Fall sollst Du Ihn im Monopol treffen.
+1995| Danke, Heike. Ich werd mich mal gleich auf die Socken machen!
+1996| üMachs mal besser, Heike!
+1999| Toll, was die Kids hier gemacht haben. Hätt ich denen nicht zugetraut.
+2000| Die haben mächtig zugelangt und alles mögliche organisiert - wie die Profis.
+2001| Den Rest schaffen die auch noch. Fehlt ja nicht mehr viel.
+2002| Meint der Bürgermeister auch. Der hat sogar noch einen Scheck hiergelassen.
+2003| Sowas hat der auch noch nicht erlebt...
+2004| Dafür geht aber auch jetzt die Post ab. Die haben ja 'n knallharten Sound.
+2005| War 'ne tolle Idee von Karsten, das mit Biggi und den "5-2-12".
+2006| Der Karsten ist wirklich ein feiner Kerl.
+2007| Hat erzählt, hier soll jetzt auch ausländischen Schülern bei den Schulaufgaben geholfen werden.
+2008| Da kommt er ja endlich.
+2009| fMensch Leute! Das war knapp.
+2010| Du bist 'n bißchen spät dran, was?
+2011| gDas kannst Du glauben!
+2012| fDu bist ja total verschwitzt.
+2013| Und was hast Du da?
+2014| Die Buttersäure! So 'ne Sauerei...
+2015| Die wollten die ganze Chose hier schmeißen.
+2016| Wer wollte was schmeißen?
+2017| Die Idioten, mit denen der Stauf früher rumgehangen ist.
+2018| Die wollten die Buttersäure schmeißen.
+2019| Denen stinkt das mit der Fabrik. Erstens überhaupt und weil hier jeder reindarf.
+2020| Aber die sind doch ganz friedlich.
+2021| Die warten nur darauf, die Sau rauszulassen.
+2022| Worauf warten die?
+2023| Hier auf die Buttersäure. Ich war nur 'n paar Minuten früher dran.
+2024| Früher als wer?
+2025| Diese Idioten vom Stauf!
+2026| Ich versteh nur Bahnhof.
+2027| Ich erzähls euch später.
+2028| Dann sind die doch härter, als ich am Anfang dachte.
+2029| Mensch, da geht's los! Wie Karsten gesagt hat.
+2030| Macht deutsche Musik!
+2031| Das ist ein deutsches Haus, schmeißt die Kanaken raus!
+2032| Bier macht frei!
+2033| Deutschland, Deutschland!
+2034| Werft den Krüppel auf den Müll!
+2035| Laßt die Bimbos tanzen!
+2036| fHolt die da runter!
+2037| Halt die Schnauze, Frau!
+2038| Das ist jetzt unsere Fete.
+2039| Das gefällt mir aber gar nicht!
+2040| Hoffentlich weiß Biggi, was sie zu tun hat!
+2041| Zeigts den Idioten!
+2042| Haut denen die Fresse ein!
+2043| gIch glaub, das eskaliert!
+2044| dSchnauze da oben!
+2045| Los, entern wir die Bühne und lassen die Braut mal 'n astreinen Stagedive hinlegen!
+2046| Wenn jemand hier Streit haben will, kann er ihn gerne bekommen!
+2047| gWenn die meinen, die könnten hier Terror machen, haben die sich aber geschnitten!
+2048| Komm Karsten. Ich geh zum Mikro. Und Du bring die Buttersäure mit!
+2049| Okay, Klaus!
+2050| Biggi for President!
+2051| Wir wollen Rock.
+2053| Das Lösungswort für das Preisausschreiben heißt
+2054| . Nähere Informationen über das Preisausschreiben kannst Du gleich lesen, nachdem Du das Spiel beendet hat.
+2055| Drücke eine Taste oder die Maus, wenn Du das Spiel beenden möchtest.
+2058| "II DDüüüüüüüüd"
+2059| !II üüdéééééééé"
+2060| Hey, ihr da!
+2061| Euren Mist könnt ihr woanders ablassen, klar?
+2062| Aber hier drin interessiert sich keine Sau für eure dämlichen Sprüche.
+2063| Ihr habts wohl irgendwo im Hirn, was?
+2064| Wo wart ihr denn gewesen, als alle anderen hier geschuftet haben, he?
+2065| Hey, keinen Terror - sonst verschwinden wir hier ganz schnell.
+2066| Bleibt vernünftig, Leute.
+2067| Okay, Leute.
+2068| Ihr seid riesig.
+2069| Alles ohne Zoff und Stoff! Roger?
+2070| Are you ready for take off?
+2071| Ich hab euch was zu sagen.
+2072| Der Karsten hier hat gerade eine Riesensache gedeichselt.
+2073| Diese Brüllaffen hier, die ihre Mäuler so weit aufreißen, wollten nämlich einen kleinen Beitrag zu dieser Fete leisten!
+2074| Mit diesem Glas Buttersäure hier!
+2075| Karsten, gut gemacht!
+2076| Jetzt wirds ernst!
+2077| Die sollen das Zeug jetzt saufen!
+2078| No Future für Faschos und Randalinskis!
+2079| Seid ruhig Leute!
+2080| Nur einen Moment.
+2081| Dafür hat der Karsten das nicht getan. Und dafür habt ihr nicht die ganze Zeit geschuftet.
+2082| Cool bleiben, Leute.
+2083| So gehts nicht.
+2084| Keine Randale, kein Terror.
+2085| Macht doch nicht denselben Scheiß wie diese Spinner.
+2086| Habt ihr doch gar nicht nötig.
+2087| Und ihr Idioten da unten seid jetzt ganz friedlich!
+2088| Sonst fliegt ihr nämlich sofort raus!

@@ -1,0 +1,92 @@
+{
+ "blocks": {
+  "0": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      26
+     ],
+     "stream": [
+      {
+       "text": "Haben Sie den Sefa selbst rausgeholt?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      27
+     ],
+     "stream": [
+      {
+       "text": "Mein Kollege und ich. Er lag im\nFlur, drei Meter vor der Tür."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich kenn den vom Sportplatz.\nErkannt hab ich ihn\nerst, als er draußen lag."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      28
+     ],
+     "stream": [
+      {
+       "text": "Und dann?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      25,
+      29
+     ],
+     "stream": [
+      {
+       "text": "Dann hab ich weitergemacht.\nZittern kann ich zu Hause."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      10
+     ],
+     "stream": [
+      {
+       "text": "Gut, daß Sie so schnell waren."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "9": [
+     25,
+     29
+    ]
+   }
+  }
+ },
+ "scenes": {}
+}

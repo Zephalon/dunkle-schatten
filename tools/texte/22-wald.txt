@@ -1,0 +1,29 @@
+# Wald (room-22)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten
+
+## Dinge
+
+[Tür / Betrachte]
+= Sieht noch ziemlich stabil aus, das Ding.
+- Stabil und alt. Hier draußen kommt selten einer vorbei.
+
+## Einzeltexte
+
+[Text 0]
+= Na also, geht doch!
+= Dann mal rein in die gute Stube!
+
+[Text 1]
+= Vor der Tür hängt ein dickes Vorhängeschloß.
+
+[Text 2]
+= Ich glaube, ohne 'ne Karte oder so finde ich hier nie irgendwas.
+= Wenn ich eine Weile durch das Dickicht gehe, komme ich ganz bestimmt wieder in die Stadt.
+
+[Text 3]
+= Vielleicht sollte ich die Karte von Frank mal anschauen.
+
+[Text 4]
+= Die Tür ist schon offen!

@@ -1,0 +1,153 @@
+{
+ "blocks": {
+  "15": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      20
+     ],
+     "stream": [
+      {
+       "text": "Und was läuft hier nach der Einweihung?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      21
+     ],
+     "stream": [
+      {
+       "text": "Ich will nachmittags\nHausaufgabenhilfe machen.\nDie Großen für die Kleinen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      22
+     ],
+     "stream": [
+      {
+       "text": "Schule? Im Jugendzentrum?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      19,
+      23,
+      27
+     ],
+     "stream": [
+      {
+       "text": "Freiwillig, Du Held. Wer da\nwar, darf zuerst an den Kicker."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "next": [
+      24
+     ],
+     "stream": [
+      {
+       "text": "Kommt Ralfs Gruppe eigentlich auch?"
+      },
+      {
+       "page": true
+      }
+     ],
+     "when": "Ralfs Gruppe ist eingeladen"
+    },
+    {
+     "kind": 3,
+     "next": [
+      25
+     ],
+     "stream": [
+      {
+       "text": "Die mit den Rollstühlen? Klaus hat\ngestern noch 'ne Rampe gezimmert."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aus der alten Bühnenverkleidung.\nWackelt, hält aber."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      26
+     ],
+     "stream": [
+      {
+       "text": "Zwei Bretter hätten gereicht."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      19,
+      23,
+      27
+     ],
+     "stream": [
+      {
+       "text": "Sag das mal Klaus.\nDer macht nichts halb."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      10
+     ],
+     "stream": [
+      {
+       "text": "Klasse!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "9": [
+     19,
+     23,
+     27
+    ]
+   }
+  }
+ },
+ "scenes": {}
+}

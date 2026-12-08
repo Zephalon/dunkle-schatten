@@ -1,0 +1,191 @@
+# Schuppen (room-20)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten
+
+## Dinge
+
+[Blech / Betrachte]
+= Scheint ein altes Blechdach zu sein.
+- Rostig. Alles hier drin ist rostig oder vermodert.
+
+[Blech / Benutze]
+= Soll ich mich da drunter verstecken?
+- Verstecken ist nicht. Ich hab hier was zu erledigen.
+
+[Blech / Nimm]
+= Und mir die Arme brechen?
+- Das scheppert nur. Und leise sein wär gerade besser.
+
+[Blech / Sprich mit]
+# kein eigener Text
+
+[Bretter#65 / Betrachte]
+= Irgendwelche Bretter.
+- Bretter, Bretter, Bretter. Im Jugendzentrum hätten wir die gebrauchen können.
+
+[Bretter#65 / Benutze]
+= Was soll ich damit?
+- Nageln? Dafür hab ich die Nägel nicht besorgt.
+
+[Bretter#65 / Nimm]
+= Kein Interesse.
+- Von denen will ich nicht mal Bretter haben.
+
+[Bretter#65 / Sprich mit]
+# kein eigener Text
+
+[Ofen / Betrachte]
+= Ein alter Holzofen, der bestimmt nicht mehr geht.
+- Hier hat lange keiner mehr geheizt.
+
+[Ofen / Benutze]
+= Hier ein Feuerchen machen? Ich glaube, es geht los!
+- Feuer hab ich diese Woche genug gesehen.
+
+[Ofen / Nimm]
+= Alte Öfen wiegen viel!
+- Und rostige Öfen wiegen noch mehr.
+
+[Ofen / Sprich mit]
+# kein eigener Text
+
+[Stangen / Betrachte]
+= Sehen aus wie alte Stangen aus Holz.
+- Holz, glaub ich. Bei dem Licht ist das schwer zu sagen.
+
+[Stangen / Benutze]
+= Soll ich hier im Schuppen vielleicht stabhochspringen?
+- Die Latte liegt bei null Metern. Reicht mir.
+
+[Stangen / Nimm]
+= Nee, wozu?
+- Ich bin wegen was anderem hier.
+
+[Stangen / Sprich mit]
+# kein eigener Text
+
+[Tank / Betrachte]
+= Sieht aus wie ein Jauchetank.
+- Riecht auch so. Oder ist das schon das Zeug, das ich suche?
+
+[Tank / Benutze]
+= Ekelhafter Gedanke!
+- Den Deckel laß ich zu. Garantiert.
+
+[Tank / Nimm]
+= Igitt.
+- Der bleibt, wo er ist. Und ich bleib auf Abstand.
+
+[Tank / Sprich mit]
+# kein eigener Text
+
+[Traktor / Betrachte]
+= Ein alter Traktor.
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Traktor / Benutze]
+= Treckerfahren?
+- Der fährt nirgendwo mehr hin.
+
+[Traktor / Nimm]
+= Bin ich Supermann?
+- Selbst Supermann würde den stehenlassen.
+
+[Traktor / Sprich mit]
+# kein eigener Text
+- Na, Alter? Springst Du noch an? ... Dachte ich mir.
+
+[Bretter#70 / Betrachte]
+= Anscheinend ist hier ein ganzes Holzlager!
+- Wer das alles hier reingeschleppt hat? Die Gang bestimmt nicht.
+
+[Bretter#70 / Benutze]
+= Was soll ich damit?
+- Zum Stapeln hab ich keine Zeit.
+
+[Bretter#70 / Nimm]
+= Kein Interesse.
+- Kein Interesse. Wirklich nicht.
+
+[Bretter#70 / Sprich mit]
+# kein eigener Text
+
+[Kisten / Betrachte]
+= Irgendwelche alten Kisten und Kartons mit irgendwas drin.
+- Ich will gar nicht wissen, was die hier noch alles lagern.
+
+[Kisten / Benutze]
+= Da faß ich nicht rein!
+- Wer weiß, was da drin rumkrabbelt.
+
+[Kisten / Nimm]
+= Nee, die sind total dreckig.
+- Eine Kiste von denen hat mir gereicht.
+
+[Kisten / Sprich mit]
+# kein eigener Text
+
+[Tisch / Betrachte]
+= Ein alter Tisch mit irgendwelchem Zeug drauf.
+- Lauter Zeug, das keiner mehr braucht. Gemütlich haben die's.
+
+[Tisch / Benutze]
+= Draufsetzen oder was?
+- Der bricht doch zusammen, wenn man ihn schief anguckt.
+
+[Tisch / Nimm]
+= Nee, lieber nicht.
+- Was soll ich mit einem Tisch im Wald?
+
+[Tisch / Sprich mit]
+# kein eigener Text
+
+[Faß / Betrachte]
+= Ein Regenfaß mit Stöcken oder Stangen drin.
+- Das Wasser steht da schon länger. Viel länger.
+
+[Faß / Benutze]
+= Da bade ich nicht drin!
+- Nicht mal mit dem kleinen Zeh.
+
+[Faß / Nimm]
+= Nee, da stinkts schon so vermodert raus.
+- Das Faß bleibt hier. Der Geruch hoffentlich auch.
+
+[Faß / Sprich mit]
+# kein eigener Text
+
+[Glas / Betrachte]
+= Das Glas mit Buttersäure!
+- Damit wollen die unsere Einweihung versauen. Nicht mit mir.
+
+[Glas / Benutze]
+= Ein Schluck und Du lachst Brezeln!
+- Aufmachen? Hier drin? Ich bin doch nicht lebensmüde.
+
+[Glas / Nimm]
+= Nee, da ist irgendwas übergelaufen. Das faß ich niemals so einfach an.
+- Mit bloßen Händen? Nie im Leben.
+- Mutti faßt beim Spülen auch nicht alles mit bloßen Fingern an.
+
+[Glas / Sprich mit]
+# kein eigener Text
+
+## Einzeltexte
+
+[Text 0]
+= Mist, ist zu dunkel hier. Ich kann gar nichts erkennen!
+
+[Text 1]
+= * Klick! *
+= Dreck!
+= Die Blödlampe geht nicht!
+= * Schraub! *
+= Mist, die Batterien müssen irgendwie alle sein!
+
+[Text 2]
+= Ich brauch neue Batterien!
+
+[Text 3]
+= Aha, da ist das Glas ja. Voll das ekelhafte Zeug, Mann!

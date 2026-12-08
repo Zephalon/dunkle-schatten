@@ -1,0 +1,247 @@
+{
+ "blocks": {
+  "4": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      17
+     ],
+     "stream": [
+      {
+       "text": "Warum sind Sie denn Lehrer geworden?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      18
+     ],
+     "stream": [
+      {
+       "text": "Weil ich einen hatte, der\nmich nicht aufgegeben hat.\nIn Mathe stand ich auf fünf."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Der hat jeden Mittwoch\nmit mir gesessen. Bezahlt\nhat ihm das keiner."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      19
+     ],
+     "stream": [
+      {
+       "text": "Und deshalb sitzen Sie\nin den Ferien hier?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      16,
+      20
+     ],
+     "stream": [
+      {
+       "text": "Unter anderem. Und meine Frau\nstreicht gerade den Flur."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      12
+     ],
+     "stream": [
+      {
+       "text": "Besser stehen? Ich?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "11": [
+     16,
+     20
+    ]
+   }
+  },
+  "9": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      14
+     ],
+     "stream": [
+      {
+       "text": "Und wenn die wieder sprühen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      15
+     ],
+     "stream": [
+      {
+       "text": "Dann streichen wir wieder.\nIch habe sechs Wochen\nFerien und sonst nichts vor."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Irgendwann wird denen die\nFarbe zu teuer. Uns schenkt\nsie der Herr Strubick."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      16
+     ],
+     "stream": [
+      {
+       "text": "Und wenn die uns dabei erwischen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      13,
+      17
+     ],
+     "stream": [
+      {
+       "text": "Dann erwischen sie einen\nLehrer mit Pinsel. Das hat\nhier noch keiner gesehen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Ein Verstärker?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "3": [
+     13,
+     17
+    ]
+   }
+  }
+ },
+ "scenes": {
+  "becker-tom": {
+   "days": [
+    4
+   ],
+   "when": "Herr Becker kann von Tom erzählen",
+   "segments": [
+    {
+     "kind": 2,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "text": "Ach, Karsten, bevor ich es vergesse."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Dein Freund Tom war übrigens hier."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Hat lange vor der Tür gestanden,\nbevor er reingekommen ist."
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "tom-bei-becker"
+    },
+    {
+     "kind": 1,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Und? Können Sie was machen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ich rufe seine Eltern an.\nVersprechen kann ich nichts."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aber hergekommen ist er von selbst."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

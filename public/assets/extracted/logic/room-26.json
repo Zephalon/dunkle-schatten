@@ -1,0 +1,2137 @@
+{
+ "sections": {
+  "walk": 704,
+  "anim": 3158,
+  "omp": 9,
+  "dialogs": 3496,
+  "hotspots": 9,
+  "gfx": 77260
+ },
+ "walk": [
+  {
+   "nodes": [
+    {
+     "x": 260,
+     "y": 102,
+     "scale": 173,
+     "layer": 2,
+     "id": 109,
+     "firstEdge": 2
+    },
+    {
+     "x": 240,
+     "y": 106,
+     "scale": 184,
+     "layer": 2,
+     "id": -109,
+     "firstEdge": 1
+    },
+    {
+     "x": 244,
+     "y": 119,
+     "scale": 220,
+     "layer": 3,
+     "id": 128,
+     "firstEdge": 3
+    },
+    {
+     "x": 183,
+     "y": 114,
+     "scale": 206,
+     "layer": 2,
+     "id": 202,
+     "firstEdge": 5
+    },
+    {
+     "x": 230,
+     "y": 107,
+     "scale": 186,
+     "layer": 2,
+     "id": -5,
+     "firstEdge": 0
+    },
+    {
+     "x": 182,
+     "y": 121,
+     "scale": 226,
+     "layer": 3,
+     "id": -6,
+     "firstEdge": 8
+    },
+    {
+     "x": 129,
+     "y": 124,
+     "scale": 234,
+     "layer": 3,
+     "id": 200,
+     "firstEdge": 6
+    },
+    {
+     "x": 118,
+     "y": 100,
+     "scale": 145,
+     "layer": 3,
+     "id": 3001,
+     "firstEdge": 9
+    },
+    {
+     "x": 98,
+     "y": 95,
+     "scale": 127,
+     "layer": 2,
+     "id": 102,
+     "firstEdge": 9
+    },
+    {
+     "x": 203,
+     "y": 92,
+     "scale": 123,
+     "layer": 0,
+     "id": 100,
+     "firstEdge": 0
+    },
+    {
+     "x": 107,
+     "y": 80,
+     "scale": 117,
+     "layer": 1,
+     "id": 101,
+     "firstEdge": 10
+    }
+   ],
+   "edges": [
+    {
+     "a": 9,
+     "b": 4,
+     "nextA": 0,
+     "nextB": 13,
+     "blocked": 0,
+     "length": 61,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 4,
+     "b": 1,
+     "nextA": 0,
+     "nextB": 3,
+     "blocked": 0,
+     "length": 13,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 1,
+     "b": 0,
+     "nextA": 1,
+     "nextB": 2,
+     "blocked": 0,
+     "length": 30,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 1,
+     "b": 2,
+     "nextA": 2,
+     "nextB": 8,
+     "blocked": 0,
+     "length": 28,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 4,
+     "b": 2,
+     "nextA": 1,
+     "nextB": 3,
+     "blocked": 0,
+     "length": 29,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 4,
+     "b": 3,
+     "nextA": 4,
+     "nextB": 7,
+     "blocked": 0,
+     "length": 64,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 3,
+     "b": 6,
+     "nextA": 5,
+     "nextB": 13,
+     "blocked": 0,
+     "length": 66,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 5,
+     "b": 3,
+     "nextA": 8,
+     "nextB": 6,
+     "blocked": 0,
+     "length": 13,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 5,
+     "b": 2,
+     "nextA": 11,
+     "nextB": 4,
+     "blocked": 0,
+     "length": 71,
+     "vertical": 0,
+     "layer": 3
+    },
+    {
+     "a": 7,
+     "b": 8,
+     "nextA": 12,
+     "nextB": 10,
+     "blocked": 0,
+     "length": 41,
+     "vertical": 0,
+     "layer": 2
+    },
+    {
+     "a": 8,
+     "b": 10,
+     "nextA": 9,
+     "nextB": 10,
+     "blocked": 0,
+     "length": 40,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 6,
+     "b": 5,
+     "nextA": 6,
+     "nextB": 7,
+     "blocked": 0,
+     "length": 59,
+     "vertical": 0,
+     "layer": 3
+    },
+    {
+     "a": 6,
+     "b": 7,
+     "nextA": 11,
+     "nextB": 9,
+     "blocked": 0,
+     "length": 65,
+     "vertical": 1,
+     "layer": 3
+    },
+    {
+     "a": 6,
+     "b": 4,
+     "nextA": 12,
+     "nextB": 5,
+     "blocked": 0,
+     "length": 131,
+     "vertical": 0,
+     "layer": 2
+    }
+   ]
+  },
+  {
+   "nodes": [
+    {
+     "x": 205,
+     "y": 114,
+     "scale": 256,
+     "layer": 1,
+     "id": 300,
+     "firstEdge": 1
+    },
+    {
+     "x": 245,
+     "y": 102,
+     "scale": 200,
+     "layer": 1,
+     "id": -3,
+     "firstEdge": 0
+    },
+    {
+     "x": 260,
+     "y": 99,
+     "scale": 187,
+     "layer": 1,
+     "id": 301,
+     "firstEdge": 0
+    },
+    {
+     "x": 112,
+     "y": 122,
+     "scale": 256,
+     "layer": 2,
+     "id": 400,
+     "firstEdge": 4
+    },
+    {
+     "x": 108,
+     "y": 103,
+     "scale": 165,
+     "layer": 2,
+     "id": 401,
+     "firstEdge": 3
+    },
+    {
+     "x": 100,
+     "y": 95,
+     "scale": 128,
+     "layer": 2,
+     "id": -4,
+     "firstEdge": 2
+    },
+    {
+     "x": 103,
+     "y": 81,
+     "scale": 124,
+     "layer": 0,
+     "id": 402,
+     "firstEdge": 2
+    }
+   ],
+   "edges": [
+    {
+     "a": 2,
+     "b": 1,
+     "nextA": 0,
+     "nextB": 1,
+     "blocked": 0,
+     "length": 20,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 1,
+     "b": 0,
+     "nextA": 0,
+     "nextB": 5,
+     "blocked": 0,
+     "length": 51,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 6,
+     "b": 5,
+     "nextA": 2,
+     "nextB": 3,
+     "blocked": 0,
+     "length": 31,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 5,
+     "b": 4,
+     "nextA": 2,
+     "nextB": 4,
+     "blocked": 0,
+     "length": 32,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 4,
+     "b": 3,
+     "nextA": 3,
+     "nextB": 5,
+     "blocked": 0,
+     "length": 51,
+     "vertical": 1,
+     "layer": 2
+    },
+    {
+     "a": 3,
+     "b": 0,
+     "nextA": 4,
+     "nextB": 1,
+     "blocked": 0,
+     "length": 95,
+     "vertical": 0,
+     "layer": 1
+    }
+   ]
+  }
+ ],
+ "anim": {
+  "entries": [
+   {
+    "object": 200,
+    "link": 2492,
+    "at": 64,
+    "sequences": [
+     1848,
+     1898,
+     1937,
+     1898,
+     1898
+    ]
+   },
+   {
+    "object": 132,
+    "link": 2552,
+    "at": 194,
+    "sequences": [
+     2144,
+     2083,
+     2083,
+     2092,
+     2083,
+     2288,
+     2310
+    ]
+   },
+   {
+    "object": 128,
+    "link": 2620,
+    "at": 328,
+    "sequences": [
+     2144,
+     2083,
+     2083,
+     2083,
+     2092,
+     2288,
+     2310
+    ]
+   },
+   {
+    "object": 204,
+    "link": 2688,
+    "at": 462,
+    "sequences": [
+     2358,
+     2144,
+     2375
+    ]
+   },
+   {
+    "object": 211,
+    "link": 2722,
+    "at": 588,
+    "sequences": [
+     2144,
+     2288,
+     2310
+    ]
+   },
+   {
+    "object": 213,
+    "link": 2790,
+    "at": 714,
+    "sequences": [
+     2144,
+     2288,
+     2310
+    ]
+   },
+   {
+    "object": 214,
+    "link": 2824,
+    "at": 840,
+    "sequences": [
+     2144,
+     2288,
+     2310
+    ]
+   },
+   {
+    "object": 215,
+    "link": 2858,
+    "at": 966,
+    "sequences": [
+     2144,
+     2288,
+     2310
+    ]
+   },
+   {
+    "object": 216,
+    "link": 2892,
+    "at": 1092,
+    "sequences": [
+     2144,
+     2288,
+     2310
+    ]
+   },
+   {
+    "object": 217,
+    "link": 2926,
+    "at": 1218,
+    "sequences": [
+     2144,
+     2288,
+     2310
+    ]
+   },
+   {
+    "object": 219,
+    "link": 2994,
+    "at": 1344,
+    "sequences": [
+     2144,
+     2288,
+     2310
+    ]
+   },
+   {
+    "object": 221,
+    "link": 3062,
+    "at": 1470,
+    "sequences": [
+     2390,
+     2426,
+     2390
+    ]
+   },
+   {
+    "object": 223,
+    "link": 3110,
+    "at": 1596,
+    "sequences": [
+     2390,
+     2426,
+     2390
+    ]
+   },
+   {
+    "object": 224,
+    "link": 3134,
+    "at": 1722,
+    "sequences": [
+     2390,
+     2426,
+     2460
+    ]
+   }
+  ],
+  "raw": "414e380740000000c200000048010000ce0100004c020000ca02000048030000c603000044040000c204000040050000be0500003c060000ba06000000000000bc09c80005000000000000000a140f0f00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e495338076a0791076a076a07f809840007000000000000000a140f1300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49536008230823082c082308f00806093c0a800007000000000000000a140f1300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e495360082308230823082c08f0080609800acc0003000000000000000a140f1300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e4953360960084709a20ad30003000000000000000a140f1300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49536008f0080609e60ad50003000000000000000a140f1300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49536008f0080609080bd60003000000000000000a140f1300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49536008f00806092a0bd70003000000000000000a140f1300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49536008f00806094c0bd80003000000000000000a140f1300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49536008f00806096e0bd90003000000000000000a140f1300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49536008f0080609b20bdb0003000000000000000a140f1300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49536008f0080609f60bdd0003000000000000000a140f0900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e495356097a095609260cdf0003000000000000000a140f0900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e495356097a0956093e0ce00003000000000000000a140f0900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e495356097a099c09036a07060c6a079b325a26000102030405060708080d0d0e0e0f0f0c0c000204060808010305070c0c0d0d0e0e0f0f080802039107060c91079b1e3c1b0001020304050607080002040608010305070003060104070205080203af07060caf079b141e120009010a020b0309040a050b0609070a080b0203da07058b14190b161718191a1b1c0e1c1d1e060b03d7079b141e0b161718191a1b1c0e1c1d1e020d910703230811283c060c2308993c00000101020203030404050506060707080809090101030305050707090900000202040406060808020205050808010104040707000003030606090902032c08111e280de007036008060c60089b141e28000a010b020c030d040e050f0610071108120913050a060b070c080d090e000f01100211031204130203f008060cf0080e0573088c08a508be08d7089b142814000a010b020c030d040e050f0610071108120913029b142814050a060b070c080d090e000f0110021103120413029b1e32140000010102020303040405050606070708080909029b1e32140101030305050707090900000202040406060808029b1e3214020205050808010104040707000003030606090902030609060c06098b0f140a0001020304050607080902033609060c36099b1e3c2400010203040a05060708090d00020406080b01030507090e00030609020c05080104070f02034709060c4709a3285005000100010202035609060c5609a30a140301020302037a09060c7a099b283c1800000101020203030000020201010303000102030002010302039c09060c9c099b141916040506070809000406080105070904070205080306090203bc09060cbc099b1e2814000102030405060708090002040608010305070902da090000c80000000000000000000003050003050003010404040102020200000100c9000000000000000000000000010000030000000103030001031a0a000084000000000000000000000200000202000002020101010101010101010100000500ce0000000000fdff080000010203020100000000000102030201000000005e0a000080000000000000000000000304030000030300040102010201020204020200000500d2000000000003000900000102030201000102030303020201010000000300000000cc0000000000000000000001020300010203000102030001020300010203c40a0000d3000000000000000000000200000202000002020101010101010101010100000500d40000000000f9ff0500000102010000000100000001020100000102010000000000d5000000000000000000000100000101000001010202020202020202020200000000d6000000000000000000000000000000000000000101010101010100000000000000d7000000000000000000010101010101010101010000000000000001010100000000d80000000000000000000000010101010101000102020002020202020200900b0000d9000000000000000000000000000000000000000101010101010101010100000500da000000000002000a000000000000000101000000000000010101010000d40b0000db000000000000000000000200000202000002020103040103040103040300000500dc00000000000000040001010101010100000101010101010100000001010e0c0000dd0000000000000000000102030204000104020300000500de00000000000200fcff0000000000000000000000000000df0000000000000000000001060103020405030400000000e000000000000000000001020304000105030005"
+ },
+ "omp": null,
+ "dialogs": [
+  {
+   "segments": [
+    {
+     "kind": 4,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "text": "Toll, was die Kids hier gemacht haben.\nHätt ich denen nicht zugetraut."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Die haben mächtig zugelangt und alles\nmögliche organisiert - wie die Profis."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Den Rest schaffen die auch noch.\nFehlt ja nicht mehr viel."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "op": 3,
+       "arg": 31
+      },
+      {
+       "op": 3,
+       "arg": 26
+      },
+      {
+       "text": "Meint der Bürgermeister auch. Der hat\nsogar noch einen Scheck hiergelassen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 4,
+     "unk": 0,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Sowas hat der auch\nnoch nicht erlebt..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Dafür geht aber auch jetzt die Post ab.\nDie haben ja 'n knallharten Sound."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 4,
+     "unk": 0,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "War 'ne tolle Idee von Karsten,\ndas mit Biggi und den \"5-2-12\"."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      8
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Der Karsten ist wirklich\nein feiner Kerl."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Hat erzählt, hier soll jetzt auch ausländischen\nSchülern bei den Schulaufgaben geholfen werden."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      9
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Das stimmt."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "text": "Da kommt er ja endlich."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      10
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Mensch Leute!\nDas war knapp."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      11
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Du bist 'n bißchen spät dran, was?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      12
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Das kannst Du glauben!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 4,
+     "unk": 0,
+     "next": [
+      13
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Du bist ja total verschwitzt.\n"
+      },
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Und was hast Du da?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      14
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Die Buttersäure!\nSo 'ne Sauerei..."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Die wollten die ganze\nChose hier schmeißen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      15
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Wer wollte was schmeißen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      16
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Die Idioten, mit denen der\nStauf früher rumgehangen ist."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Die wollten die Buttersäure schmeißen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "unk": 0,
+     "next": [
+      17
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Und warum?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      18
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Denen stinkt das mit der Fabrik. Erstens\nüberhaupt und weil hier jeder reindarf."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      19
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Aber die sind doch ganz friedlich."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      20
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Meinst Du!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Die warten nur darauf,\ndie Sau rauszulassen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 4,
+     "unk": 0,
+     "next": [
+      21
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Worauf warten die?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      22
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Mensch!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Hier auf die Buttersäure. Ich war\nnur 'n paar Minuten früher dran."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 4,
+     "unk": 0,
+     "next": [
+      23
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Früher als wer?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      24
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Diese Idioten vom Stauf!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 4,
+     "unk": 0,
+     "next": [
+      25
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Ich versteh nur Bahnhof."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      26
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "text": "Ich erzähls euch später."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      27
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "op": 3,
+       "arg": 32
+      },
+      {
+       "text": "Dann sind die doch härter,\nals ich am Anfang dachte."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 4,
+     "unk": 0,
+     "next": [
+      28
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 2
+      },
+      {
+       "op": 3,
+       "arg": 20
+      },
+      {
+       "op": 3,
+       "arg": 28
+      },
+      {
+       "text": "Mensch, da geht's los!\nWie Karsten gesagt hat."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 5,
+     "unk": 0,
+     "next": [
+      29
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 29
+      },
+      {
+       "text": "Aufhören!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 6,
+     "unk": 0,
+     "next": [
+      30
+     ],
+     "stream": [
+      {
+       "text": "Macht deutsche Musik!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 7,
+     "unk": 0,
+     "next": [
+      31
+     ],
+     "stream": [
+      {
+       "text": "Das ist ein deutsches Haus,\nschmeißt die Kanaken raus!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8,
+     "unk": 0,
+     "next": [
+      32
+     ],
+     "stream": [
+      {
+       "text": "Bier macht frei!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 9,
+     "unk": 0,
+     "next": [
+      33
+     ],
+     "stream": [
+      {
+       "text": "Deutschland, Deutschland!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 7,
+     "unk": 0,
+     "next": [
+      34
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 11
+      },
+      {
+       "text": "Werft den Krüppel auf den Müll!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 6,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Laßt die Bimbos tanzen!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 21
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 5,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 33
+      },
+      {
+       "op": 3,
+       "arg": 32
+      },
+      {
+       "op": 3,
+       "arg": 20
+      },
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Holt die da runter!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 6,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Halt die Schnauze, Frau!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 7,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Das ist jetzt unsere Fete."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Das gefällt mir\naber gar nicht!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Hoffentlich weiß Biggi,\nwas sie zu tun hat!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 21
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 5,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 33
+      },
+      {
+       "op": 3,
+       "arg": 32
+      },
+      {
+       "op": 3,
+       "arg": 20
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "op": 3,
+       "arg": 12
+      },
+      {
+       "text": "Genau!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 6,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Zeigts den Idioten!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 7,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Haut denen die Fresse ein!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Ich glaub, das eskaliert!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "So 'n Mist!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 21
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 8,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 33
+      },
+      {
+       "op": 3,
+       "arg": 32
+      },
+      {
+       "op": 3,
+       "arg": 20
+      },
+      {
+       "op": 3,
+       "arg": 100
+      },
+      {
+       "text": "Schnauze da oben!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 9,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Los, entern wir die Bühne und lassen die\nBraut mal 'n astreinen Stagedive hinlegen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 6,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Wenn jemand hier Streit haben will,\nkann er ihn gerne bekommen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 103
+      },
+      {
+       "text": "Wenn die meinen, die könnten hier Terror\nmachen, haben die sich aber geschnitten!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 100
+      },
+      {
+       "op": 3,
+       "arg": 17
+      },
+      {
+       "text": "Komm Karsten. Ich geh zum Mikro.\nUnd Du bring die Buttersäure mit!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 18
+      },
+      {
+       "text": "Okay, Klaus!"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 19
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  null,
+  null,
+  {
+   "segments": [
+    {
+     "kind": 5,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 33
+      },
+      {
+       "op": 3,
+       "arg": 30
+      },
+      {
+       "op": 3,
+       "arg": 25
+      },
+      {
+       "text": "5-2-12"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 6,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "5-2-12"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Biggi for President!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 7,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Wir wollen Rock."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 21
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 10,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 31
+      },
+      {
+       "op": 3,
+       "arg": 5
+      },
+      {
+       "op": 3,
+       "arg": 27
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "DU HAST ES GESCHAFFT!\n"
+      },
+      {
+       "op": 1,
+       "arg": 0
+      },
+      {
+       "text": " \nDas Lösungswort für das Preisausschreiben\nheißt "
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "op": 2,
+       "arg": 1
+      },
+      {
+       "op": 1,
+       "arg": 0
+      },
+      {
+       "text": ". Nähere Informationen\nüber das Preisausschreiben kannst Du gleich\nlesen, nachdem Du das Spiel beendet hat.\n \n"
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "Drücke eine Taste oder die Maus, wenn Du\ndas Spiel beenden möchtest."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 40
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hotspots": [],
+ "scene": {
+  "size": [
+   320,
+   128
+  ],
+  "grid": [
+   20,
+   8
+  ],
+  "sprites": 306,
+  "layers": [
+   {
+    "tilemapAt": 52316,
+    "objects": [
+     {
+      "id": 221,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 123,
+      "y": 61,
+      "sprite": 8,
+      "spriteB": 8,
+      "frame": 0,
+      "frames": 5,
+      "mode": 3,
+      "delay": 30,
+      "raw": "020001007b003d000000080008000000000003dd1e0500000000000000000000"
+     },
+     {
+      "id": 222,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 125,
+      "y": 57,
+      "sprite": 13,
+      "spriteB": 13,
+      "frame": 0,
+      "frames": 1,
+      "mode": 3,
+      "delay": 30,
+      "raw": "020001007d00390000000d000d000000000003de1e0100000000000000000000"
+     },
+     {
+      "id": 223,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 166,
+      "y": 58,
+      "sprite": 14,
+      "spriteB": 14,
+      "frame": 0,
+      "frames": 7,
+      "mode": 3,
+      "delay": 30,
+      "raw": "02000100a6003a0000000e000e000000000003df1e0700000000000000000000"
+     },
+     {
+      "id": 224,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 144,
+      "y": 59,
+      "sprite": 21,
+      "spriteB": 21,
+      "frame": 0,
+      "frames": 6,
+      "mode": 3,
+      "delay": 30,
+      "raw": "0200010090003b000000150015000000000003e01e0600000000000000000000"
+     }
+    ]
+   },
+   {
+    "tilemapAt": 0,
+    "objects": []
+   },
+   {
+    "tilemapAt": 57991,
+    "objects": [
+     {
+      "id": 204,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 125,
+      "y": 72,
+      "sprite": 187,
+      "spriteB": 187,
+      "frame": 0,
+      "frames": 4,
+      "mode": 3,
+      "delay": 30,
+      "raw": "020001007d0048000000bb00bb000000000003cc1e0400000000000000000000"
+     }
+    ]
+   },
+   {
+    "tilemapAt": 65210,
+    "objects": [
+     {
+      "id": 200,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 215,
+      "y": 79,
+      "sprite": 213,
+      "spriteB": 213,
+      "frame": 0,
+      "frames": 6,
+      "mode": 3,
+      "delay": 30,
+      "raw": "02000100d7004f000000d500d5000000000003c81e0600000000000000000000"
+     },
+     {
+      "id": 201,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 215,
+      "y": 89,
+      "sprite": 219,
+      "spriteB": 219,
+      "frame": 0,
+      "frames": 5,
+      "mode": 3,
+      "delay": 30,
+      "raw": "02000100d70059000000db00db000000000003c91e0500000000000000000000"
+     },
+     {
+      "id": 211,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 307,
+      "y": 93,
+      "sprite": 224,
+      "spriteB": 224,
+      "frame": 0,
+      "frames": 3,
+      "mode": 3,
+      "delay": 30,
+      "raw": "0200010033015d000000e000e0000000000003d31e0300000000000000000000"
+     },
+     {
+      "id": 212,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 300,
+      "y": 98,
+      "sprite": 227,
+      "spriteB": 227,
+      "frame": 0,
+      "frames": 3,
+      "mode": 3,
+      "delay": 30,
+      "raw": "020001002c0162000000e300e3000000000003d41e0300000000000000000000"
+     },
+     {
+      "id": 213,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 283,
+      "y": 93,
+      "sprite": 230,
+      "spriteB": 230,
+      "frame": 0,
+      "frames": 3,
+      "mode": 3,
+      "delay": 30,
+      "raw": "020001001b015d000000e600e6000000000003d51e0300000000000000000000"
+     },
+     {
+      "id": 216,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 47,
+      "y": 84,
+      "sprite": 233,
+      "spriteB": 233,
+      "frame": 0,
+      "frames": 3,
+      "mode": 3,
+      "delay": 30,
+      "raw": "020001002f0054000000e900e9000000000003d81e0300000000000000000000"
+     }
+    ]
+   },
+   {
+    "tilemapAt": 75019,
+    "objects": [
+     {
+      "id": 132,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 252,
+      "y": 86,
+      "sprite": 250,
+      "spriteB": 250,
+      "frame": 0,
+      "frames": 3,
+      "mode": 3,
+      "delay": 30,
+      "raw": "02000100fc0056000000fa00fa000000000003841e0300000000000000000000"
+     },
+     {
+      "id": 206,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 249,
+      "y": 94,
+      "sprite": 253,
+      "spriteB": 253,
+      "frame": 0,
+      "frames": 4,
+      "mode": 3,
+      "delay": 30,
+      "raw": "02000100f9005e000000fd00fd000000000003ce1e0400000000000000000000"
+     },
+     {
+      "id": 128,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 225,
+      "y": 93,
+      "sprite": 257,
+      "spriteB": 257,
+      "frame": 0,
+      "frames": 5,
+      "mode": 3,
+      "delay": 30,
+      "raw": "02000100e1005d000000010101010000000003801e0500000000000000000000"
+     },
+     {
+      "id": 210,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 228,
+      "y": 102,
+      "sprite": 262,
+      "spriteB": 262,
+      "frame": 0,
+      "frames": 4,
+      "mode": 3,
+      "delay": 30,
+      "raw": "02000100e40066000000060106010000000003d21e0400000000000000000000"
+     },
+     {
+      "id": 214,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 192,
+      "y": 114,
+      "sprite": 266,
+      "spriteB": 266,
+      "frame": 0,
+      "frames": 2,
+      "mode": 3,
+      "delay": 30,
+      "raw": "02000100c000720000000a010a010000000003d61e0200000000000000000000"
+     },
+     {
+      "id": 215,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 63,
+      "y": 99,
+      "sprite": 268,
+      "spriteB": 268,
+      "frame": 0,
+      "frames": 2,
+      "mode": 3,
+      "delay": 30,
+      "raw": "020001003f00630000000c010c010000000003d71e0200000000000000000000"
+     },
+     {
+      "id": 217,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 175,
+      "y": 101,
+      "sprite": 270,
+      "spriteB": 270,
+      "frame": 0,
+      "frames": 2,
+      "mode": 3,
+      "delay": 30,
+      "raw": "02000100af00650000000e010e010000000003d91e0200000000000000000000"
+     },
+     {
+      "id": 218,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 177,
+      "y": 111,
+      "sprite": 272,
+      "spriteB": 272,
+      "frame": 0,
+      "frames": 2,
+      "mode": 3,
+      "delay": 30,
+      "raw": "02000100b1006f000000100110010000000003da1e0200000000000000000000"
+     },
+     {
+      "id": 219,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 272,
+      "y": 89,
+      "sprite": 274,
+      "spriteB": 274,
+      "frame": 0,
+      "frames": 5,
+      "mode": 3,
+      "delay": 30,
+      "raw": "02000100100159000000120112010000000003db1e0500000000000000000000"
+     },
+     {
+      "id": 220,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 272,
+      "y": 93,
+      "sprite": 279,
+      "spriteB": 279,
+      "frame": 0,
+      "frames": 2,
+      "mode": 3,
+      "delay": 30,
+      "raw": "0200010010015d000000170117010000000003dc1e0200000000000000000000"
+     }
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "id": 200,
+    "type": 17,
+    "flags": 0,
+    "x": 87,
+    "y": 69,
+    "sprite": 1,
+    "frames": 6,
+    "mode": 6,
+    "speed": 12,
+    "raw": "11000002570045000000010001000001000106c80c060000000000000000000000000000000000000000000000000000"
+   }
+  ],
+  "palette": "00fc00fcfcfcecd0b4e0c4a8d8b89cccb094c4a488bc987cb09074a8846ca07c609474588c68508060487858407050386448345c3c2c5438244830204028183420142c181024140ca88458a07c5098744c906c448c64408460387c5834745030704c2c6844246040205c381c5434184c2c1444281040241038200c341c083018042c1404281000240c002008001c0800f4fcfce0f8fcd0f4fcbcf0fcace8fca07c00946c00885c007c5000704000643800582c00502400401c00301400200c00a48c709880688c746080685478604c6c5444604c405440384c3830f8cc74b4ac009c9c008484006868004c4c00303000f4f4f4ececece4e4e4dcdcdcd4d4d4ccccccc8c8c8c0c0c0b8b8b8b0b0b0a8a8a8a0a0a09c9c9c9494948c8c8c8484847c7c7c7474747070706868686060605858585050504848484040403c3c3c3434342c2c2c2424241c1c1c141414101010ecdcd8dcccc8d0bcb8c0aca8b4a098a8908c98847c8c78707c6860705c5464504854443c483830382c282c201c201814"
+ }
+}

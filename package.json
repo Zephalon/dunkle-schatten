@@ -1,0 +1,43 @@
+{
+  "name": "dunkle-schatten-remake",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Browser remake of the 1994 DOS game 'Dunkle Schatten' (Parsec).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "extract": "npm run extract:ui && npm run extract:logic && npm run extract:tables && npm run extract:rooms && npm run extract:sound",
+    "extract:rooms": ".venv/bin/python tools/re/extract_scene.py",
+    "extract:ui": ".venv/bin/python tools/re/extract_ui.py && .venv/bin/python tools/re/extract_font.py && .venv/bin/python tools/re/extract_screens.py",
+    "extract:logic": ".venv/bin/python tools/re/extract_logic.py",
+    "extract:tables": ".venv/bin/python tools/re/extract_code_tables.py",
+    "extract:sound": ".venv/bin/python tools/re/extract_sound.py",
+    "decompile": "sh tools/re/ghidra/run.sh",
+    "test:rib": ".venv/bin/python tools/re/rib_codec.py",
+    "unpack:exes": ".venv/bin/python tools/unpack_all_exes.py",
+    "check": "node tools/_selfcheck.mjs",
+    "check:story": "node tools/_playthrough.mjs",
+    "report:reach": "node tools/reach.mjs",
+    "icons": "node tools/icons.mjs",
+    "texts:export": "node tools/texts.mjs export",
+    "texts:build": "node tools/texts.mjs build",
+    "texts:changes": "node tools/texts.mjs changes",
+    "check:texts": "node tools/texts.mjs check",
+    "check:sound": ".venv/bin/python tools/re/sound_reference.py && node tools/sound_check.mjs",
+    "check:ui": "vite build && node tools/ui_smoke.mjs",
+    "check:story:ui": "vite build && node tools/ui_story.mjs"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

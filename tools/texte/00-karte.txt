@@ -1,0 +1,155 @@
+# Karte (room-00)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Figur#2
+
+## Dinge
+
+[Kalender / Betrachte]
+= Am fünften Tag soll die Einweihung vom Jugendzentrum losgehen!
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Kalender / Benutze]
+# kein eigener Text
+- Vorblättern geht nicht. Zurückblättern leider auch nicht.
+
+[Kalender / Nimm]
+# kein eigener Text
+- Der bleibt hängen. Sonst verzähl ich mich noch mit den Tagen.
+
+[Kalender / Sprich mit]
+# kein eigener Text
+
+## Einzeltexte
+
+[Text 0]
+= Ich werd lieber zuerst mal die Nägel besorgen, wie ich's versprochen habe!
+
+[Text 1]
+= Nee, nee...
+= Ein Versprechen muß man halten, und ich will erst mal diese Nägel besorgen!
+
+[Text 2]
+= Der Laden von Herrn Hajem ist anscheinend gerade geschlossen!
+
+[Text 3]
+= Herr Hajems Laden ist immer noch geschlossen!
+
+[Text 4]
+= Das Jugendzentrum ist geschlossen. Anscheinend ist gerade keiner da!
+
+[Text 5]
+= Sieht ganz so aus, als wären meine Leutchen immer noch nicht da.
+
+[Text 6]
+= Ich glaub, es is 'n bißchen zu spät, um Ralf zu besuchen!
+
+[Text 7]
+= Es ist schon zu spät.
+= Vielleicht schlag ich morgen mal bei Ralf auf.
+
+[Text 8]
+= So spät arbeiten die nicht mehr an unserem Jugendzentrum!
+
+[Text 9]
+= Jetzt ist es zu spät.
+= Ich kann ja morgen früh mal hier vorbeischauen!
+
+[Text 10]
+= Um die Zeit hat Herr Hajem doch schon längst zu!
+
+[Text 11]
+= Wie ich schon mal sagte: Herr Hajem hat bereits zu!
+
+[Text 12]
+= Um die Zeit ist das Monopol schon geschlossen!
+
+[Text 13]
+= Das Monopol macht erst morgen wieder auf, klar?
+
+[Text 14]
+= Die Autowerkstatt ist doch so spät nicht mehr geöffnet!
+
+[Text 15]
+= Und noch mal für die Langsamen: Die Werkstatt ist jetzt zuuuu!
+
+[Text 16]
+= Ich kann doch um diese Zeit nicht mehr ins Krankenhaus!
+
+[Text 17]
+= Hey, wenn ich jetzt ins Krankenhaus gehe, denken die womöglich, ich hab was und lassen mich nicht mehr raus!
+
+[Text 18]
+= So 'n Pech! Die Besuchszeiten sind gerade eben vorbei!
+
+[Text 19]
+= Es ist immer noch keine Besuchszeit!
+
+[Text 20]
+= Zuerst mal sollte ich ein paar Kröten organisieren!
+
+[Text 21]
+= Ohne Cash hat's wenig Sinn, bei Herrn Hajem vorbeizuschauen.
+
+[Text 22]
+= Ralf ist zur Zeit wohl nicht zu Hause.
+
+[Text 23]
+= Ralf ist anscheinend immer noch nicht zu Hause.
+
+[Text 24]
+= Ich weiß nicht, was ich jetzt bei Ralf machen soll.
+
+[Text 25]
+= Ich kann doch dem Ralf nicht ständig auf 'n Wecker gehen!
+
+[Text 26]
+= Keine Ahnung, was ich jetzt bei Herrn Hajem kaufen könnte.
+
+[Text 27]
+= Ich hab immer noch keinen Schimmer, was ich bei Herrn Hajem kaufen könnte.
+
+[Text 28]
+= Herr Hajem hat anscheinend wegen einer Familienfeier geschlossen.
+
+[Text 29]
+= Herr Hajem hat immer noch wegen der Familienfeier geschlossen.
+
+[Text 30]
+= Keinen Bock, mich noch mal mit dem Stauf und seinen Kumpels zu streiten.
+
+[Text 31]
+= Ich hab schon mal gesagt, daß ich keinen Bock auf Staufs Kumpel hab!
+
+[Text 32]
+= Der Ralf ist bestimmt schon im Jugendzentrum!
+
+[Text 33]
+= Ich denke, ich sollte besser langsam ins Jugendzentrum.
+
+[Text 34]
+= Sieht so aus, als hätte das Monopol jetzt zu!
+
+[Text 35]
+= Das Monopol ist immer noch zu!
+
+[Text 36]
+= So ganz ohne Geschenke möchte ich Sefa nicht gerne besuchen!
+
+[Text 37]
+= Ich sagte bereits, daß ich für Sefa erst 'n paar Geschenke kaufen will!
+
+[Text 38]
+= Die Autowerkstatt hat wohl zur Zeit nicht auf!
+
+[Text 39]
+= Die Werkstatt ist immer noch geschlossen.
+
+[Text 40]
+= Laß uns lieber ins Jugendzentrum gehen!
+
+[Text 41]
+= Ich will jetzt nicht nach Hause, sondern endlich ins Jugendzentrum!
+
+[Text 50]
+= Am fünften Tag wollen wir das Jugendzentrum einweihen!

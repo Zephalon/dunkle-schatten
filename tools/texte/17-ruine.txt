@@ -1,0 +1,133 @@
+# Ruine (room-17)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Eingang, Figur#3
+
+## Dinge
+
+[Auto / Betrachte]
+= In dem Wagen siehts aber ziemlich dreckig aus.
+- Dreck bis unters Dach. Dem Besitzer ist alles egal.
+- Wer hier parkt, will nicht gesehen werden.
+
+[Auto / Benutze]
+= Ich werd mich hüten!
+- Wenn die mich an ihrem Wagen erwischen, ist Feierabend.
+
+[Auto / Nimm]
+= Dann platzt meine Tasche.
+- Außerdem will ich mit der Karre nichts zu tun haben.
+
+[Auto / Sprich mit]
+# kein eigener Text
+
+## Einzeltexte
+
+[Text 5]
+= Da sind irgendwelche Typen drin. Da gehe ich lieber nicht hinein.
+
+[Text 6]
+= Zum Schuppen geht es rechts an der alten Ruine vorbei in den Wald.
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Eingang: Dieser blöde Stauf!
+ 1 Figur#3: Easy, Mann!
+ 2 Eingang: Ich hau ihm die dumme Fresse ein!
+ 3 Figur#4: Quatsch nicht rum!
+ 4 Figur#5: Der Stauf is'n Schisser und wenn er die Hosen voll hat, soll er gehen!
+ 5 Figur#3: Genau.
+ 6 Eingang: So ganz ohne Denkzettel?
+ 7 Figur#4: Mann, reg dich endlich ab!
+ 8 Figur#3: Ich hab gedacht, wir machen uns hier 'n Lauen bis abends...
+ 9 Figur#5: Und Du nervst mit dem blöden Stauf in Gegend rum!
+10 Eingang: Ist doch auch wahr, Leute!
+11 Figur#4: Schnauze, will jemand noch was zum Saufen?
+12 Figur#5: Klar, her mit der Dose!
+13 Figur#3: Is' da draußen wer?
+14 Eingang: Quatsch, wer denn?
+15 Figur#4: Dachte, ich hätte da gerade eben was gehört!
+16 Figur#5: Kannst ja mal nachsehen.
+17 Eingang: Vielleicht der Stauf.
+18 Figur#3: Oh, Mann, bist Du blöööde!
+   # Ende
+
+[Gespräch 1]
+ 0 Eingang: Das wird 'n Spaß heute abend werden!
+ 1 Figur#3: Voll die Stinkbombe, Mann!
+ 2 Figur#4: Das Zeug riecht echt wie gerade frisch rausgekotzt!
+ 3 Figur#5: Die werden sich freuen.
+ 4 Eingang: Wer holt das Glas?
+ 5 Figur#4: Das mach ich jetzt gleich.
+ 6 Figur#3: Gut!
+   + Wir andern werden dann schon mal vorgehen und 'n bißchen Randale machen.
+ 7 Figur#5: Und mitten im Getümmel schmeißt Du das Ding los!
+ 8 Eingang: Voll gegen die Wand, Mann.
+ 9 Figur#3: Quatsch, Idiot!
+   + Wenn die das merken, kommen wir da nicht mehr lebend raus.
+10 Figur#4: Wie wärs auf'm Klo?
+11 Figur#5: Gute Idee.
+12 Eingang: Da stinkts doch sowieso!
+13 Figur#3: Hey, Du mußt nicht immer von zu Hause auf andere schließen.
+14 Eingang: Sehr witzig!
+15 Figur#4: Ha, ha, ha...
+16 Figur#5: * Gröhl! *
+17 Eingang: Hey, Schnauze!
+18 Figur#3: Piss dich nicht an.
+19 Figur#4: Holst Du dann das Glas?
+20 Figur#5: Ey, laß mich zuerst den Stoff austrinken!
+21 Figur#3: Prost, auf heute Abend!
+22 Figur#4: Auf "ex"!
+23 Figur#5: Alle auf "ex", Leute!
+24 Eingang: * Schlürf! *
+25 Figur#4: Ha, ha, der Idiot!
+   + Hat sich den Kittel total bekleckert!
+26 Figur#5: Mach dir nicht noch in die Hosen, klar?
+27 Figur#3: Ruhe, Mann!
+   + Kann jedem mal passieren!
+28 Eingang: * Rülps! *
+   + Auf Deutschland!
+29 Figur#5: Und tolle Feten!
+30 Figur#3: Und Allohool!
+31 Figur#4: Und Stinkbomben!
+32 Eingang: Prost, Du Stinkbombe!
+33 Figur#4: Verreck doch dran!
+   # Ende
+
+[Gespräch 2]
+ 0 Figur#3: Sag, mal...
+ 1 Figur#4: Was'n los, Mann?
+ 2 Figur#3: Reich mir noch mal 'ne Ladung Sprit!
+ 3 Figur#4: Und heute abend hängst Du dann rum wie Pik Sieben, was?
+ 4 Figur#5: Außerdem sind das die letzten Dosen!
+ 5 Figur#3: Hey, is' doch scheißegal!
+ 6 Eingang: Klar, Du hast ja auch nix dafür bezahlt, Idiot!
+ 7 Figur#3: Na, und?
+   + Zahl ich eben nächstes Mal!
+ 8 Figur#4: Ha, ha!
+ 9 Figur#3: Was gibt's zu lachen?
+10 Figur#5: Von was denn, häh?
+11 Eingang: Genau, von was denn?
+12 Figur#3: Kann ich was dafür, daß ich nirgendwo 'nen Job kriege?
+13 Figur#4: Bist halt einfach zu blöde!
+14 Figur#3: Selber blöde!
+15 Figur#5: Ey, hört doch auf hier herumzustreiten!
+   + Ist halt Bockmist zur Zeit mit Lehrstellen und sowas.
+16 Figur#3: Ziemlich schwierige Sache.
+17 Figur#4: Mein Alter muß vielleicht auch nächsten Monat gehen.
+18 Figur#5: Das kenn ich von zu Hause!
+   + Meiner dreht nur noch durch und rastet total aus!
+19 Figur#3: Und?
+20 Figur#5: Es knallt halt ab und zu!
+21 Figur#4: Mist!
+22 Eingang: Dann knall halt zurück.
+23 Figur#5: Aber klar!
+   + Mein Alter bricht mir sämtliche Knochen kaputt!
+24 Eingang: Laß uns von was anderem reden...
+   + Das Rumgefruste hier ödet mich so langsam an!
+25 Figur#3: Weil Du eben doof bist!
+26 Eingang: Was war das?
+27 Figur#4: Hey, hört auf!
+28 Eingang: Themawechsel, klar?
+   # Ende

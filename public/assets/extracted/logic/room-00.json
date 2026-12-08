@@ -1,0 +1,2458 @@
+{
+ "sections": {
+  "walk": 1858,
+  "anim": 273,
+  "omp": 9,
+  "dialogs": 3576,
+  "hotspots": 929,
+  "gfx": 59292
+ },
+ "walk": [
+  {
+   "nodes": [
+    {
+     "x": 78,
+     "y": 57,
+     "scale": 112,
+     "layer": 0,
+     "id": 218,
+     "firstEdge": 0
+    },
+    {
+     "x": 89,
+     "y": 59,
+     "scale": 112,
+     "layer": 0,
+     "id": -1,
+     "firstEdge": 0
+    },
+    {
+     "x": 100,
+     "y": 18,
+     "scale": 112,
+     "layer": 0,
+     "id": 223,
+     "firstEdge": 3
+    },
+    {
+     "x": 109,
+     "y": 36,
+     "scale": 112,
+     "layer": 0,
+     "id": -2,
+     "firstEdge": 4
+    },
+    {
+     "x": 134,
+     "y": 39,
+     "scale": 112,
+     "layer": 0,
+     "id": 209,
+     "firstEdge": 57
+    },
+    {
+     "x": 150,
+     "y": 36,
+     "scale": 112,
+     "layer": 0,
+     "id": -203,
+     "firstEdge": 6
+    },
+    {
+     "x": 174,
+     "y": 19,
+     "scale": 112,
+     "layer": 0,
+     "id": 205,
+     "firstEdge": 9
+    },
+    {
+     "x": 167,
+     "y": 38,
+     "scale": 112,
+     "layer": 0,
+     "id": -5,
+     "firstEdge": 8
+    },
+    {
+     "x": 189,
+     "y": 12,
+     "scale": 112,
+     "layer": 0,
+     "id": -6,
+     "firstEdge": 10
+    },
+    {
+     "x": 243,
+     "y": 13,
+     "scale": 112,
+     "layer": 0,
+     "id": -7,
+     "firstEdge": 12
+    },
+    {
+     "x": 296,
+     "y": 20,
+     "scale": 112,
+     "layer": 0,
+     "id": 211,
+     "firstEdge": 2
+    },
+    {
+     "x": 126,
+     "y": 76,
+     "scale": 112,
+     "layer": 0,
+     "id": -8,
+     "firstEdge": 7
+    },
+    {
+     "x": 129,
+     "y": 100,
+     "scale": 112,
+     "layer": 0,
+     "id": 208,
+     "firstEdge": 17
+    },
+    {
+     "x": 177,
+     "y": 41,
+     "scale": 112,
+     "layer": 0,
+     "id": -3,
+     "firstEdge": 11
+    },
+    {
+     "x": 184,
+     "y": 32,
+     "scale": 112,
+     "layer": 0,
+     "id": 206,
+     "firstEdge": 19
+    },
+    {
+     "x": 235,
+     "y": 32,
+     "scale": 112,
+     "layer": 0,
+     "id": 214,
+     "firstEdge": 14
+    },
+    {
+     "x": 201,
+     "y": 59,
+     "scale": 112,
+     "layer": 0,
+     "id": -4,
+     "firstEdge": 44
+    },
+    {
+     "x": 175,
+     "y": 89,
+     "scale": 112,
+     "layer": 0,
+     "id": -9,
+     "firstEdge": 49
+    },
+    {
+     "x": 169,
+     "y": 103,
+     "scale": 112,
+     "layer": 0,
+     "id": -10,
+     "firstEdge": 18
+    },
+    {
+     "x": 239,
+     "y": 62,
+     "scale": 112,
+     "layer": 0,
+     "id": -11,
+     "firstEdge": 15
+    },
+    {
+     "x": 258,
+     "y": 63,
+     "scale": 112,
+     "layer": 0,
+     "id": -217,
+     "firstEdge": 30
+    },
+    {
+     "x": 285,
+     "y": 63,
+     "scale": 112,
+     "layer": 0,
+     "id": -216,
+     "firstEdge": 1
+    },
+    {
+     "x": 274,
+     "y": 54,
+     "scale": 112,
+     "layer": 0,
+     "id": 210,
+     "firstEdge": 1
+    },
+    {
+     "x": 123,
+     "y": 57,
+     "scale": 112,
+     "layer": 0,
+     "id": -12,
+     "firstEdge": 60
+    },
+    {
+     "x": 180,
+     "y": 106,
+     "scale": 112,
+     "layer": 0,
+     "id": -13,
+     "firstEdge": 29
+    },
+    {
+     "x": 218,
+     "y": 104,
+     "scale": 112,
+     "layer": 0,
+     "id": -14,
+     "firstEdge": 33
+    },
+    {
+     "x": 284,
+     "y": 107,
+     "scale": 112,
+     "layer": 0,
+     "id": -15,
+     "firstEdge": 51
+    },
+    {
+     "x": 180,
+     "y": 60,
+     "scale": 112,
+     "layer": 0,
+     "id": 127,
+     "firstEdge": 23
+    },
+    {
+     "x": 155,
+     "y": 80,
+     "scale": 112,
+     "layer": 0,
+     "id": -17,
+     "firstEdge": 28
+    },
+    {
+     "x": 133,
+     "y": 75,
+     "scale": 112,
+     "layer": 0,
+     "id": -18,
+     "firstEdge": 24
+    },
+    {
+     "x": 218,
+     "y": 90,
+     "scale": 112,
+     "layer": 0,
+     "id": -19,
+     "firstEdge": 46
+    },
+    {
+     "x": 197,
+     "y": 17,
+     "scale": 112,
+     "layer": 0,
+     "id": -21,
+     "firstEdge": 37
+    },
+    {
+     "x": 220,
+     "y": 61,
+     "scale": 112,
+     "layer": 0,
+     "id": -22,
+     "firstEdge": 43
+    },
+    {
+     "x": 190,
+     "y": 61,
+     "scale": 112,
+     "layer": 0,
+     "id": -23,
+     "firstEdge": 47
+    },
+    {
+     "x": 286,
+     "y": 77,
+     "scale": 112,
+     "layer": 0,
+     "id": 216,
+     "firstEdge": 50
+    },
+    {
+     "x": 227,
+     "y": 32,
+     "scale": 112,
+     "layer": 0,
+     "id": 215,
+     "firstEdge": 53
+    },
+    {
+     "x": 140,
+     "y": 45,
+     "scale": 112,
+     "layer": 0,
+     "id": 203,
+     "firstEdge": 56
+    },
+    {
+     "x": 179,
+     "y": 116,
+     "scale": 112,
+     "layer": 1,
+     "id": -16,
+     "firstEdge": 69
+    },
+    {
+     "x": 195,
+     "y": 116,
+     "scale": 112,
+     "layer": 1,
+     "id": 213,
+     "firstEdge": 70
+    },
+    {
+     "x": 125,
+     "y": 39,
+     "scale": 112,
+     "layer": 1,
+     "id": -20,
+     "firstEdge": 63
+    },
+    {
+     "x": 151,
+     "y": 51,
+     "scale": 112,
+     "layer": 1,
+     "id": -24,
+     "firstEdge": 62
+    },
+    {
+     "x": 149,
+     "y": 57,
+     "scale": 112,
+     "layer": 1,
+     "id": 217,
+     "firstEdge": 60
+    }
+   ],
+   "edges": [
+    {
+     "a": 1,
+     "b": 0,
+     "nextA": 4,
+     "nextB": 0,
+     "blocked": 0,
+     "length": 26,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 22,
+     "b": 21,
+     "nextA": 59,
+     "nextB": 50,
+     "blocked": 0,
+     "length": 26,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 22,
+     "b": 10,
+     "nextA": 1,
+     "nextB": 58,
+     "blocked": 0,
+     "length": 89,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 1,
+     "b": 2,
+     "nextA": 0,
+     "nextB": 5,
+     "blocked": 0,
+     "length": 99,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 1,
+     "b": 3,
+     "nextA": 3,
+     "nextB": 64,
+     "blocked": 0,
+     "length": 63,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 2,
+     "b": 3,
+     "nextA": 3,
+     "nextB": 4,
+     "blocked": 0,
+     "length": 46,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 4,
+     "b": 5,
+     "nextA": 57,
+     "nextB": 56,
+     "blocked": 0,
+     "length": 37,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 23,
+     "b": 11,
+     "nextA": 60,
+     "nextB": 24,
+     "blocked": 0,
+     "length": 44,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 5,
+     "b": 7,
+     "nextA": 6,
+     "nextB": 66,
+     "blocked": 0,
+     "length": 39,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 6,
+     "b": 7,
+     "nextA": 10,
+     "nextB": 8,
+     "blocked": 0,
+     "length": 47,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 6,
+     "b": 8,
+     "nextA": 9,
+     "nextB": 37,
+     "blocked": 0,
+     "length": 38,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 7,
+     "b": 13,
+     "nextA": 9,
+     "nextB": 25,
+     "blocked": 0,
+     "length": 23,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 8,
+     "b": 9,
+     "nextA": 10,
+     "nextB": 59,
+     "blocked": 0,
+     "length": 123,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 9,
+     "b": 10,
+     "nextA": 12,
+     "nextB": 2,
+     "blocked": 0,
+     "length": 125,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 9,
+     "b": 15,
+     "nextA": 13,
+     "nextB": 58,
+     "blocked": 0,
+     "length": 47,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 9,
+     "b": 19,
+     "nextA": 14,
+     "nextB": 52,
+     "blocked": 0,
+     "length": 114,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 10,
+     "b": 21,
+     "nextA": 13,
+     "nextB": 1,
+     "blocked": 0,
+     "length": 104,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 11,
+     "b": 12,
+     "nextA": 7,
+     "nextB": 41,
+     "blocked": 0,
+     "length": 55,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 12,
+     "b": 18,
+     "nextA": 17,
+     "nextB": 29,
+     "blocked": 0,
+     "length": 92,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 13,
+     "b": 14,
+     "nextA": 11,
+     "nextB": 38,
+     "blocked": 0,
+     "length": 24,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 13,
+     "b": 16,
+     "nextA": 19,
+     "nextB": 44,
+     "blocked": 0,
+     "length": 64,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 15,
+     "b": 19,
+     "nextA": 14,
+     "nextB": 15,
+     "blocked": 0,
+     "length": 70,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 17,
+     "b": 18,
+     "nextA": 49,
+     "nextB": 18,
+     "blocked": 0,
+     "length": 35,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 5,
+     "b": 27,
+     "nextA": 8,
+     "nextB": 68,
+     "blocked": 0,
+     "length": 81,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 11,
+     "b": 29,
+     "nextA": 17,
+     "nextB": 36,
+     "blocked": 0,
+     "length": 16,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 13,
+     "b": 27,
+     "nextA": 20,
+     "nextB": 23,
+     "blocked": 0,
+     "length": 44,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 16,
+     "b": 30,
+     "nextA": 20,
+     "nextB": 46,
+     "blocked": 0,
+     "length": 79,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 17,
+     "b": 27,
+     "nextA": 22,
+     "nextB": 25,
+     "blocked": 0,
+     "length": 68,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 17,
+     "b": 28,
+     "nextA": 27,
+     "nextB": 36,
+     "blocked": 0,
+     "length": 50,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 18,
+     "b": 24,
+     "nextA": 22,
+     "nextB": 69,
+     "blocked": 0,
+     "length": 26,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 19,
+     "b": 20,
+     "nextA": 21,
+     "nextB": 32,
+     "blocked": 0,
+     "length": 43,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 20,
+     "b": 21,
+     "nextA": 30,
+     "nextB": 16,
+     "blocked": 0,
+     "length": 61,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 20,
+     "b": 22,
+     "nextA": 31,
+     "nextB": 2,
+     "blocked": 0,
+     "length": 41,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 24,
+     "b": 25,
+     "nextA": 29,
+     "nextB": 35,
+     "blocked": 0,
+     "length": 87,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 25,
+     "b": 26,
+     "nextA": 33,
+     "nextB": 51,
+     "blocked": 0,
+     "length": 151,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 25,
+     "b": 30,
+     "nextA": 34,
+     "nextB": 26,
+     "blocked": 0,
+     "length": 32,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 28,
+     "b": 29,
+     "nextA": 28,
+     "nextB": 24,
+     "blocked": 0,
+     "length": 52,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 31,
+     "b": 8,
+     "nextA": 54,
+     "nextB": 12,
+     "blocked": 0,
+     "length": 20,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 31,
+     "b": 14,
+     "nextA": 37,
+     "nextB": 19,
+     "blocked": 0,
+     "length": 41,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 31,
+     "b": 9,
+     "nextA": 38,
+     "nextB": 15,
+     "blocked": 0,
+     "length": 107,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 31,
+     "b": 15,
+     "nextA": 39,
+     "nextB": 21,
+     "blocked": 0,
+     "length": 94,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 12,
+     "b": 24,
+     "nextA": 18,
+     "nextB": 33,
+     "blocked": 0,
+     "length": 119,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 24,
+     "b": 26,
+     "nextA": 41,
+     "nextB": 34,
+     "blocked": 0,
+     "length": 237,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 32,
+     "b": 15,
+     "nextA": 55,
+     "nextB": 40,
+     "blocked": 0,
+     "length": 74,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 32,
+     "b": 16,
+     "nextA": 43,
+     "nextB": 47,
+     "blocked": 0,
+     "length": 44,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 32,
+     "b": 19,
+     "nextA": 44,
+     "nextB": 30,
+     "blocked": 0,
+     "length": 43,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 32,
+     "b": 30,
+     "nextA": 45,
+     "nextB": 52,
+     "blocked": 0,
+     "length": 67,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 16,
+     "b": 33,
+     "nextA": 26,
+     "nextB": 49,
+     "blocked": 0,
+     "length": 26,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 27,
+     "b": 33,
+     "nextA": 27,
+     "nextB": 47,
+     "blocked": 0,
+     "length": 22,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 33,
+     "b": 17,
+     "nextA": 48,
+     "nextB": 28,
+     "blocked": 0,
+     "length": 72,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 34,
+     "b": 21,
+     "nextA": 51,
+     "nextB": 31,
+     "blocked": 0,
+     "length": 32,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 34,
+     "b": 26,
+     "nextA": 50,
+     "nextB": 42,
+     "blocked": 0,
+     "length": 69,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 19,
+     "b": 30,
+     "nextA": 45,
+     "nextB": 35,
+     "blocked": 0,
+     "length": 76,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 35,
+     "b": 15,
+     "nextA": 55,
+     "nextB": 43,
+     "blocked": 0,
+     "length": 18,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 35,
+     "b": 31,
+     "nextA": 53,
+     "nextB": 40,
+     "blocked": 0,
+     "length": 76,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 35,
+     "b": 32,
+     "nextA": 54,
+     "nextB": 46,
+     "blocked": 0,
+     "length": 70,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 36,
+     "b": 5,
+     "nextA": 67,
+     "nextB": 23,
+     "blocked": 0,
+     "length": 25,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 36,
+     "b": 4,
+     "nextA": 56,
+     "nextB": 65,
+     "blocked": 0,
+     "length": 16,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 10,
+     "b": 15,
+     "nextA": 16,
+     "nextB": 53,
+     "blocked": 0,
+     "length": 145,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 22,
+     "b": 9,
+     "nextA": 32,
+     "nextB": 39,
+     "blocked": 0,
+     "length": 110,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 41,
+     "b": 23,
+     "nextA": 62,
+     "nextB": 63,
+     "blocked": 0,
+     "length": 59,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 41,
+     "b": 27,
+     "nextA": 60,
+     "nextB": 48,
+     "blocked": 0,
+     "length": 71,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 41,
+     "b": 40,
+     "nextA": 61,
+     "nextB": 68,
+     "blocked": 0,
+     "length": 14,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 23,
+     "b": 39,
+     "nextA": 7,
+     "nextB": 65,
+     "blocked": 0,
+     "length": 42,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 3,
+     "b": 39,
+     "nextA": 5,
+     "nextB": 63,
+     "blocked": 0,
+     "length": 37,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 39,
+     "b": 4,
+     "nextA": 64,
+     "nextB": 6,
+     "blocked": 0,
+     "length": 20,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 40,
+     "b": 7,
+     "nextA": 62,
+     "nextB": 11,
+     "blocked": 0,
+     "length": 43,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 40,
+     "b": 36,
+     "nextA": 66,
+     "nextB": 57,
+     "blocked": 0,
+     "length": 28,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 40,
+     "b": 27,
+     "nextA": 67,
+     "nextB": 61,
+     "blocked": 0,
+     "length": 71,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 24,
+     "b": 37,
+     "nextA": 42,
+     "nextB": 70,
+     "blocked": 0,
+     "length": 22,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 37,
+     "b": 38,
+     "nextA": 69,
+     "nextB": 70,
+     "blocked": 0,
+     "length": 36,
+     "vertical": 0,
+     "layer": 1
+    }
+   ]
+  }
+ ],
+ "anim": {
+  "entries": [
+   {
+    "object": 200,
+    "link": 237,
+    "at": 12,
+    "sequences": [
+     182,
+     214,
+     205
+    ]
+   }
+  ],
+  "raw": "414e8a000c00000000000000ed00c80003000000000000000a140f0300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e4953b600d600cd00039b00051708008a0a03ff00011702000003b00006820128051709008a0a030100ff1703000003b6000da20003cd00113c50060ccc009b28500701010202030303020203d600111e280dbc0003ed00060cec009b141e0a000100020003010001020202ff000000c80000000000000000000000000000000500c900000000000d00240000010203"
+ },
+ "omp": null,
+ "dialogs": [
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ich werd lieber zuerst mal die Nägel\nbesorgen, wie ich's versprochen habe!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Nee, nee..."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ein Versprechen muß man halten, und ich\nwill erst mal diese Nägel besorgen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Der Laden von Herrn Hajem ist\nanscheinend gerade geschlossen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Herr Hajems Laden ist\nimmer noch geschlossen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Das Jugendzentrum ist geschlossen.\nAnscheinend ist gerade keiner da!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Sieht ganz so aus, als wären\nmeine Leutchen immer noch nicht da."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ich glaub, es is 'n bißchen\nzu spät, um Ralf zu besuchen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Es ist schon zu spät."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Vielleicht schlag ich\nmorgen mal bei Ralf auf."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "So spät arbeiten die nicht\nmehr an unserem Jugendzentrum!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Jetzt ist es zu spät."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich kann ja morgen früh\nmal hier vorbeischauen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Um die Zeit hat Herr\nHajem doch schon längst zu!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Wie ich schon mal sagte:\nHerr Hajem hat bereits zu!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Um die Zeit ist das\nMonopol schon geschlossen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Das Monopol macht erst\nmorgen wieder auf, klar?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Die Autowerkstatt ist doch\nso spät nicht mehr geöffnet!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Und noch mal für die Langsamen:\nDie Werkstatt ist jetzt zuuuu!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ich kann doch um diese Zeit\nnicht mehr ins Krankenhaus!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Hey, wenn ich jetzt ins Krankenhaus\ngehe, denken die womöglich, ich hab\nwas und lassen mich nicht mehr raus!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "So 'n Pech! Die Besuchszeiten\nsind gerade eben vorbei!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Es ist immer noch\nkeine Besuchszeit!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Zuerst mal sollte ich ein\npaar Kröten organisieren!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ohne Cash hat's wenig Sinn, bei\nHerrn Hajem vorbeizuschauen."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ralf ist zur Zeit\nwohl nicht zu Hause."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ralf ist anscheinend\nimmer noch nicht zu Hause."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ich weiß nicht, was ich\njetzt bei Ralf machen soll."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ich kann doch dem Ralf nicht\nständig auf 'n Wecker gehen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Keine Ahnung, was ich jetzt\nbei Herrn Hajem kaufen könnte."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ich hab immer noch keinen Schimmer,\nwas ich bei Herrn Hajem kaufen könnte."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Herr Hajem hat anscheinend wegen\neiner Familienfeier geschlossen."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Herr Hajem hat immer noch wegen\nder Familienfeier geschlossen."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Keinen Bock, mich noch mal mit dem\nStauf und seinen Kumpels zu streiten."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ich hab schon mal gesagt, daß ich\nkeinen Bock auf Staufs Kumpel hab!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Der Ralf ist bestimmt\nschon im Jugendzentrum!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ich denke, ich sollte besser\nlangsam ins Jugendzentrum."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Sieht so aus, als hätte\ndas Monopol jetzt zu!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Das Monopol ist immer noch zu!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "So ganz ohne Geschenke möchte\nich Sefa nicht gerne besuchen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ich sagte bereits, daß ich für Sefa\nerst 'n paar Geschenke kaufen will!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Die Autowerkstatt hat\nwohl zur Zeit nicht auf!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Die Werkstatt ist immer\nnoch geschlossen."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Laß uns lieber ins\nJugendzentrum gehen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Ich will jetzt nicht nach Hause,\nsondern endlich ins Jugendzentrum!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Am fünften Tag wollen wir\ndas Jugendzentrum einweihen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hotspots": [
+  {
+   "id": 223,
+   "flags": 195,
+   "class": 3,
+   "rect": {
+    "x": 76,
+    "y": 0,
+    "w": 42,
+    "h": 35
+   },
+   "name": "Schuppen",
+   "label": "Schuppen",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 218,
+   "flags": 195,
+   "class": 3,
+   "rect": {
+    "x": 61,
+    "y": 37,
+    "w": 34,
+    "h": 28
+   },
+   "name": "Ruine",
+   "label": "Ruine",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 217,
+   "flags": 227,
+   "class": 3,
+   "rect": {
+    "x": 116,
+    "y": 41,
+    "w": 35,
+    "h": 25
+   },
+   "name": "Kiosk",
+   "label": "Kiosk",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 209,
+   "flags": 195,
+   "class": 3,
+   "rect": {
+    "x": 127,
+    "y": 15,
+    "w": 25,
+    "h": 26
+   },
+   "name": "Türkischer Laden",
+   "label": "Türkischer Laden",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 203,
+   "flags": 211,
+   "class": 3,
+   "rect": {
+    "x": 141,
+    "y": 33,
+    "w": 19,
+    "h": 16
+   },
+   "name": "Wohnung",
+   "label": "Wohnung",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 208,
+   "flags": 243,
+   "class": 3,
+   "rect": {
+    "x": 101,
+    "y": 84,
+    "w": 39,
+    "h": 32
+   },
+   "name": "Jugendzentrum",
+   "label": "Jugendzentrum",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 206,
+   "flags": 195,
+   "class": 3,
+   "rect": {
+    "x": 173,
+    "y": 15,
+    "w": 21,
+    "h": 24
+   },
+   "name": "Jörgs Haus",
+   "label": "Jörgs Haus",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 205,
+   "flags": 195,
+   "class": 3,
+   "rect": {
+    "x": 158,
+    "y": 0,
+    "w": 26,
+    "h": 20
+   },
+   "name": "Ralfs Wohnung",
+   "label": "Ralfs Wohnung",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 214,
+   "flags": 195,
+   "class": 3,
+   "rect": {
+    "x": 216,
+    "y": 9,
+    "w": 33,
+    "h": 33
+   },
+   "name": "Bogenstraße",
+   "label": "Bogenstraße",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 215,
+   "flags": 195,
+   "class": 3,
+   "rect": {
+    "x": 216,
+    "y": 9,
+    "w": 33,
+    "h": 33
+   },
+   "name": "Bogenstraße",
+   "label": "Bogenstraße",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 211,
+   "flags": 211,
+   "class": 3,
+   "rect": {
+    "x": 280,
+    "y": 0,
+    "w": 40,
+    "h": 37
+   },
+   "name": "Schule",
+   "label": "Schule",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 216,
+   "flags": 211,
+   "class": 3,
+   "rect": {
+    "x": 285,
+    "y": 51,
+    "w": 35,
+    "h": 43
+   },
+   "name": "Krankenhaus",
+   "label": "Krankenhaus",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 210,
+   "flags": 211,
+   "class": 3,
+   "rect": {
+    "x": 271,
+    "y": 42,
+    "w": 21,
+    "h": 21
+   },
+   "name": "\"Monopol\"",
+   "label": "\"Monopol\"",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 213,
+   "flags": 195,
+   "class": 3,
+   "rect": {
+    "x": 174,
+    "y": 95,
+    "w": 35,
+    "h": 33
+   },
+   "name": "Werkstatt",
+   "label": "Werkstatt",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 202,
+   "flags": 192,
+   "class": 0,
+   "rect": {
+    "x": 3,
+    "y": 2,
+    "w": 34,
+    "h": 36
+   },
+   "name": "Kalender",
+   "label": "Kalender",
+   "replies": [
+    null,
+    null,
+    [
+     {
+      "text": "Am fünften Tag soll die Einweihung\nvom Jugendzentrum losgehen!"
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  }
+ ],
+ "scene": {
+  "size": [
+   320,
+   128
+  ],
+  "grid": [
+   20,
+   8
+  ],
+  "sprites": 185,
+  "layers": [
+   {
+    "tilemapAt": 46649,
+    "objects": [
+     {
+      "id": 223,
+      "type": 10,
+      "typeName": null,
+      "flags": 1,
+      "x": 86,
+      "y": 4,
+      "sprite": 1,
+      "spriteB": 1,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a000100560004000000010001000000000000df000100000000000000000000"
+     },
+     {
+      "id": 218,
+      "type": 10,
+      "typeName": null,
+      "flags": 1,
+      "x": 71,
+      "y": 47,
+      "sprite": 2,
+      "spriteB": 2,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a00010047002f000000020002000000000000da000100000000000000000000"
+     },
+     {
+      "id": 209,
+      "type": 10,
+      "typeName": null,
+      "flags": 1,
+      "x": 132,
+      "y": 20,
+      "sprite": 3,
+      "spriteB": 3,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a000100840014000000030003000000000000d1000100000000000000000000"
+     },
+     {
+      "id": 203,
+      "type": 10,
+      "typeName": null,
+      "flags": 1,
+      "x": 144,
+      "y": 38,
+      "sprite": 4,
+      "spriteB": 4,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a000100900026000000040004000000000000cb000100000000000000000000"
+     },
+     {
+      "id": 208,
+      "type": 10,
+      "typeName": null,
+      "flags": 1,
+      "x": 111,
+      "y": 94,
+      "sprite": 5,
+      "spriteB": 5,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a0001006f005e000000050005000000000000d0000100000000000000000000"
+     },
+     {
+      "id": 205,
+      "type": 10,
+      "typeName": null,
+      "flags": 1,
+      "x": 166,
+      "y": 4,
+      "sprite": 6,
+      "spriteB": 6,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a000100a60004000000060006000000000000cd000100000000000000000000"
+     },
+     {
+      "id": 206,
+      "type": 10,
+      "typeName": null,
+      "flags": 1,
+      "x": 173,
+      "y": 15,
+      "sprite": 7,
+      "spriteB": 7,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a000100ad000f000000070007000000000000ce000100000000000000000000"
+     },
+     {
+      "id": 214,
+      "type": 10,
+      "typeName": null,
+      "flags": 1,
+      "x": 226,
+      "y": 19,
+      "sprite": 8,
+      "spriteB": 8,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a000100e20013000000080008000000000000d6000100000000000000000000"
+     },
+     {
+      "id": 215,
+      "type": 10,
+      "typeName": null,
+      "flags": 0,
+      "x": 320,
+      "y": 200,
+      "sprite": 9,
+      "spriteB": 9,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a0000004001c8000000090009000000000000d7000100000000000000000000"
+     },
+     {
+      "id": 211,
+      "type": 10,
+      "typeName": null,
+      "flags": 1,
+      "x": 290,
+      "y": 7,
+      "sprite": 10,
+      "spriteB": 10,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a0001002201070000000a000a000000000000d3000100000000000000000000"
+     },
+     {
+      "id": 210,
+      "type": 10,
+      "typeName": null,
+      "flags": 1,
+      "x": 276,
+      "y": 47,
+      "sprite": 11,
+      "spriteB": 11,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a00010014012f0000000b000b000000000000d2000100000000000000000000"
+     },
+     {
+      "id": 216,
+      "type": 10,
+      "typeName": null,
+      "flags": 1,
+      "x": 289,
+      "y": 61,
+      "sprite": 12,
+      "spriteB": 12,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a00010021013d0000000c000c000000000000d8000100000000000000000000"
+     },
+     {
+      "id": 217,
+      "type": 10,
+      "typeName": null,
+      "flags": 1,
+      "x": 126,
+      "y": 46,
+      "sprite": 13,
+      "spriteB": 13,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a0001007e002e0000000d000d000000000000d9000100000000000000000000"
+     },
+     {
+      "id": 213,
+      "type": 10,
+      "typeName": null,
+      "flags": 1,
+      "x": 184,
+      "y": 105,
+      "sprite": 14,
+      "spriteB": 14,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a000100b800690000000e000e000000000000d5000100000000000000000000"
+     }
+    ]
+   },
+   {
+    "tilemapAt": 0,
+    "objects": [
+     {
+      "id": 200,
+      "type": 10,
+      "typeName": null,
+      "flags": 0,
+      "x": 240,
+      "y": 5,
+      "sprite": 175,
+      "spriteB": 175,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a000000f00005000000af00af000000000000c8000100000000000000000000"
+     },
+     {
+      "id": 201,
+      "type": 10,
+      "typeName": null,
+      "flags": 0,
+      "x": 253,
+      "y": 41,
+      "sprite": 176,
+      "spriteB": 176,
+      "frame": 0,
+      "frames": 4,
+      "mode": 0,
+      "delay": 0,
+      "raw": "0a000000fd0029000000b000b0000000000000c9000400000000000000000000"
+     },
+     {
+      "id": 202,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 3,
+      "y": 2,
+      "sprite": 180,
+      "spriteB": 180,
+      "frame": 0,
+      "frames": 5,
+      "mode": 0,
+      "delay": 0,
+      "raw": "02000100030002000000b400b4000000000000ca000500000000000000000000"
+     }
+    ]
+   }
+  ],
+  "actors": [],
+  "palette": "000000fcfcfcecd0b4e0c4a8d8b89cccac90c0a484b89878ac8c6ca484649878589070508464487c5c40705438684c305c442c543c2c483428402c243824202c201c241818000000a88458a07c509c744c946c489064408c5c3c845438804c347c483074442c6c4028683c246038205c341c5430184c2c184828144024103c200c341c0c2c18082818082014041c1004d0e0e0c0d0d0b4c4c4acbcbca4b4b4a07c00906c00845c007850006c4400603800502c00442400381c002c1400200c00a48c709880688c746080685478604c6c5444604c405440384c3830ccc400b4ac009c9c008484006868004c4c00303000fcf4f4f4e8e8ece0e0e4d8d8dcd0d0d4c8c8ccc0c0c4b8b8bcb0b0b4a8a8b0a0a0a89898a09090988888908080887878807070786868706464685c5c6454545c4c4c5444444c40404438383c3030342c2c2c2424241c1c1c1818181010100c0cd0cca4c4c094b8b088aca47ca09870948c6888805c807450746848685c3c5c503450442c44382438301c2c2414241c10"
+ }
+}

@@ -1,0 +1,69 @@
+# Globale Texte des Originals (Dunkle Schatten, 1994): fester Index, einmal aus den Spieldaten abgezogen. Das Skript dazu liegt nicht mehr im Repository; die Datei wird nicht neu erzeugt, damit die Zitate stimmen.
+# Format: Index| Text. Die erste Spalte ist der Index, den die anderen Dokumente zitieren (mit "g" davor); er ist keine Zeilennummer.
+# Ein Zeilenumbruch im Spiel steht hier als Leerzeichen. Nur lesbare Texte. Ein einzelnes Zeichen vor dem Text ist ein Stil-Byte des Originals.
+# Bearbeitet werden die Texte in tools/texte/ (Ablauf in tools/texte/README.md), nie hier.
+0| fIch glaub nicht, daß mir das jetzt großartig was nützt.
+1| fDas bringt mich jetzt auch nicht weiter.
+2| fIch glaub, das wird 'n ziemlich ödes Gespräch.
+3| fIch glaub, wir machen uns gerade total lächerlich, was?
+4| fIch kann mein Zeugs nur anderen Leuten geben!
+5| fDas funktioniert leider nicht!
+6| fWas soll ich denn jetzt damit?
+7| fDas nutzt nichts.
+8| fIch glaub nicht, daß ich das hier nehmen will.
+9| fDas lassen wir mal lieber.
+10| fDas will ich nicht.
+11| fIch glaub nicht, daß das eine gute Idee ist.
+12| fOhne Gewalt kommen wir garantiert weiter.
+13| fNee, nee - vielleicht kann ich das nochmal gebrauchen!
+14| fIch bin doch kein Kuppler!
+15| fIch kann nichts Besonderes erkennen.
+16| * Grr! * Diese Programmierer mal wieder!
+17| * Wüt! * Haben doch tatsächlich vergessen, den vorgesehenen Dialog einzubauen!
+18| * Schnauf! * Und ich stehe jetzt da und weiß nicht, was ich hier sagen soll! Na ja, wenns die Programmierer vergessen haben, kanns ja auch nichts allzu Wichtiges sein...
+19| * Brüll! * IST ABER TROTZDEM ÄRGERLICH, IHR FAULPELZE VON DER PROGRAMMABTEILUNG!
+20| fVielleicht kann jemand anders das Werkzeug gebrauchen?
+21| fWozu? Es ist doch hell genug!
+22| fDu mußt schon genauer sagen, was Du damit anleuchten willst!
+23| fIch sehe ganz deutlich... Ein helles Licht, das mich gerade blendet.
+24| fDas blendet doch!
+25| fWeißt Du eigentlich,  daß  es  total bescheuert aussieht, wenn man mit der Lampe in der Tasche rumleuchtet?
+26| fDas Ding ist für Schrauben da!
+27| fSolche Geschenke gibt man nicht so einfach weiter.
+28| fDas Zeug stinkt total nach Kotze und ich werd das Glas auf keinen Fall öffnen, klar?
+29| fVielleicht brauch ich meine Kohle noch für wichtigere Dinge.
+30| fSieht nicht so aus, als ob der Schlüssel hier paßt.
+31| fIch sprüh doch nicht so einfach in der Gegend rum.
+32| fMeinst Du nicht, daß jemand anders sich da mehr drüber freuen würde?
+33| fNee, ich will mir die schöne Abendstimmung nicht verderben.
+34| fMein alter Werkzeugkasten. Genau das, was die Kumpels im Jugenzentrum brauchen, was?
+35| fDas ist eine normale Taschenlampe. Ich kann nichts Besonderes sehen.
+36| fDas ist eine Taschenlampe mit einer neuen Batterie.
+37| fDas sind ganz normale Handschuhe aus Gummi.
+38| fEin Schlüsselbund mit einem hübschen vergoldeten Anhänger.
+39| fDas ist der Anhänger, den mir Sefa im Krankenhaus geschenkt hat.
+40| fDas ist ein alter Hifi-Verstärker, den ich von Herrn Becker bekommen habe.
+41| fDas ist eine normale Bohrmaschine. Ich kann nichts Besonderes entdecken.
+42| fDas ist eine normale Batterie. Ich kann nichts Besonderes sehen.
+43| fDas ist ein Glas mit Buttersäure, das ich lieber nicht aufmachen werde.
+44| fMein Vorschuß auf das Taschengeld, den ich von Mutti bekommen habe.
+45| fDas sind die Nägel, die ich für unser Jugendzentrum besorgt habe.
+46| fDas ist der bescheuerte Schlüssel, der in jedem Computerspiel vorkommt.
+47| fDas sind ein paar Dosen Sprühfarben. Ich kann nichts Besonderes entdecken.
+48| fEine alte Lichtorgel, die sich prima in unserem Jugendzentrum machen wird.
+49| f"Hallo Karsten!" "Wir sind zum Einkaufen und kommen erst später wieder." "Im Kühlschrank ist noch ein Rest Erbsensuppe von gestern." "Gruß und Kuß, Mutti."
+50| fDa hat der Stauf aber ganz schön was zusammengekritzelt! Hoffentlich komme ich damit einigermaßen durch den Wald.
+51| fDas ist das Fußball-Magazin, das ich beim Kiosk gekauft habe.
+52| fMal sehen, was in der Broschüre steht...
+53| Wieviele Ausländer leben in Deutschland?
+54| Als Arbeitskräfte ins Land geholt.
+55| Ausländer als Arbeitgeber und Arbeitnehmer!
+56| Die Wohnungen der Ausländer in Deutschland.
+57| Ich glaube, ich habe jetzt genug gelesen.
+59| Ende 1993 lebten in der Bundesrepublik Deutschland rund 81,3 Millionen Menschen. Darunter 6,8 Millionen Menschen mit einer anderen Nationalität. Das sind 8,4 Prozent der Gesamtbevölkerung. In anderen europäischen Ländern beträgt der Anteil der Ausländer im Schnitt: Luxemburg: 30% ; Belgien 9,1% ; Frankreich 6,3% ; Niederlande: 4,6% ; Großbritannien: 4,2%.
+61| Drei Viertel der bei uns lebenden Ausländer kommen aus Mittelmeerländern. Sie wurden von uns selbst über Jahre ins Land geholt - als dringend benötigte Arbeits- kräfte in Boomzeiten. Ihre Familien haben sie später nachgeholt. Sie arbeiten vielfach in Berufen, für die Deutsche sich nicht interessieren. Zunehmend decken sie auch den Bedarf an Facharbeitern in speziellen Branchen.
+63| Jeder vierte Arbeiter in Gießereien ist Ausländer, jeder achte in der Autoindustrie und am Bau, jeder dritte in der Leder- und Wollverarbeitung. Durch Leistung und Nachfrage schaffen sie Arbeits- plätze. Sie sind ein echtes Plus für die Wirtschaft und helfen, den Lebensstandard in Deutschland zu halten. Rund 208.000 Ausländer sind selbständig. Sie geben 125.000 Menschen Brot und Arbeit.
+65| Ausländer sind bei der Wohnungssuche immer sehr benachteiligt, vor allem mit Kindern. Im allgemeinen beziehen sie Altbauwohnungen, zum Teil ohne eigene Toilette und ohne Zentralheizung. Wohnungen, in die Deutsche normalerweise überhaupt nicht einziehen möchten.
+66| fEine Kiste mit irgendwelchem nazimäßigen Propaganda-Quatsch. Da wird mir schon vom bloßem Hinsehen schlecht!
+67| fEin Kugelschreiber eben.
+68| fDas ist eine Tüte Lokum, die ich für Sefa gekauft habe.

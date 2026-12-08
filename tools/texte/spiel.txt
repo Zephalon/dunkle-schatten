@@ -1,0 +1,295 @@
+# Texte außerhalb der Räume (spiel)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+
+## Verben
+
+[Verben]
+=
+= %cBetrachte %c%s
+= %cSprich mit %c%s
+= %cNimm/Gib %c%s
+= %cBenutze %c%s
+= %cBenutze %c%s%c mit %c%s
+= \n**%c Optionsmenü anzeigen \n**
+= %cÖffne %c%s
+= %cSchließe %c%s
+= %cGib %c%s%c an %c%s%c
+= %cGehe durch %c%s
+= %cDrücke %c%s
+= %cNimm %c%s
+= %cGehe zu %c%s
+= %cKlingle bei %c%s
+
+## Gegenstände
+
+[Gegenstände]
+= Werkzeugkasten
+= Lampe
+= Lampe
+= Gummihandschuhe
+= Schlüsselbund
+= Schlüsselanhänger
+= HiFi-Verstärker
+= Bohrmaschine
+= Batterie
+= Buttersäure
+= Geld
+= Nägel
+= Schlüssel
+= Sprühdosen
+= Lichtorgel
+= Zettel
+= Landkarte
+= Sportmagazin
+= Broschüre
+= Holzkiste
+= Kugelschreiber
+= Süßigkeiten
+
+## Einsetzbare Wörter
+
+[Einsetzbare Wörter]
+= Dummy
+= FAIRSTÄNDNIS
+
+## Anrufer
+
+[Anrufer]
+= der Kleintierzuchtverein
+= Familie Penzelklöt
+= das Amt für Denkmalschutz
+= der Fanclub der Roten Dosen
+= die Frau Klorbinger
+= ihre "liebe Großmutter"
+= das städtische Finanzamt
+= die Weihnachtsmannvermittlung
+
+## Startmenü
+
+[Startmenü]
+= Neues Spiel beginnen
+= Altes Spiel fortsetzen
+= Spiel sofort beenden
+
+## Intro
+
+[Intro]
+= In "Dunkle Schatten" übernimmst Du die Rolle von
+= Karsten Wegener und begleitest ihn durch die Schulferien.
+= Karsten hilft freiwillig beim Bau eines Jugendzentrums für
+= sich und seine vielen Freunde in der Stadt mit.
+= Aber Du und deine Freunde seid nicht allein in der Stadt.
+= Und es gibt welche, denen paßt nicht, was ihr machen wollt.
+= Schafft ihr es, das Jugendzentrum pünktlich zu eröffnen,
+= oder werden die gewinnen, die immer alles kaputtmachen?
+= Fünf Tage hast Du Zeit, um Deinen Freunden so gut wie möglich
+= zu helfen. Probleme gibt es genug - wie im echten Leben!
+= Aber laß Dich nicht unterkriegen!
+= Du wirst sehen, daß es für (fast) alles eine Lösung gibt!
+
+## Optionsmenü Titel
+
+[Optionsmenü Titel]
+= Spieloptionen
+
+## Optionsmenü
+
+[Optionsmenü]
+= Musik ein
+= Musik aus
+= Maus schnell
+= Maus normal
+= Maus langsam
+= Maus vertikal langsam
+= Maus horizontal langsam
+= Textanzeige langsam
+= Textanzeige normal
+= Textanzeige schnell
+= Spielerbewegung langsam
+= Spielerbewegung normal
+= Spielerbewegung schnell
+= ****
+= Spielstand speichern
+= Spielstand laden
+= Spiel beenden
+= Zum Spiel
+
+## Rückfragen
+
+[Rückfragen]
+= Wirklich abspeichern?
+= Na klar!
+= Nein, doch nicht!
+= Tatsächlich neu einladen?
+= Aber hundertprozentig!
+= Nein, war ein Versehen!
+= Schon aufhören?
+= Tja, muß leider sein!
+= Huch, hab' mich geirrt!
+= Vorher noch den Spielstand speichern?
+= Natürlich, ist doch klar!
+= Nein!
+
+## Abspann
+
+[Abspann]
+= +
+=
+= /
+= pHerausgeber
+= nBundesministerium des Innern
+= nGraurheindorfer Straße 198
+= n53117 Bonn
+= *
+= *
+= pKonzeption und Beratung
+= nPlatzer Kommunikation GmbH
+= nNymphenburger Str. 88
+= n80636 München
+= *
+= pRealisierung
+= nThe Art Department WA GmbH
+= nPostfach 101905
+= n44719 Bochum
+= *
+= pRedaktion
+= nUlf Hausmanns
+= nThomas Scholl
+= *
+= pGesamtleitung
+= nMarkus Scheer
+= /
+= pProgrammierung
+= nNorbert Schmidt
+= /
+= pTool-Programmierung
+= nEkkehard Heß
+= /
+= pGrafik
+= nMichael Hoffmann
+= /
+= pAnimation
+= nThomas Andre
+= /
+= pMusik
+= nJochen Heß
+= /
+= pVerpackungsdesign
+= nMichael Bohne
+= /
+= pGrafikbearbeitung
+= nHakan Akbiyik
+= nChristian Krämer
+= *
+= cPSM 2.00 Soundsystem
+= cCopyright (C) 1988-1994
+= nNorbert Schmidt & Jochen Heß
+= *
+= *
+= c"Dunkle Schatten"
+= cIm Rahmen der FAIRSTÄNDNIS-Kampagne
+
+## Namen von Dingen, Figuren und Wegen
+
+[Namen]
+= "Monopol"
+= Anja
+= Auf die Straße
+= Aus der Ruine
+= Ausgang
+= Auto
+= Baseballschläger
+= Besen
+= Bett
+= Bild
+= Blech
+= Bogenstraße
+= Bretter
+= Dickicht
+= Dosen
+= Eingang
+= Faß
+= Fenster
+= Fernseher
+= Fotos
+= Frank
+= Früchte
+= Garage
+= Gasse
+= Gast
+= Gäste
+= Glas
+= Hakenkreuz
+= Haustür
+= Helwa
+= Herd
+= Herr Becker
+= Herr Hajem
+= Herr Strubick
+= Hohlweg
+= In den Wald
+= In die Küche
+= In die Ruine
+= Ins Wohnzimmer
+= Jörg
+= Jörgs Haus
+= Jörgs Wohnung
+= Jugendzentrum
+= Kalender
+= Karl
+= Kiosk
+= Kiste
+= Kisten
+= Klingel
+= Krankenhaus
+= Krankenschwester
+= Kühlschrank
+= Loch
+= Mauer
+= Mike
+= Mutter
+= Ofen
+= Pfannen
+= Pflanze
+= Plakat
+= Poster
+= Ralf
+= Ralfs Wohnung
+= Regal
+= Ruine
+= Schrank
+= Schreibtisch
+= Schublade
+= Schule
+= Schulhof
+= Schuppen
+= Sefa
+= Sessel
+= Skateboard
+= Spiegel
+= Spüle
+= Stadt
+= Stangen
+= Stereoanlage
+= Straße
+= Tank
+= Telefon
+= Tisch
+= Tom
+= Traktor
+= Treppenhaus
+= Tür
+= Türkischer Laden
+= Vater
+= Verkehrszeichen
+= Wald
+= Waldweg
+= Werkstatt
+= Werkzeugkasten
+= Wimpel
+= Wohnung
+= Zu meinem Zimmer
+= Zum Wald
+= Zur Küche
+= Zur Stadt

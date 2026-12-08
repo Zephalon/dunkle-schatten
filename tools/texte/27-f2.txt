@@ -1,0 +1,31 @@
+# F2 (room-27)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Figur#2
+
+## Gespräche
+
+[Gespräch 0]
+0 Figur#2: Hey, ihr da!
+1 Figur#2: Euren Mist könnt ihr woanders ablassen, klar?
+2 Figur#2: Aber hier drin interessiert sich keine Sau für eure dämlichen Sprüche.
+  # Ende
+
+[Gespräch 1]
+0 Figur#2: Eure Fete?
+1 Figur#2: Ihr habts wohl irgendwo im Hirn, was?
+2 Figur#2: Wo wart ihr denn gewesen, als alle anderen hier geschuftet haben, he?
+  # Ende
+
+[Gespräch 2]
+0 Figur#2: Hey, keinen Terror - sonst verschwinden wir hier ganz schnell.
+1 Figur#2: Bleibt vernünftig, Leute.
+  # Ende
+
+[Gespräch 4]
+0 Figur#2: Okay, Leute.
+1 Figur#2: Ihr seid riesig.
+2 Figur#2: Alles ohne Zoff und Stoff!
+  + Roger?
+3 Figur#2: Are you ready for take off?
+  # Ende

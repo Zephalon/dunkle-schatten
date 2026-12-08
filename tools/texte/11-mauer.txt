@@ -1,0 +1,62 @@
+# Mauer (room-11)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten
+
+## Dinge
+
+[Schulhof / Betrachte]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Schulhof / Benutze]
+# kein eigener Text
+- Schulhof in den Ferien. Da ist nicht mal Pause.
+
+[Schulhof / Nimm]
+# kein eigener Text
+- Den dürfen sie gern behalten.
+
+[Schulhof / Sprich mit]
+# kein eigener Text
+
+[Mauer / Betrachte]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Mauer / Benutze]
+# kein eigener Text
+- Mit bloßen Händen richte ich an der Mauer nichts aus.
+
+[Mauer / Nimm]
+# kein eigener Text
+- Die steht hier länger, als ich auf der Welt bin.
+
+[Mauer / Sprich mit]
+# kein eigener Text
+
+## Einzeltexte
+
+[Text 0]
+= Ziemlich beschissene Sprüche auf dieser blöden Mauer!
+= Dagegen sollte man mal wirklich irgendwas tun!
+
+[Text 1]
+= Sieht doch schon besser aus! Und ergibt auch viel mehr Sinn.
+
+[Text 2]
+= Nee!
+= Die Sprüche sind doch geil, wieso noch mal übermalen?
+
+## Benutzen mit Dingen
+# Benutze <Gegenstand> mit <Ding>: nur Paare, die auf dem Lösungsweg vorkommen
+# (node tools/reach_give.mjs --things); sonst kommt [Standard 8].
+
+[Mauer / Benutze Kugelschreiber]
+- Signieren? Nee. Herr Becker weiß auch so, von wem die Sprüche sind.
+
+[Mauer / Benutze Gummihandschuhe]
+- Die Farbe ist längst trocken. Die Handschuhe brauch ich für was anderes.
+
+[Mauer / Benutze Holzkiste]
+- Die Zettel aus der Kiste gehören nirgends hin. An die Mauer schon gar nicht.

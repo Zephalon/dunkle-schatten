@@ -1,0 +1,225 @@
+{
+ "blocks": {
+  "23": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      19
+     ],
+     "stream": [
+      {
+       "text": "Wie wars denn bei Tante Ellen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      20
+     ],
+     "stream": [
+      {
+       "text": "Ruhig. Ellen hat gekocht,\nund ich hab zugeschaut."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Das hab ich seit Jahren\nnicht mehr gemacht."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      21
+     ],
+     "stream": [
+      {
+       "text": "Zugeschaut?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      18,
+      22,
+      26,
+      29
+     ],
+     "stream": [
+      {
+       "text": "Mit einer Tasse Kaffee. Im Sitzen.\nMerk dir das Bild, mein Sohn."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "next": [
+      23
+     ],
+     "stream": [
+      {
+       "text": "Was hat Vati denn am Telefon gesagt?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      24
+     ],
+     "stream": [
+      {
+       "text": "Erst mal lange nichts.\nDu kennst ihn ja."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Dann, daß Du ihm einen vom\nJugendamt ins Haus geholt hast."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Und daß das gar nicht so dumm\nwar. Das hat ihn was gekostet."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      25
+     ],
+     "stream": [
+      {
+       "text": "Hat er sich entschuldigt?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      18,
+      22,
+      26,
+      29
+     ],
+     "stream": [
+      {
+       "text": "Auf seine Art. Er hat gefragt,\nwann er mich abholen soll."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "next": [
+      27
+     ],
+     "stream": [
+      {
+       "text": "Warum bist Du eigentlich zurückgekommen?"
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "mutter-gefragt"
+    },
+    {
+     "kind": 2,
+     "next": [
+      28
+     ],
+     "stream": [
+      {
+       "text": "Das hat Ellen mich auch\ngefragt. Jeden Abend."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich hab gesagt: Weil er\nanruft. Spät, aber er ruft an."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aber noch mal fahr ich nicht\neinfach weg. Dann sag ichs\nihm vorher ins Gesicht."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      18,
+      22,
+      26,
+      29
+     ],
+     "stream": [
+      {
+       "text": "Das trau ich dir zu."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Hausesel?"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "3": [
+     18,
+     22,
+     26,
+     29
+    ]
+   }
+  }
+ },
+ "scenes": {}
+}

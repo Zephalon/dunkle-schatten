@@ -1,0 +1,338 @@
+{
+ "sections": {
+  "walk": 9,
+  "anim": 265,
+  "omp": 9,
+  "dialogs": 673,
+  "hotspots": 9,
+  "gfx": 47684
+ },
+ "walk": null,
+ "anim": {
+  "entries": [
+   {
+    "object": 200,
+    "link": 197,
+    "at": 12,
+    "sequences": [
+     136,
+     164
+    ]
+   }
+  ],
+  "raw": "414e88000c00000000000000c500c80002000000000000000a140f1300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000414e49538800a40003a400060ca3009b141e0f000001010203030405060707080809020203c500060cc4009b0f1914000e010f020d0310040b050a061107120813090c0202e7000000c8000000000000000000ffff00ff000100ffff0100010001ffffffffffff00000600c900000000009f004d00ff03ffffff030303ff0300010204000102020401"
+ },
+ "omp": null,
+ "dialogs": [
+  {
+   "segments": [
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "text": "Hey, ihr da!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "text": "Euren Mist könnt ihr woanders ablassen, klar?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "text": "Aber hier drin interessiert sich\nkeine Sau für eure dämlichen Sprüche."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 20
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "text": "Eure Fete?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "text": "Ihr habts wohl irgendwo im Hirn, was?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "text": "Wo wart ihr denn gewesen, als alle\nanderen hier geschuftet haben, he?"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 20
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "text": "Hey, keinen Terror - sonst\nverschwinden wir hier ganz schnell."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "text": "Bleibt vernünftig, Leute."
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 21
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  null,
+  {
+   "segments": [
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "text": "Okay, Leute."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Ihr seid riesig."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Alles ohne Zoff und Stoff!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Roger?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 10
+      },
+      {
+       "text": "Are you ready for take off?"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 22
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hotspots": [],
+ "scene": {
+  "size": [
+   320,
+   128
+  ],
+  "grid": [
+   20,
+   8
+  ],
+  "sprites": 168,
+  "layers": [
+   {
+    "tilemapAt": 46730,
+    "objects": [
+     {
+      "id": 200,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 141,
+      "y": 42,
+      "sprite": 1,
+      "spriteB": 1,
+      "frame": 0,
+      "frames": 2,
+      "mode": 0,
+      "delay": 0,
+      "raw": "020001008d002a000000010001000000000000c8000200000000000000000000"
+     },
+     {
+      "id": 201,
+      "type": 2,
+      "typeName": "animated",
+      "flags": 1,
+      "x": 159,
+      "y": 77,
+      "sprite": 3,
+      "spriteB": 3,
+      "frame": 0,
+      "frames": 5,
+      "mode": 0,
+      "delay": 0,
+      "raw": "020001009f004d000000030003000000000000c9000500000000000000000000"
+     }
+    ]
+   }
+  ],
+  "actors": [],
+  "palette": "00fc00fcfcfcecd0b4e0c4a8d8b89cccb094c4a488bc987cb09074a8846ca07c609474588c68508060487858407050386448345c3c2c5438244830204028183420142c181024140ca88458a07c5098744c906c448c64408460387c5834745030704c2c6844246040205c381c5434184c2c1444281040241038200c341c083018042c1404281000240c002008001c0800c0dce8b4d0e0acc8d4a4bccc9cb4c494acbc88a0b48498ac7c90a474889c6c7c9464748c5c6c8454647c4c5c7448546c1c38403040588c746080685478604c6c5444604c405440384c3830f8cc74b4ac009c9c008484006868004c4c00303000f4f4f4ececece4e4e4dcdcdcd4d4d4ccccccc8c8c8c0c0c0b8b8b8b0b0b0a8a8a8a0a0a09c9c9c9494948c8c8c8484847c7c7c7474747070706868686060605858585050504848484040403c3c3c3434342c2c2c2424241c1c1c141414101010ecdcd8dcccc8d0bcb8c0aca8b4a098a8908c98847c8c78707c6860705c5464504854443c483830382c282c201c201814"
+ }
+}

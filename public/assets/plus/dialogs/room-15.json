@@ -1,0 +1,298 @@
+{
+ "blocks": {
+  "0": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      15
+     ],
+     "stream": [
+      {
+       "text": "Haben Sie so was öfter?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      16
+     ],
+     "stream": [
+      {
+       "text": "Rauchvergiftungen? Jeden Winter.\nÖfen, Zigaretten im Bett."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aber daß einer ein Haus\nanzündet, weil ihm die\nLeute darin nicht passen..."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Das hatte ich in\nzwanzig Jahren nicht."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      17
+     ],
+     "stream": [
+      {
+       "text": "Und jetzt?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 3,
+     "next": [
+      14,
+      18
+     ],
+     "stream": [
+      {
+       "text": "Jetzt hab ich Nachtschicht.\nUnd schau zweimal öfter\nnach ihm als nötig."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      10
+     ],
+     "stream": [
+      {
+       "text": "Verstehe."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "9": [
+     14,
+     18
+    ]
+   }
+  },
+  "3": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      50
+     ],
+     "stream": [
+      {
+       "text": "Hast Du Angst, zurückzugehen?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      49,
+      51,
+      55,
+      59
+     ],
+     "stream": [
+      {
+       "text": "Ehrlich? Ja."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Ich hab den Flur nicht\nmehr gefunden, Karsten.\nIn meinem eigenen Haus."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aber wo soll ich sonst\nhin? Da wohn ich."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "next": [
+      52
+     ],
+     "stream": [
+      {
+       "text": "Weiß deine Familie schon Bescheid?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      53
+     ],
+     "stream": [
+      {
+       "text": "Noch nicht. Die sind im Urlaub."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Die Nummer von meinem Onkel\nhab ich im Kopf. Angerufen\nhab ich noch nicht."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      54
+     ],
+     "stream": [
+      {
+       "text": "Wieso nicht?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      49,
+      51,
+      55,
+      59
+     ],
+     "stream": [
+      {
+       "text": "Was sag ich denn meinem\nVater? Für das Haus hat er\ndreißig Jahre gebuckelt."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "next": [
+      56
+     ],
+     "stream": [
+      {
+       "text": "Bleibt ihr denn in der Bogenstraße?"
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "sefa-bleibt"
+    },
+    {
+     "kind": 2,
+     "next": [
+      57
+     ],
+     "stream": [
+      {
+       "text": "Das entscheidet mein\nVater. Dem gehört das Haus."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Aber ich kenn ihn. Der hat es nicht\ngekauft, um es wieder herzugeben."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      58
+     ],
+     "stream": [
+      {
+       "text": "Und Du?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      49,
+      51,
+      55,
+      59
+     ],
+     "stream": [
+      {
+       "text": "Ich bin hier geboren.\nWo soll ich denn hin?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      14
+     ],
+     "stream": [
+      {
+       "text": "Das wird schon wieder."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "13": [
+     49,
+     51,
+     55,
+     59
+    ]
+   }
+  }
+ },
+ "scenes": {}
+}

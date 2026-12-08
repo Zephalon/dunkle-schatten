@@ -1,0 +1,403 @@
+/* Frame around the game screen (src/ui/Frame.tsx). Everything inside
+   .ds-screen is laid out in percentages of the 320x200 picture; the frame is
+   the remake's own and takes its greys from the original panel.
+
+   Three layouts, chosen by the shape of the viewport:
+   - stacked: title, screen, then the panels below (portrait, small windows)
+   - one rail: the screen with all panels in a column on its right
+   - two rails: state on the left, switches on the right (very wide)
+   The screen always keeps its aspect ratio and is as large as the layout allows. */
+
+:root {
+  --ink: #0b0a09;
+  --stone-900: #1a1815;
+  --stone-800: #2c2824;
+  --stone-700: #48443c;
+  --stone-600: #646058;
+  --stone-500: #847c78;
+  --stone-400: #a09c94;
+  --paper: #dcd8d8;
+  --lamp: #a8c800;
+  --pad: 0.75rem;
+  --gap: 0.75rem;
+  --bezel: 0.5rem;
+  /* Between the panels of the frame. */
+  --seam: 0.5rem;
+  --edge: 2px;
+  --rail-min: 17.5rem;
+  --rail-max: 20rem;
+  /* CSS pixels per pixel of the game's font in the frame. */
+  --px: 2px;
+  color-scheme: dark;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body, #root { min-height: 100%; }
+
+body {
+  background: var(--ink);
+  color: var(--paper);
+  font: 12px/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+.ds-app {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: var(--pad);
+  background: radial-gradient(90rem 50rem at 50% 40%, #24211d 0%, #12100e 55%, var(--ink) 100%);
+}
+
+.ds-note { color: var(--stone-400); }
+
+/* ---------------- Layout ---------------- */
+.ds-stage {
+  --aspect: 4 / 3;
+  /* Height taken above the screen and width taken beside it by the frame. */
+  --above: calc(14 * var(--px) + var(--gap));
+  --beside: 0rem;
+  --fit-height: calc((100dvh - 2 * var(--pad) - var(--above) - 2 * var(--bezel)) * var(--aspect) + 2 * var(--bezel));
+  --monitor: min(100%, var(--fit-height));
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--rail-min)), 1fr));
+  gap: var(--gap);
+  align-items: start;
+  justify-items: center;
+}
+
+/* Stacked: the rail dissolves, its parts are rows of the stage. */
+.ds-rail { display: contents; }
+.ds-title, .ds-monitor { grid-column: 1 / -1; }
+.ds-title {
+  order: -1;
+  width: var(--monitor);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap);
+  overflow: hidden;
+}
+.ds-title__sub { display: flex; }
+.ds-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--seam);
+  scrollbar-width: thin;
+  scrollbar-color: var(--stone-600) transparent;
+}
+
+/* Raised and sunken edges like the buttons of the original panel. */
+.ds-monitor, .ds-panel, .ds-key {
+  border: var(--edge) solid;
+  border-color: var(--stone-600) var(--stone-900) var(--stone-900) var(--stone-600);
+}
+
+.ds-monitor {
+  width: var(--monitor);
+  padding: calc(var(--bezel) - var(--edge));
+  background: var(--stone-800);
+  box-shadow: 0 1.25rem 3.5rem rgba(0, 0, 0, 0.65);
+}
+.ds-monitor:fullscreen {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: #000;
+}
+.ds-monitor:fullscreen .ds-screen { width: min(100vw, 100vh * var(--aspect)); }
+
+.ds-screen {
+  position: relative;
+  aspect-ratio: var(--aspect);
+  width: 100%;
+  background: #000;
+  outline: var(--edge) solid #000;
+  overflow: hidden;
+}
+/* A finger on the screen plays the game: no scrolling, zooming or menus of the browser from there. */
+.ds-screen { touch-action: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; }
+/* The screen takes the keys of the original (Esc, Tab) while it has the focus. */
+.ds-screen:focus-visible { outline-color: #a8a8a8; }
+/* One dark half line under each of the 200 picture lines. */
+.ds-stage[data-scanlines] .ds-screen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.3) 50%) 0 0 / 100% 0.5%;
+}
+
+/* One rail: everything beside the screen, the rail scrolls if it is taller. */
+@media (min-aspect-ratio: 8/5) and (min-width: 48rem) {
+  .ds-stage {
+    --above: 0rem;
+    --beside: calc(var(--rail-min) + var(--gap));
+    --monitor: min(100vw - 2 * var(--pad) - var(--beside), var(--fit-height));
+    grid-template-columns: auto minmax(var(--rail-min), var(--rail-max));
+    justify-content: center;
+    align-items: stretch;
+  }
+  .ds-rail {
+    display: flex;
+    flex-direction: column;
+    gap: var(--seam);
+    justify-self: stretch;
+    /* The screen alone sets the height of the row. */
+    contain: size;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--stone-600) transparent;
+  }
+  .ds-title, .ds-monitor { grid-column: auto; }
+  .ds-title {
+    --px: 3px;
+    order: 0;
+    width: auto;
+    flex: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+  .ds-title__sub { --px: 2px; }
+}
+
+/* Two rails: only where both fit beside a screen of full height. */
+@media (min-aspect-ratio: 2/1) and (min-width: 114rem), (min-aspect-ratio: 16/9) and (min-width: 152rem) {
+  .ds-stage {
+    --beside: calc(2 * (var(--rail-min) + var(--gap)));
+    grid-template-columns: minmax(var(--rail-min), var(--rail-max)) auto minmax(var(--rail-min), var(--rail-max));
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .ds-rail { display: contents; }
+  .ds-title { grid-area: 1 / 1; justify-self: start; }
+  .ds-monitor { grid-area: 1 / 2 / 3 / 3; }
+  .ds-group { contain: size; overflow-y: auto; }
+  .ds-group--info { grid-area: 2 / 1; }
+  .ds-group--options { grid-area: 1 / 3 / 3 / 4; }
+}
+
+/* ---------------- Panels, rows and keys ---------------- */
+.ds-frame-text { display: block; width: calc(var(--w) * var(--px)); height: calc(var(--h) * var(--px)); }
+
+.ds-panel { flex: none; background: var(--stone-800); }
+/* A window over the page for what the rail is too narrow for (Overlay in FrameParts.tsx). */
+.ds-overlay {
+  width: min(22rem, 100vw - 2rem);
+  max-height: calc(100dvh - 2rem);
+  /* The page's reset takes the margin that centres a dialog. */
+  margin: auto;
+  padding: 0;
+  border: var(--edge) solid;
+  border-color: var(--stone-600) var(--stone-900) var(--stone-900) var(--stone-600);
+  background: var(--stone-800);
+  color: var(--paper);
+}
+.ds-overlay[data-pages] { width: min(46rem, 100vw - 2rem); height: min(34rem, 100dvh - 2rem); }
+.ds-overlay[open] { display: flex; flex-direction: column; }
+.ds-overlay::backdrop { background: rgb(0 0 0 / 0.7); }
+.ds-overlay__head { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.25rem 0.375rem 0.25rem 0.625rem; background: var(--stone-700); }
+.ds-overlay__body { display: flex; flex-direction: column; gap: 0.375rem; padding: 0.375rem; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--stone-600) transparent; }
+/* With pages: the list to pick from beside the page, above it where the window is narrow. */
+.ds-overlay__pages { flex: 1; min-height: 0; display: grid; grid-template-columns: 13rem 1fr; }
+.ds-overlay__list { display: flex; flex-direction: column; padding: 0.375rem 0; overflow-y: auto; background: var(--stone-900); scrollbar-width: thin; scrollbar-color: var(--stone-600) transparent; }
+.ds-overlay__entry { padding: 0.375rem 0.625rem; border: 0; border-left: calc(2 * var(--edge)) solid transparent; background: none; text-align: left; cursor: pointer; }
+.ds-overlay__entry:hover { background: var(--stone-800); }
+.ds-overlay__entry[aria-current] { background: var(--stone-800); border-left-color: var(--stone-400); }
+.ds-overlay__entry[data-fresh] { border-left-color: var(--lamp); }
+.ds-overlay__entry:focus-visible { outline: var(--edge) solid var(--lamp); outline-offset: -2px; }
+.ds-overlay__page { display: flex; flex-direction: column; gap: 0.75rem; padding: 1rem 1.25rem 1.5rem; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--stone-600) transparent; }
+/* Running text has room here: larger than in the rail, and no wider than reads well. */
+.ds-overlay__page :is(.ds-board, .ds-note, .ds-glossary) { gap: 0.625rem; max-width: 34rem; max-height: none; font-size: 0.9375rem; line-height: 1.5; overflow: visible; }
+.ds-overlay__page .ds-board section { display: flex; flex-direction: column; gap: 0.25rem; }
+.ds-overlay__page .ds-glossary > div { display: grid; grid-template-columns: 9rem 1fr; gap: 0.75rem; }
+@media (max-width: 40rem) {
+  .ds-overlay__pages { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .ds-overlay__list { flex-direction: row; overflow-x: auto; padding: 0; }
+  .ds-overlay__entry { flex: none; border-left: 0; border-bottom: calc(2 * var(--edge)) solid transparent; }
+  .ds-overlay__entry[aria-current] { border-bottom-color: var(--stone-400); }
+  .ds-overlay__entry[data-fresh] { border-bottom-color: var(--lamp); }
+  .ds-overlay__page .ds-glossary > div { grid-template-columns: 1fr; gap: 0; }
+}
+/* The epilogue on the game screen, behind the credits (EpilogueScreen in Notebook.tsx). */
+.ds-epilogue { --px: calc(100cqw / 320); inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(7 * var(--px)); background: #000; }
+.ds-epilogue, .ds-epilogue * { cursor: auto; }
+.ds-epilogue .ds-key { cursor: pointer; }
+.ds-panel__head {
+  display: flex;
+  padding: 0 0.375rem;
+  background: var(--stone-700);
+  cursor: pointer;
+  list-style: none;
+  overflow: hidden;
+}
+.ds-panel__head::-webkit-details-marker { display: none; }
+.ds-panel__head:hover { background: var(--stone-600); }
+.ds-panel:not([open]) .ds-panel__head { opacity: 0.7; }
+.ds-panel__body { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.375rem; overflow: hidden; }
+
+.ds-row { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.ds-row--start { justify-content: flex-start; }
+.ds-facts, .ds-inventory { display: flex; flex-direction: column; list-style: none; }
+.ds-inventory:empty { display: none; }
+.ds-inventory__icon { flex: none; width: 1.75rem; background-repeat: no-repeat; image-rendering: pixelated; }
+
+.ds-keys { display: flex; gap: 0.25rem; }
+.ds-key {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 0.375rem;
+  background: var(--stone-600);
+  border-color: var(--stone-400) var(--stone-800) var(--stone-800) var(--stone-400);
+  cursor: pointer;
+  overflow: hidden;
+}
+.ds-key:hover { background: var(--stone-500); }
+/* Held off by "Wie 1994": the lamp still shows what the switch is set to. */
+.ds-key:disabled { opacity: 0.45; cursor: default; background: var(--stone-600); }
+.ds-key:active,
+.ds-key[aria-pressed="true"] { background: var(--stone-700); border-color: var(--stone-900) var(--stone-500) var(--stone-500) var(--stone-900); }
+.ds-key:focus-visible, .ds-panel__head:focus-visible { outline: var(--edge) solid var(--lamp); outline-offset: 1px; }
+.ds-key__lamp { flex: none; width: 0.5rem; height: 0.5rem; background: var(--stone-900); outline: 1px solid #000; }
+.ds-key[aria-pressed="true"] .ds-key__lamp { background: var(--lamp); box-shadow: 0 0 0.375rem var(--lamp); }
+
+/* A slot of the saved games: its small picture (80 x 32 font pixels halved), what it holds, its keys. */
+.ds-slot { display: grid; grid-template-columns: auto 1fr; gap: 0.125rem 0.375rem; align-items: center; }
+.ds-slot__shot { width: calc(40 * var(--px)); aspect-ratio: 5 / 2; background: #000 center / cover no-repeat; image-rendering: pixelated; outline: 1px solid var(--stone-900); }
+.ds-slot__text { display: flex; flex-direction: column; overflow: hidden; }
+.ds-slot .ds-keys { grid-column: 1 / -1; }
+.ds-slot .ds-key { flex: 1; }
+.ds-slot + .ds-slot { margin-top: 0.25rem; }
+
+/* The day's talk; its lines are as wide as the narrowest rail. */
+.ds-history { display: flex; flex-direction: column; gap: 0.125rem; list-style: none; max-height: 14rem; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--stone-600) transparent; }
+.ds-history:empty { display: none; }
+/* Text for screen readers only. */
+.ds-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* A row of many keys: no lamps, the pressed one has a bar in the lamp's colour. */
+.ds-keys[data-tight] .ds-key__lamp { display: none; }
+.ds-keys[data-tight] .ds-key[aria-pressed="true"] { box-shadow: inset 0 calc(-1 * var(--edge)) var(--lamp); }
+
+.ds-log { font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--stone-400); }
+
+/* ---------------- Inside the screen (src/ui/Game.tsx) ---------------- */
+.ds-layer {
+  position: absolute;
+  image-rendering: pixelated;
+  user-select: none;
+  pointer-events: none;
+}
+.ds-layer--room { left: 0; top: 0; width: 100%; height: 64%; }   /* 128 of 200 lines */
+.ds-layer--panel { left: 0; top: 64%; width: 100%; height: 36%; } /* 72 of 200 lines */
+.ds-text { image-rendering: pixelated; pointer-events: none; flex: none; }
+/* A dialog choice takes the place of the panel (src/ui/Choice.tsx). Layers let
+   the mouse through to the screen; the options take their clicks themselves. */
+.ds-options { background: #000; pointer-events: auto; }
+.ds-option { background: none; border: 0; pointer-events: auto; }
+/* Markers on the hotspots (src/ui/Spots.tsx): a diamond for a thing, a disc for a person, an arrow for an exit. */
+.ds-spot__sign { filter: drop-shadow(0 0 calc(100cqw / 320) #000) drop-shadow(0 0 calc(100cqw / 320) #000); animation: ds-pulse 1.2s ease-in-out infinite alternate; }
+.ds-spot__sign--thing { clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.ds-spot__sign--person { clip-path: circle(50%); }
+.ds-spot__sign--exit { clip-path: polygon(0 30%, 50% 30%, 50% 0, 100% 50%, 50% 100%, 50% 70%, 0 70%); }
+@keyframes ds-pulse { from { opacity: 0.55; } to { opacity: 1; } }
+.ds-stage[data-reduced] .ds-spot__sign { animation: none; }
+/* A dark plate holds each name together against the picture. */
+.ds-spot__name { background: rgb(0 0 0 / 0.45); }
+/* Looked at already: the marker steps back. */
+.ds-spot[data-seen] > * { opacity: 0.4; animation: none; }
+/* Comfort: a dark plate behind speech and hints, for bright pictures. */
+.ds-stage[data-plate] .ds-speech,
+.ds-stage[data-plate] .ds-hint { background: rgb(0 0 0 / 0.5); }
+/* The recap after loading (src/ui/Recap.tsx) and an item being dragged. */
+.ds-recap { background: rgb(0 0 0 / 0.75); }
+.ds-dragged { background-repeat: no-repeat; opacity: 0.85; }
+/* The verb button under the pointer (comfort): lit, not redrawn. A finger has no pointer to rest on a button. */
+.ds-verb-hover { background: rgb(252 252 252 / 0.28); pointer-events: none; }
+@media (hover: none) { .ds-verb-hover { display: none; } }
+/* The button of the picked verb (comfort): framed in the colour of the frame's lamps until the verb is laid down or done. */
+.ds-verb-chosen { box-shadow: inset 0 0 0 var(--edge) var(--lamp); pointer-events: none; }
+/* A room change with milder effects (src/ui/Transition.tsx). */
+.ds-transition--fade { background: #000; }
+/* The game draws its own mouse pointer (src/ui/Pointer.tsx). */
+.ds-screen, .ds-screen * { cursor: none; }
+.ds-pointer { background-repeat: no-repeat; }
+.ds-pointer[data-lit] { filter: drop-shadow(0 0 calc(100cqw / 320) #fff) drop-shadow(0 0 calc(100cqw / 320) #fff); }
+/* Before and after the game: full-screen pictures over everything, the credits clipped to their window. */
+.ds-fullscreen { inset: 0; background: #000; }
+.ds-fullscreen__picture { inset: 0; width: 100%; height: 100%; }
+.ds-fullscreen__credits { overflow: hidden; }
+/* One screen pixel wide, whatever the size of the screen: 1/320 of its width. */
+.ds-menu__marker { border: solid; border-width: calc(100cqw / 320); box-sizing: border-box; }
+.ds-screen { container-type: inline-size; }
+.ds-karsten,
+.ds-item { background-repeat: no-repeat; }
+
+/* The boards "Damals – heute" and the glossary: running text of the page, as the font of the game has no "§". */
+.ds-board, .ds-note, .ds-glossary { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.75rem; line-height: 1.35; color: var(--paper); }
+.ds-board > summary, .ds-note > summary { cursor: pointer; list-style: none; }
+.ds-board[data-fresh] > summary { box-shadow: inset calc(-1 * var(--edge)) 0 var(--lamp); }
+.ds-board blockquote { margin: 0.25rem 0; padding-left: 0.5rem; border-left: var(--edge) solid var(--stone-600); font-style: italic; }
+.ds-board cite { display: block; font-style: normal; color: var(--stone-400); }
+.ds-board p, .ds-note p, .ds-glossary dd { margin: 0; }
+.ds-note a, .ds-links a { color: inherit; }
+.ds-links { margin: 0; padding-left: 1.125rem; color: var(--stone-400); }
+/* The timeline of the boards: a column of years, a rule down its side, the year of the game set off. */
+.ds-timeline { display: flex; flex-direction: column; margin: 0; padding: 0; max-width: 34rem; list-style: none; font-size: 0.9375rem; line-height: 1.5; color: var(--paper); }
+.ds-timeline li { display: grid; grid-template-columns: 3rem 1fr; gap: 0.75rem; padding: 0.25rem 0 0.25rem 0.75rem; border-left: calc(2 * var(--edge)) solid var(--stone-600); }
+.ds-timeline time { color: var(--stone-400); font-variant-numeric: tabular-nums; }
+.ds-timeline p { margin: 0; }
+.ds-timeline a { color: var(--stone-400); white-space: nowrap; }
+.ds-timeline li.ds-timeline__game { margin: 0.375rem 0; border-left-color: var(--lamp); background: var(--stone-800); }
+.ds-glossary dt { color: var(--stone-400); }
+.ds-glossary { max-height: 14rem; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--stone-600) transparent; }
+
+/* ---------------- The way in (src/ui/Notice.tsx) ---------------- */
+/* A page of its own before the first start. Wide: the title picture in the bezel of the monitor beside the
+   text, all of it in one window without scrolling. Narrow: the picture above the text, and gone on the second
+   page, so that the choice of the version stands at the top. */
+.ds-entry { --px: 2px; width: min(100%, 34rem); display: grid; gap: 1.25rem; align-items: center; padding-bottom: 1.5rem; }
+.ds-entry__picture { width: 100%; justify-self: center; position: relative; }
+.ds-entry__picture img { display: block; width: 100%; aspect-ratio: 4 / 3; image-rendering: pixelated; }
+/* The dark half lines of a tube, and its glow on the wall behind. */
+.ds-entry__picture::after { content: ""; position: absolute; inset: calc(var(--bezel) - var(--edge)); pointer-events: none; background: linear-gradient(to bottom, transparent 50%, rgb(0 0 0 / 0.18) 50%) 0 0 / 100% 0.5%; }
+.ds-entry__picture { box-shadow: 0 1.25rem 3.5rem rgb(0 0 0 / 0.65), 0 0 7rem rgb(214 170 90 / 0.12); }
+.ds-entry__text { min-width: 0; display: flex; flex-direction: column; gap: 1rem; animation: ds-entry-in 0.35s ease-out; }
+@keyframes ds-entry-in { from { opacity: 0; transform: translateY(0.5rem); } }
+@media (prefers-reduced-motion: reduce) { .ds-entry__text { animation: none; } }
+.ds-entry__head { display: flex; flex-direction: column; gap: 0.5rem; }
+/* As large as the narrowest window lets the name of the game be. */
+.ds-entry__title { --px: min(5px, (100vw - 2rem) / 90); font-size: inherit; }
+.ds-entry__title--small { --px: 3px; }
+.ds-entry .ds-note { gap: 0.625rem; font-size: 1rem; line-height: 1.55; color: #bdb8b0; }
+.ds-entry .ds-note[data-lead] { font-size: 1.125rem; color: var(--text, #fcfcfc); }
+/* The question the first page ends on: in the game's font, marked like a line that is being said. */
+.ds-entry__question { --px: 3px; padding-left: 0.75rem; border-left: calc(2 * var(--edge)) solid var(--lamp); }
+.ds-entry__foot { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.ds-entry__foot .ds-key { padding: 0.5rem 1.5rem; }
+.ds-entry__steps { display: flex; gap: 0.375rem; }
+.ds-entry__steps i { width: 0.5rem; height: 0.5rem; background: var(--stone-700); outline: 1px solid #000; }
+.ds-entry__steps i[data-current] { background: var(--lamp); box-shadow: 0 0 0.375rem var(--lamp); }
+.ds-entry__notice { display: flex; flex-direction: column; gap: 0.375rem; padding: 0.625rem 0.875rem; border-left: calc(2 * var(--edge)) solid var(--stone-600); background: var(--stone-900); }
+.ds-entry__notice .ds-note { font-size: 0.875rem; line-height: 1.45; }
+/* A version is a box of the frame with its key and what it brings; the extended one carries the lamp. */
+.ds-entry__versions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.75rem; }
+.ds-entry__version { display: flex; flex-direction: column; gap: 0.5rem; padding: 0.5rem; background: var(--stone-800); border: var(--edge) solid; border-color: var(--stone-600) var(--stone-900) var(--stone-900) var(--stone-600); }
+.ds-entry__version .ds-key { justify-content: center; padding-block: 0.625rem; }
+.ds-entry__version[data-preset="standard"] { border-color: var(--lamp); }
+.ds-entry__version .ds-note, .ds-entry .ds-entry__aside { font-size: 0.8125rem; line-height: 1.4; color: var(--stone-400); }
+@media (max-width: 59.99rem) {
+  /* Small enough that the name of the game and the first lines stand below it on a phone. */
+  .ds-entry__picture { width: min(100%, 15rem); }
+  .ds-entry[data-page="remake"] .ds-entry__picture { display: none; }
+}
+@media (min-width: 60rem) {
+  .ds-entry { width: min(100%, 76rem); grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 3rem; padding: 0; }
+  /* The picture never taller than the window. */
+  .ds-entry__picture { max-width: calc((100dvh - 2 * var(--pad) - 2rem) * 4 / 3); }
+  .ds-entry[data-page="remake"] .ds-entry__text { gap: 0.75rem; }
+}

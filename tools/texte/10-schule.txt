@@ -1,0 +1,350 @@
+# Schule (room-10)
+# Alle Texte des Originals an ihrem Platz. Ändern: Zeile überschreiben. Ergänzen: darunter schreiben.
+# Anleitung: tools/texte/README.md
+# Sprecher: Karsten, Herr Becker
+
+## Dinge
+
+[Mauer / Betrachte]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Mauer / Benutze]
+# kein eigener Text
+- Drüberklettern? In den Ferien will ich hier nicht mal rein.
+
+[Mauer / Nimm]
+# kein eigener Text
+- Stein für Stein? Da bin ich bis zur Rente beschäftigt.
+
+[Mauer / Sprich mit]
+# kein eigener Text
+
+[Eingang / Betrachte]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Eingang / Benutze]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+[Eingang / Nimm]
+# kein eigener Text
+- Die Schultür bleibt, wo sie ist. Leider.
+
+[Eingang / Sprich mit]
+# kein eigener Text
+
+[Herr Becker / Betrachte]
+# kein eigener Text
+- Herr Becker. Sogar in den Ferien in der Schule. Der kann nicht anders.
+- Einer von den Lehrern, die man was fragen kann.
+
+[Herr Becker / Benutze]
+# kein eigener Text
+- Lehrer benutzt man nicht. Man fragt sie was.
+
+[Herr Becker / Nimm]
+# kein eigener Text
+- Der Becker gehört zur Schule wie die Tafel.
+
+[Herr Becker / Sprich mit]
+# kein eigener Text
+# Der Raum hat hierfür einen eigenen Ablauf; was Karsten sagt, steht dann unter Einzeltexte oder Gespräche.
+
+## Einzeltexte
+
+[Text 1]
+= Anscheinend keiner da...
+
+[Text 2]
+= Gähnende Leere, wohin das Hühnerauge schaut!
+
+[Text 3]
+= Kein Mensch zu sehen...
+
+[Text 13]
+= Da muß ich erst mal näher rangehen!
+
+## Gespräche
+
+[Gespräch 0]
+ 0 Karsten: Tag Herr Becker.
+   + Was tun Sie denn in den Ferien hier?
+ 1 Herr Becker: Das könnte ich dich auch fragen, Karsten.
+ 2 Karsten: Ist reiner Zufall, daß ich hier vorbeikomme.
+   + Ich hab mich gerade mit einem Freund hier in der Nähe getroffen, der Probleme hat.
+ 3 Herr Becker: Und?
+   + Hast Du ihm helfen können?
+ 4 Karsten: Weiß ich nicht.
+   + Der möchte gerne aufs Gymnasium. Seine Alten wollen aber, daß er eine Lehre macht.
+ 5 Herr Becker: Kenne ich deinen Freund?
+ 6 Karsten: Kann sein. Tom Hamacher heißt der. Ist eine Klasse über mir.
+   + Sein Bruder war mal bei Ihnen in der Klasse. Ein Streber ist der nicht.
+   + Hat eine Ehrenrunde hinter sich. Jetzt will er es aber wissen.
+ 7 Herr Becker: Wenn Du willst, kannst Du ihn ja in den nächsten Tagen mal mitbringen.
+   + Vielleicht kann ich ihm helfen.
+   + Die Eltern sind doch ganz vernünftig, wenn ich mich richtig erinnere.
+ 8 Karsten: Sind Sie denn jetzt ständig hier?
+ 9 Herr Becker: Nicht immer, aber immer mal wieder.
+   + Du hast ja mitbekommen, wie in der Woche vor den Ferien die ganze Wand dahinten so verschmiert worden ist.
+10 Karsten: Sieht wirklich ein bißchen übel aus.
+   + Aber so grau, wie die vorher war, muß die doch auch nicht wieder werden.
+   + Oder?
+   + War ziemlich trostlos.
+11 Herr Becker: Da hast Du recht.
+   + Wären jetzt nicht Ferien, könnte ich sie mit euch übermalen und gleichzeitig könnten wir über diese Sprüche reden.
+12 Karsten: Die hab ich mir noch gar nicht so genau angeguckt. Sowas finden Sie ja überall.
+13 Herr Becker: Grafitti können toll sein.
+   + Jedenfalls einige.
+   + Aber die Sprüche da hinten sind saudumm und gefährlich.
+   + Die müssen weg. Und das bald.
+14 Karsten: Vielleicht können wir Ihnen ja doch noch helfen. Ein paar von uns sind hiergeblieben.
+   + Wir bauen die alte Fabrikhalle zu einem Jugendzentrum um.
+15 Herr Becker: Aber dann habt ihr ja sicher keine Zeit?
+16 Karsten: Doch.
+   + Nicht immer, aber immer öfter...
+   + * Grins! *
+   + Zum Beispiel, wenn uns das Material ausgeht. Haben Sie eigentlich Farbe?
+17 Herr Becker: Ich müßte eigentlich noch welche haben. Kannst Du auch welche besorgen?
+18 Karsten: Kann sein.
+19 Herr Becker: Das wäre prima.
+20 Karsten: Mit den anderen kann ich ja überlegen, was auf die Wand paßt!
+   + Grafittimäßig und so, mit 'n paar Gags. Tschau Herr Becker.
+21 Herr Becker: Machs gut Karsten.
+   # Ende
+
+[Gespräch 4]
+ 0 Karsten: Tagchen, Herr Becker!
+ 1 Herr Becker: Tag, Karsten.
+   + Du hast wohl richtig Heimweh nach der Schule?
+   + Kommt ihr mit der Fabrik weiter?
+ 2 Karsten: Läuft wie geschmiert. Immer mehr Leute helfen uns.
+   + Sogar 'ne Lichtorgel haben wir schon gestiftet bekommen.
+ 3 Herr Becker: Glück muß der Mensch haben. Könnte ich auch gebrauchen.
+   + Die Farbe, die ich mitgebracht habe, ist völlig vertrocknet.
+   + Ich habe den Eimer im letzten Herbst wohl nicht richtig verschlossen.
+ 4 Karsten: Und jetzt?
+ 5 Herr Becker: Wo ich eh schon hier bin, kann ich mich auch gleich mit den Problemen auseinan- dersetzen, die hinter den Sprüchen stecken.
+   + Ich denke, daß ich in der Bibliothek einiges dazu finde.
+ 6 Karsten: Ich hab mir übrigens was ausgedacht.
+   + Da gabs so 'n Plakat, das hatte mir mal ganz gut gefallen.
+ 7 Herr Becker: Und was war da drauf?
+ 8 Karsten: So Sprüche wie "Dein Christus ein Jude, dein Auto ein Japaner" und andere ganz ähnliche Vergleiche.
+ 9 Herr Becker: Das habe ich schon mal gesehen.
+10 Karsten: Aber 'n Auto hat keiner von uns und auch die anderen Vergleiche passen nicht ganz.
+   + Ich hab dann einfach neue Texte gemacht.
+11 Herr Becker: Mensch Karsten, so kenne ich dich gar nicht.
+   + Wenn Du immer soviel Interesse zeigen würdest, könntest Du noch besser stehen.
+   # neue Auswahl
+   ? Warum sind Sie denn Lehrer geworden?
+   Herr Becker: Weil ich einen hatte, der mich nicht aufgegeben hat. In Mathe stand ich auf fünf.
+   + Der hat jeden Mittwoch mit mir gesessen. Bezahlt hat ihm das keiner.
+   Karsten: Und deshalb sitzen Sie in den Ferien hier?
+   Herr Becker: Unter anderem. Und meine Frau streicht gerade den Flur.
+   ?> Besser stehen? Ich?
+12 Karsten: Ach, Herr Becker, muß ja nicht sein.
+   + Außerdem, die Geschichte hier geht mir echt unter die Haut.
+   + Und den meisten, mit denen ich darüber geredet habe, auch.
+13 Herr Becker: Dann wird ja was Vernünftiges dabei herausgekommen sein. Ich laß mich von dir überraschen.
+14 Karsten: Ich muß dann wieder, Herr Becker!
+15 Herr Becker: Tschüß, Karsten.
+   # Ende
+
+[Gespräch 5]
+0 Karsten: Hallo, Herr Becker!
+1 Herr Becker: Na, Karsten.
+2 Karsten: Haben Sie schon neue Farbe?
+3 Herr Becker: Leider nein.
+4 Karsten: Vielleicht kann ich ja irgendwas deichseln.
+5 Herr Becker: Das wäre nett.
+  # Ende
+
+[Gespräch 6]
+0 Herr Becker: Na, Karsten, hast Du schon was "gedeichselt"?
+1 Karsten: Noch nicht.
+2 Herr Becker: Zur Not muß ich eben welche in der Stadt besorgen.
+3 Karsten: Lassen Sie mich erst noch mal weitersehen.
+4 Herr Becker: Na, gut.
+  # Ende
+
+[Gespräch 7]
+0 Herr Becker: Glück gehabt?
+1 Karsten: Leider nicht.
+  + Aber ich geb nicht so schnell auf.
+2 Herr Becker: Das finde ich toll von dir.
+  # Ende
+
+[Gespräch 9]
+ 0 Karsten: So, das wäre gebongt.
+   + Hätte nicht gedacht, daß das so leicht ging.
+   + Aber mit der Farbe vom Strubick war das wirklich ein Klacks.
+   + Der Becker scheint ja noch dazusein.
+ 1 Herr Becker: Hallo Karsten!
+   + Ich wollte gerade nach Hause gehen.
+   + Wie siehst Du denn aus? Hast dich aber mächtig vollgekleckert.
+ 2 Karsten: Ich wollte möglichst schnell fertig sein: Ging dann eben was daneben!
+   + Wollen Sie mal sehen?
+   + Die Grafitti kann ja noch jemand nacharbeiten...
+   + ... 'n richtiger Künstler bin ich schließlich nicht!
+ 3 Herr Becker: Ich schau mir die Wand gleich an.
+   + Aber hier ist erst einmal ein Verstärker für Eure "Fabrik".
+   + Der hat 'ne kleine Macke. Ist aber sonst noch richtige Qualitätsarbeit.
+   # neue Auswahl
+   ? Und wenn die wieder sprühen?
+   Herr Becker: Dann streichen wir wieder. Ich habe sechs Wochen Ferien und sonst nichts vor.
+   + Irgendwann wird denen die Farbe zu teuer. Uns schenkt sie der Herr Strubick.
+   Karsten: Und wenn die uns dabei erwischen?
+   Herr Becker: Dann erwischen sie einen Lehrer mit Pinsel. Das hat hier noch keiner gesehen.
+   ?> Ein Verstärker?
+ 4 Karsten: Das find ich geil!
+ 5 Herr Becker: Du meinst, das findest Du toll.
+ 6 Karsten: Klar Herr Becker: Ist mir nur so rausgerutscht.
+   + Ist wirklich 'ne astreine Action von Ihnen.
+ 7 Herr Becker: Na, dann bin ich aber mal auf deine tollen Sprüche gespannt. Oder sind die etwa auch "geil"?
+ 8 Karsten: Klar Herr Becker, die fetzen richtig rein.
+ 9 Herr Becker: Dann hast Du ja schon einen Teil der Aufgaben gemacht, die ihr im neuen Schuljahr bekommt!
+   + So nach dem Motto: "Nur blöde Sprüche, oder steckt mehr dahinter?"
+10 Karsten: Find ich prima!
+   + Zu Hause krieg ich davon auch 'ne ganze Menge zu hören.
+11 Herr Becker: Wir sprechen noch darüber Karsten.
+   + Aber jetzt muß ich nach Hause. Meine Frau wartet mit dem Essen.
+12 Karsten: Tschau Herr Becker!
+   # Ende
+
+[Gespräch 11]
+ 0 Karsten: Guten Abend, Herr Becker!
+ 1 Herr Becker: Na Karsten, noch unterwegs?
+ 2 Karsten: Immer im Dienst, Herr Becker.
+   + Haben Ihnen unsere Sprüche gefallen?
+ 3 Herr Becker: Ja, die sind ja richtig originell. Was hast Du denn da unter dem Arm?
+ 4 Karsten: Ich hab hier 'ne Kiste mit Flugblättern und Aufklebern, die ich gefunden hab.
+ 5 Herr Becker: Und die lagen einfach so rum?
+ 6 Karsten: Kann man nicht so direkt sagen. Sie kennen doch die alte Villa drüben im Park.
+   + Da treffen sich die Rechten und die Typen, die mit denen rumhängen.
+   + Da hab ich's her.
+ 7 Herr Becker: Woher weißt Du das alles?
+ 8 Karsten: Das möchte ich Ihnen nicht sagen. Sie sollten das auch schnell wieder vergessen.
+   + Seit die Sache mit dem Hausbrand in der Bogenstraße passiert ist, geht mir nämlich ganz schön die Muffe.
+ 9 Herr Becker: Mensch Karsten, wenn das echt Kriminelle sind, dann laß lieber die Finger davon.
+   + Das ist 'ne Sache für die Kripo.
+10 Karsten: Da paß ich schon auf!
+11 Herr Becker: So?
+   + Kennst Du die Typen etwa?
+   # Auswahl 12, 13
+12 ? Die gehen mir meistens ziemlich auf 'n Geist!
+   # weiter bei 14
+13 ? Manchmal denk ich, das sind arme Schweine!
+   # weiter bei 16
+14 Herr Becker: Wieso?
+15 Karsten: Die gröhlen ständig nach dem Führer rum!
+   # weiter bei 18
+16 Herr Becker: Wieso?
+17 Karsten: Die haben alle Zoff zu Hause, und Streß in der Schule.
+   + Oder in der Lehre. Die leben auf 'nem anderen Stern.
+   + Außerdem wollen die immer 'nen starken Mann, der alles regelt.
+18 Herr Becker: Das ist schlimm.
+19 Karsten: Woher kommt so was eigentlich?
+20 Herr Becker: Da gibt's tausend Bücher drüber.
+   + Kurz gesagt: Wer das so will, will Verantwortung abschieben.
+21 Karsten: Und wenn den Leuten dann irgendwann die Richtung nicht mehr paßt?
+22 Herr Becker: Dann wird stramm gestanden..
+23 Karsten: Aber Ordnung muß doch sein? Sonst ist doch nur Chaos.
+24 Herr Becker: Ihr habt doch auch einen "Häuptling" bei euch im Jugendzentrum?
+25 Karsten: So 'ne Art - den Klaus.
+   + Der ist schon älter. Vom Jugendamt. Aber 'n Klassetyp. Wir bestimmen da alles mit - jedenfalls das meiste.
+26 Herr Becker: Und?
+   + Kann der machen, was er will?
+   # Auswahl 27, 28
+27 ? Also, meistens schon.
+   # weiter bei 29
+28 ? Na ja, nicht immer.
+   # weiter bei 31
+29 Herr Becker: Ach, ja?
+30 Karsten: Weil wir's gutfinden.
+   # weiter bei 37
+31 Herr Becker: Und warum?
+32 Karsten: Manchmal kommt sein Chef.
+33 Herr Becker: Und?
+34 Karsten: Meistens kriegt der Klaus das hin.
+   + Selbst wenn sein Boß sagt: "So geht das aber nicht."
+   + Wegen der Gesetze, oder wegen irgendwelcher Stadträte.
+35 Herr Becker: Und wie kriegt der Klaus das hin?
+36 Karsten: Der kennt sich eben aus. Und dann hat der eben oft die besseren Argumente.
+37 Herr Becker: Da ist übrigens noch so ein Grund, warum so viele nach dem Starken Mann rufen.
+38 Karsten: Äh?
+39 Herr Becker: Für viele ist das Leben heute zu kompliziert.
+   + Zu Hause, im Beruf, in der Freizeit.
+   + Für viele ist die ganze Welt in Unordnung.
+40 Karsten: Da ist was dran.
+41 Herr Becker: Und deshalb warten viele nur darauf, daß ihnen jemand die Welt erklärt.
+   + Je einfacher, je besser.
+   + Aber auf die vielen richtig schwierigen Fragen gibt es keine leichten Antworten.
+   + Wer das Gegenteil behauptet, lügt, und das meistens mit Absicht.
+42 Karsten: Wieso?
+43 Herr Becker: Wer für alles Patentlösungen hat, sagt doch eigentlich...
+   + "Ich nehme dir das Denken ab: Du mußt nur glauben und tun, was ich dir sage!"
+   + Weißt Du, je einfacher die Parole, um so verdächtiger.
+   + Je extremer eine Meinung, um so eher verachtet sie die Meinung anderer.
+44 Karsten: Also, wenn Sie nächstens sagen, "Das ist alles ganz einfach!", dann glaub ich Ihnen kein Wort.
+45 Herr Becker: Ist genau so gemeint.
+   + Laß dich nie überreden, sondern nur überzeugen.
+46 Karsten: Schon überredet.
+47 Herr Becker: Klar.
+   + Selberdenken ist "geil" - wenn ich eure Sprache "gecheckt" habe.
+48 Karsten: Mann, Herr Becker.
+   + Mit Ihnen kann man ja toll reden.
+49 Herr Becker: Keine Blumen, Karsten. Ich muß jetzt nach Hause. Meine Frau wartet mit dem Essen.
+   + Tschüß, Karsten.
+50 Karsten: Wiedersehen, Herr Becker.
+   # Ende
+
+## Gegenstände zeigen
+
+[Herr Becker / Gib Geld]
+- Lehrer bestechen? In den Ferien lohnt sich das nicht mal.
+
+[Herr Becker / Gib Süßigkeiten]
+- Herr Becker: Lokum? Danke, aber das ist doch sicher für jemand anderen.
+
+[Herr Becker / Gib Schlüsselanhänger]
+- Herr Becker: Aus der Türkei? Ein schönes Stück.
++ Geschenkt bekommen? Dann heb es gut auf.
+
+[Herr Becker / Gib Sprühdosen]
+- Herr Becker: Sprühdosen in Schülerhand. Diesmal hab ich nichts dagegen.
+
+[Herr Becker / Gib HiFi-Verstärker]
+- Herr Becker: Den hab ich Dir doch gerade gegeben. Ab damit in die Fabrikhalle!
+
+[Herr Becker / Gib Landkarte]
+- Herr Becker: Eine Schatzkarte? In deinem Alter?
++ Im Ernst, Karsten: Paß auf dich auf.
+
+[Herr Becker / Gib Gummihandschuhe]
+- Herr Becker: Gummihandschuhe? Du hast doch was vor, Karsten.
+
+[Herr Becker / Gib Buttersäure]
+- Herr Becker: Um Himmels willen, mach das bloß nicht auf!
++ Das fehlt bei uns in der Chemiesammlung. Darüber reden wir noch.
+
+## Benutzen mit Figuren
+
+[Herr Becker / Benutze Sprühdosen]
+- Herr Becker: Die Mauer, Karsten. Nicht ich.
+
+[Herr Becker / Benutze HiFi-Verstärker]
+- Den hat er mir gerade geschenkt. Ins Musikzimmer kommt der nicht zurück.
+
+## Nebenstrang Tom und Herr Becker
+
+# Hängt hinter Herrn Beckers Gesprächen von Tag 4 (4, 9 und 11), einmal: Er steht nur im Hof,
+# wenn er ein eigenes Gespräch hat, ein Block an "Sprich mit" käme nie.
+[Szene becker-tom / Tag 4 / wenn Herr Becker kann von Tom erzählen]
+Herr Becker: Ach, Karsten, bevor ich es vergesse.
+! tom-bei-becker
++ Dein Freund Tom war übrigens hier.
++ Hat lange vor der Tür gestanden, bevor er reingekommen ist.
+Karsten: Und? Können Sie was machen?
+Herr Becker: Ich rufe seine Eltern an. Versprechen kann ich nichts.
++ Aber hergekommen ist er von selbst.

@@ -1,0 +1,1272 @@
+{
+ "sections": {
+  "walk": 978,
+  "anim": 9,
+  "omp": 9,
+  "dialogs": 394,
+  "hotspots": 1703,
+  "gfx": 48584
+ },
+ "walk": [
+  {
+   "nodes": [
+    {
+     "x": 45,
+     "y": 92,
+     "scale": 182,
+     "layer": 1,
+     "id": 105,
+     "firstEdge": 0
+    },
+    {
+     "x": 269,
+     "y": 95,
+     "scale": 199,
+     "layer": 1,
+     "id": -100,
+     "firstEdge": 2
+    },
+    {
+     "x": 283,
+     "y": 94,
+     "scale": 193,
+     "layer": 0,
+     "id": -2100,
+     "firstEdge": 3
+    },
+    {
+     "x": 268,
+     "y": 90,
+     "scale": 171,
+     "layer": 0,
+     "id": 10,
+     "firstEdge": 2
+    },
+    {
+     "x": 195,
+     "y": 98,
+     "scale": 215,
+     "layer": 1,
+     "id": -5,
+     "firstEdge": 22
+    },
+    {
+     "x": 173,
+     "y": 87,
+     "scale": 155,
+     "layer": 1,
+     "id": 67,
+     "firstEdge": 16
+    },
+    {
+     "x": 147,
+     "y": 96,
+     "scale": 204,
+     "layer": 1,
+     "id": -7,
+     "firstEdge": 4
+    },
+    {
+     "x": 143,
+     "y": 89,
+     "scale": 166,
+     "layer": 1,
+     "id": 66,
+     "firstEdge": 5
+    },
+    {
+     "x": 129,
+     "y": 89,
+     "scale": 166,
+     "layer": 1,
+     "id": 65,
+     "firstEdge": 6
+    },
+    {
+     "x": 130,
+     "y": 97,
+     "scale": 210,
+     "layer": 1,
+     "id": -10,
+     "firstEdge": 7
+    },
+    {
+     "x": 82,
+     "y": 97,
+     "scale": 210,
+     "layer": 1,
+     "id": -70,
+     "firstEdge": 9
+    },
+    {
+     "x": 92,
+     "y": 82,
+     "scale": 128,
+     "layer": 1,
+     "id": 64,
+     "firstEdge": 13
+    },
+    {
+     "x": 81,
+     "y": 90,
+     "scale": 171,
+     "layer": 1,
+     "id": -64,
+     "firstEdge": 1
+    },
+    {
+     "x": 64,
+     "y": 88,
+     "scale": 160,
+     "layer": 1,
+     "id": -14,
+     "firstEdge": 0
+    },
+    {
+     "x": 183,
+     "y": 96,
+     "scale": 204,
+     "layer": 1,
+     "id": 68,
+     "firstEdge": 15
+    },
+    {
+     "x": 11,
+     "y": 92,
+     "scale": 182,
+     "layer": 0,
+     "id": 2105,
+     "firstEdge": 21
+    },
+    {
+     "x": 250,
+     "y": 95,
+     "scale": 199,
+     "layer": 1,
+     "id": 200,
+     "firstEdge": 25
+    },
+    {
+     "x": 80,
+     "y": 117,
+     "scale": 320,
+     "layer": 1,
+     "id": 70,
+     "firstEdge": 30
+    },
+    {
+     "x": 140,
+     "y": 117,
+     "scale": 320,
+     "layer": 1,
+     "id": 71,
+     "firstEdge": 31
+    },
+    {
+     "x": 229,
+     "y": 113,
+     "scale": 298,
+     "layer": 1,
+     "id": 72,
+     "firstEdge": 23
+    },
+    {
+     "x": 280,
+     "y": 117,
+     "scale": 320,
+     "layer": 1,
+     "id": 73,
+     "firstEdge": 27
+    },
+    {
+     "x": 224,
+     "y": 99,
+     "scale": 221,
+     "layer": 1,
+     "id": -2,
+     "firstEdge": 22
+    }
+   ],
+   "edges": [
+    {
+     "a": 13,
+     "b": 0,
+     "nextA": 12,
+     "nextB": 21,
+     "blocked": 0,
+     "length": 20,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 13,
+     "b": 12,
+     "nextA": 0,
+     "nextB": 14,
+     "blocked": 0,
+     "length": 27,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 1,
+     "b": 3,
+     "nextA": 28,
+     "nextB": 29,
+     "blocked": 0,
+     "length": 15,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 1,
+     "b": 2,
+     "nextA": 2,
+     "nextB": 20,
+     "blocked": 0,
+     "length": 18,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 4,
+     "b": 6,
+     "nextA": 22,
+     "nextB": 33,
+     "blocked": 0,
+     "length": 59,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 6,
+     "b": 7,
+     "nextA": 4,
+     "nextB": 6,
+     "blocked": 0,
+     "length": 23,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 7,
+     "b": 8,
+     "nextA": 5,
+     "nextB": 7,
+     "blocked": 0,
+     "length": 21,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 8,
+     "b": 9,
+     "nextA": 6,
+     "nextB": 32,
+     "blocked": 0,
+     "length": 24,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 9,
+     "b": 6,
+     "nextA": 7,
+     "nextB": 5,
+     "blocked": 0,
+     "length": 21,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 10,
+     "b": 0,
+     "nextA": 30,
+     "nextB": 0,
+     "blocked": 0,
+     "length": 51,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 10,
+     "b": 12,
+     "nextA": 9,
+     "nextB": 1,
+     "blocked": 0,
+     "length": 22,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 10,
+     "b": 9,
+     "nextA": 10,
+     "nextB": 8,
+     "blocked": 0,
+     "length": 58,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 10,
+     "b": 13,
+     "nextA": 11,
+     "nextB": 1,
+     "blocked": 0,
+     "length": 31,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 11,
+     "b": 12,
+     "nextA": 13,
+     "nextB": 10,
+     "blocked": 0,
+     "length": 35,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 12,
+     "b": 0,
+     "nextA": 13,
+     "nextB": 9,
+     "blocked": 0,
+     "length": 53,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 4,
+     "b": 14,
+     "nextA": 4,
+     "nextB": 17,
+     "blocked": 0,
+     "length": 8,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 5,
+     "b": 14,
+     "nextA": 16,
+     "nextB": 15,
+     "blocked": 0,
+     "length": 32,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 6,
+     "b": 14,
+     "nextA": 8,
+     "nextB": 16,
+     "blocked": 0,
+     "length": 45,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 9,
+     "b": 4,
+     "nextA": 11,
+     "nextB": 15,
+     "blocked": 0,
+     "length": 78,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 10,
+     "b": 4,
+     "nextA": 12,
+     "nextB": 18,
+     "blocked": 0,
+     "length": 136,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 2,
+     "b": 3,
+     "nextA": 3,
+     "nextB": 2,
+     "blocked": 0,
+     "length": 17,
+     "vertical": 1,
+     "layer": 0
+    },
+    {
+     "a": 15,
+     "b": 0,
+     "nextA": 21,
+     "nextB": 14,
+     "blocked": 0,
+     "length": 47,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 21,
+     "b": 4,
+     "nextA": 25,
+     "nextB": 19,
+     "blocked": 0,
+     "length": 34,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 21,
+     "b": 19,
+     "nextA": 22,
+     "nextB": 35,
+     "blocked": 0,
+     "length": 32,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 21,
+     "b": 1,
+     "nextA": 23,
+     "nextB": 3,
+     "blocked": 0,
+     "length": 56,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 16,
+     "b": 21,
+     "nextA": 29,
+     "nextB": 24,
+     "blocked": 0,
+     "length": 33,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 16,
+     "b": 1,
+     "nextA": 25,
+     "nextB": 24,
+     "blocked": 0,
+     "length": 24,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 16,
+     "b": 20,
+     "nextA": 26,
+     "nextB": 35,
+     "blocked": 0,
+     "length": 57,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 20,
+     "b": 1,
+     "nextA": 27,
+     "nextB": 26,
+     "blocked": 0,
+     "length": 52,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 3,
+     "b": 16,
+     "nextA": 20,
+     "nextB": 27,
+     "blocked": 0,
+     "length": 27,
+     "vertical": 0,
+     "layer": 0
+    },
+    {
+     "a": 17,
+     "b": 10,
+     "nextA": 31,
+     "nextB": 19,
+     "blocked": 0,
+     "length": 45,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 17,
+     "b": 18,
+     "nextA": 30,
+     "nextB": 34,
+     "blocked": 0,
+     "length": 48,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 18,
+     "b": 9,
+     "nextA": 31,
+     "nextB": 18,
+     "blocked": 0,
+     "length": 47,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 18,
+     "b": 6,
+     "nextA": 32,
+     "nextB": 17,
+     "blocked": 0,
+     "length": 49,
+     "vertical": 1,
+     "layer": 1
+    },
+    {
+     "a": 18,
+     "b": 19,
+     "nextA": 33,
+     "nextB": 23,
+     "blocked": 0,
+     "length": 74,
+     "vertical": 0,
+     "layer": 1
+    },
+    {
+     "a": 19,
+     "b": 20,
+     "nextA": 34,
+     "nextB": 28,
+     "blocked": 0,
+     "length": 43,
+     "vertical": 0,
+     "layer": 1
+    }
+   ]
+  }
+ ],
+ "anim": null,
+ "omp": null,
+ "dialogs": [
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Mist, ist zu dunkel hier.\nIch kann gar nichts erkennen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 52
+      },
+      {
+       "op": 3,
+       "arg": 90
+      },
+      {
+       "op": 3,
+       "arg": 96
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Klick! *"
+      },
+      {
+       "page": true
+      },
+      {
+       "op": 3,
+       "arg": 51
+      },
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Dreck!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Die Blödlampe geht nicht!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 51
+      },
+      {
+       "op": 3,
+       "arg": 57
+      },
+      {
+       "op": 3,
+       "arg": 90
+      },
+      {
+       "op": 3,
+       "arg": 96
+      },
+      {
+       "op": 1,
+       "arg": 1
+      },
+      {
+       "text": "* Schraub! *"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Mist, die Batterien\nmüssen irgendwie alle sein!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 102
+      },
+      {
+       "text": "Ich brauch neue Batterien!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "segments": [
+    {
+     "kind": 1,
+     "unk": 0,
+     "next": [],
+     "stream": [
+      {
+       "op": 3,
+       "arg": 111
+      },
+      {
+       "op": 3,
+       "arg": 100
+      },
+      {
+       "text": "Aha, da ist das Glas ja.\nVoll das ekelhafte Zeug, Mann!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hotspots": [
+  {
+   "id": 105,
+   "flags": 211,
+   "class": 3,
+   "rect": {
+    "x": 35,
+    "y": 40,
+    "w": 20,
+    "h": 55
+   },
+   "name": "Ausgang",
+   "label": "Zum Wald",
+   "replies": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 64,
+   "flags": 176,
+   "class": 0,
+   "rect": {
+    "x": 68,
+    "y": 60,
+    "w": 21,
+    "h": 22
+   },
+   "name": "Blech",
+   "label": "Blech",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Soll ich mich da\ndrunter verstecken?"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Scheint ein altes\nBlechdach zu sein."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Und mir die Arme brechen?"
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 65,
+   "flags": 176,
+   "class": 0,
+   "rect": {
+    "x": 97,
+    "y": 78,
+    "w": 21,
+    "h": 15
+   },
+   "name": "Bretter",
+   "label": "Bretter",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Was soll ich damit?"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Irgendwelche Bretter."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Kein Interesse."
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 66,
+   "flags": 128,
+   "class": 0,
+   "rect": {
+    "x": 134,
+    "y": 68,
+    "w": 13,
+    "h": 19
+   },
+   "name": "Ofen",
+   "label": "Ofen",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Hier ein Feuerchen machen?\nIch glaube, es geht los!"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Ein alter Holzofen, der\nbestimmt nicht mehr geht."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Alte Öfen wiegen viel!"
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 67,
+   "flags": 176,
+   "class": 0,
+   "rect": {
+    "x": 155,
+    "y": 80,
+    "w": 18,
+    "h": 14
+   },
+   "name": "Stangen",
+   "label": "Stangen",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Soll ich hier im Schuppen\nvielleicht stabhochspringen?"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Sehen aus wie alte\nStangen aus Holz."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Nee, wozu?"
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 68,
+   "flags": 144,
+   "class": 0,
+   "rect": {
+    "x": 180,
+    "y": 66,
+    "w": 45,
+    "h": 27
+   },
+   "name": "Tank",
+   "label": "Tank",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Ekelhafter Gedanke!"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Sieht aus wie ein Jauchetank."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Igitt."
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 200,
+   "flags": 128,
+   "class": 0,
+   "rect": {
+    "x": 238,
+    "y": 45,
+    "w": 39,
+    "h": 28
+   },
+   "name": "Traktor",
+   "label": "Traktor",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Treckerfahren?"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Ein alter Traktor."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Bin ich Supermann?"
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 70,
+   "flags": 160,
+   "class": 0,
+   "rect": {
+    "x": 63,
+    "y": 113,
+    "w": 18,
+    "h": 13
+   },
+   "name": "Bretter",
+   "label": "Bretter",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Was soll ich damit?"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Anscheinend ist hier\nein ganzes Holzlager!"
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Kein Interesse."
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 71,
+   "flags": 160,
+   "class": 0,
+   "rect": {
+    "x": 132,
+    "y": 107,
+    "w": 38,
+    "h": 19
+   },
+   "name": "Kisten",
+   "label": "Kisten",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Da faß ich nicht rein!"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Irgendwelche alten Kisten\nund Kartons mit irgendwas drin."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Nee, die sind total dreckig."
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 72,
+   "flags": 160,
+   "class": 0,
+   "rect": {
+    "x": 216,
+    "y": 112,
+    "w": 41,
+    "h": 14
+   },
+   "name": "Tisch",
+   "label": "Tisch",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Draufsetzen oder was?"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Ein alter Tisch mit\nirgendwelchem Zeug drauf."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Nee, lieber nicht."
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 73,
+   "flags": 160,
+   "class": 0,
+   "rect": {
+    "x": 271,
+    "y": 107,
+    "w": 41,
+    "h": 20
+   },
+   "name": "Faß",
+   "label": "Faß",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Da bade ich nicht drin!"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Ein Regenfaß mit Stöcken\noder Stangen drin."
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Nee, da stinkts schon\nso vermodert raus."
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  },
+  {
+   "id": 10,
+   "flags": 192,
+   "class": 0,
+   "rect": {
+    "x": 263,
+    "y": 74,
+    "w": 20,
+    "h": 18
+   },
+   "name": "Glas",
+   "label": "Glas",
+   "replies": [
+    null,
+    [
+     {
+      "text": "Ein Schluck und Du lachst Brezeln!"
+     },
+     {
+      "page": true
+     }
+    ],
+    [
+     {
+      "text": "Das Glas mit Buttersäure!"
+     },
+     {
+      "page": true
+     }
+    ],
+    null,
+    [
+     {
+      "text": "Nee, da ist irgendwas übergelaufen.\nDas faß ich niemals so einfach an."
+     },
+     {
+      "page": true
+     }
+    ]
+   ],
+   "unk0": 0,
+   "unk1": 1
+  }
+ ],
+ "scene": {
+  "size": [
+   320,
+   128
+  ],
+  "grid": [
+   20,
+   8
+  ],
+  "sprites": 202,
+  "layers": [
+   {
+    "tilemapAt": 36954,
+    "objects": [
+     {
+      "id": 10,
+      "type": 0,
+      "typeName": "item",
+      "flags": 0,
+      "x": 270,
+      "y": 81,
+      "sprite": 1,
+      "spriteB": 1,
+      "frame": 0,
+      "frames": 1,
+      "mode": 0,
+      "delay": 0,
+      "raw": "000000000e01510000000100010000000000000a000100000000000000000000"
+     }
+    ]
+   },
+   {
+    "tilemapAt": 42958,
+    "objects": []
+   },
+   {
+    "tilemapAt": 47486,
+    "objects": []
+   }
+  ],
+  "actors": [],
+  "palette": "00fc00fcfcfca86c3c9c5c40905438884c307c442874402468381c603418542c144c281040200c381c082c1404241004805454704848603c3c503030442828402420381c1c3418182c1414281010346c4028583c20483418342c10242008141420181828201c302424382c284438305040385c4c4468585074645c8070688c7c78988c84a49894b0a8a4bcb8b4c8c8c8fcfca0f8e06cf4b43cd09438ac7830885c2874441c683c1c5c381c543018482c183c24143420142818101c100c140c08d0b488c4a47cb89874ac8c68a0806094745488684c7c5c4470503c644434583c2c4c302440281c342018fc00fcfc00fcfcfca0e8e490d4cc80c0b474ac9c6498885884744c7460405448384c3c2c4434203c2c183424102c1c082818040c08049840448834347c302c702c2460281c5424144820103c1c0c3c1c0cfc00fcfc00fcfc00fcbcfcfca4f4fc8ce8fc78d8fc0000002020203030304040404c4c4c5c5c5c6c6c6c787878888888989898a4a4a4b4b4b4c4c4c4d0d0d0e0e0e0f0f0f0"
+ }
+}
