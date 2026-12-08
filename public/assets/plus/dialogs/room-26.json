@@ -1,0 +1,221 @@
+{
+ "blocks": {},
+ "scenes": {
+  "finale-sefa": {
+   "days": [
+    5
+   ],
+   "segments": [
+    {
+     "kind": 1,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "text": "Sefa! Du bist ja echt gekommen!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 5,
+     "next": [],
+     "stream": [
+      {
+       "text": "Hab ich doch gesagt. Der\nSchädel brummt noch, aber\neure Band ist lauter."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  "finale-ralf": {
+   "days": [
+    5
+   ],
+   "when": "Ralfs Gruppe ist nicht eingeladen",
+   "segments": [
+    {
+     "kind": 6,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "text": "Hörst Du den rechten Kanal,\nKarsten? Die Röhre ist drin."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [],
+     "stream": [
+      {
+       "text": "Affengeil, Meister!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  "finale-gruppe": {
+   "days": [
+    5
+   ],
+   "when": "Ralfs Gruppe ist eingeladen",
+   "segments": [
+    {
+     "kind": 6,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "text": "Wir sind zu neunt, Karsten.\nDie Rampe wackelt. Hält aber."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [],
+     "stream": [
+      {
+       "text": "Sag das bloß nicht\ndem Klaus, Meister!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  "finale-hakan": {
+   "days": [
+    5
+   ],
+   "when": "Jörg war nicht bei Hakan",
+   "segments": [
+    {
+     "kind": 8,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "text": "Bist Du der Karsten? Mein Vater\nsagt, die Nägel hier sind von ihm."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [],
+     "stream": [
+      {
+       "text": "Dann bist Du Hakan. Komm\nrein, hier darf jeder."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  "finale-hakan-joerg": {
+   "days": [
+    5
+   ],
+   "when": "Jörg war bei Hakan",
+   "segments": [
+    {
+     "kind": 8,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "text": "Özürdilerim, Jörg! Du\nstehst auf meinem Fuß!"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 9,
+     "next": [],
+     "stream": [
+      {
+       "text": "Sehr witzig, Hakan."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
+  "finale-frank": {
+   "days": [
+    5
+   ],
+   "segments": [
+    {
+     "kind": 1,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "text": "Da an der Tür steht der Stauf.\nDer traut sich nicht rein."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 4,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Dann hol ihn halt."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [],
+     "stream": [
+      {
+       "text": "Frank! Jetzt komm schon.\nHier beißt keiner."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

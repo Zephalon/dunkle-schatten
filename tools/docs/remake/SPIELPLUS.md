@@ -27,10 +27,10 @@ Was Spiel+ dem Original hinzufügt, gezählt von `npm run check:texts`:
 | Neue Stufen an Dingen, Standardsätzen und Gegenständen | 435 Stufen an 318 Stellen |
 | Gegenstand zeigen oder geben | 49 Reaktionen bei neun Figuren |
 | Gegenstand an einer Figur benutzen | 10 Reaktionen bei vier Figuren |
-| Nachfragen in Gesprächen | 53 neue Antworten in 13 Räumen |
-| Szenen | 3 |
+| Nachfragen in Gesprächen | 56 neue Antworten in 14 Räumen |
+| Szenen | 11 |
 | Herrn Hajems Deutsch | 54 Seiten des Originals geglättet |
-| Epilog | 8 Tafeln mit 18 Fassungen |
+| Epilog | 8 Tafeln mit 19 Fassungen |
 | Notizbuch | 58 Aufgaben mit je einer Notiz und einem Hinweis |
 
 ## Befund
@@ -281,6 +281,7 @@ neue; Karsten setzt das Gespräch dann mit einer Antwort `?>` wie im Original fo
 | Anja | Monopol, Gespräche 5 und 6 | Hast Du keine Angst vor denen? | |
 | Herr Becker | Schule, Gespräche 4 und 9 | Warum Lehrer geworden? · Und wenn die wieder sprühen? | |
 | Klaus | Jugendzentrum, Gespräch 5 (Tag 2) | Macht dir das Amt Ärger? | |
+| Klaus | Jugendzentrum, Gespräch 8 (Tag 3) | Die Lichtorgel hat er selbst gebaut. · Der bringt seine ganze Gruppe mit. (nur mit `gruppe-eingeladen`) | |
 | Heike | Jugendzentrum, Gespräch 15 (Tag 5) | Was läuft nach der Einweihung? · Kommt Ralfs Gruppe? (nur mit `gruppe-eingeladen`) | |
 | Feuerwehrmann | Brand, Gespräch 0 | Haben Sie den Sefa selbst rausgeholt? | |
 | Krankenschwester | Krankenhaus, Gespräch 0 | Haben Sie so was öfter? | |
@@ -325,17 +326,17 @@ Stationen. Wer ihn auslässt, verpasst nur Text und eine Fassung im Epilog. Figu
 
 | Strang | Stationen | Merker |
 | --- | --- | --- |
-| Tom und Herr Becker | Tom erzählt im Monopol (Tag 3), Karsten verspricht anzurufen → Herr Becker bietet Hilfe an (Schule, 1182, Original) → Szene `tom-anruf` am Telefon (Tag 3 oder 4) → Szene `becker-tom`: Herr Becker erzählt an Tag 4, dass Tom da war | `tom-versprochen`, `tom-angerufen`, `tom-bei-becker` |
+| Tom und Herr Becker | Tom erzählt im Monopol (Tag 3), Karsten verspricht anzurufen → Herr Becker bietet Hilfe an (Schule, 1182, Original) → Anruf am Telefon in drei Fassungen (`tom-anruf` an Tag 3, `tom-anruf-abend` am Abend des Brands, `tom-anruf-spaet` an Tag 4) → Szene `becker-tom`: Herr Becker erzählt an Tag 4, dass Tom da war, wenn der Anruf an Tag 3 kam | `tom-versprochen`, `tom-angerufen`, `tom-spaet`, `tom-bei-becker` |
 | Jörg und Hakan | Nachfrage bei Jörg (Tag 3, nach „Bockmist“, 660) → Herr Hajem erzählt an Tag 4, dass Jörg da war, sonst dass Hakan noch wartet → Epilog | `joerg-hakan` |
-| Ralfs Gruppe | Einladung bei Ralf (Tag 3, nach „im Jugendtreff mal drüber sprechen“, 531) → Heike erzählt an Tag 5 von der Rampe → Epilog | `gruppe-eingeladen` |
+| Ralfs Gruppe | Einladung bei Ralf (Tag 3, nach „im Jugendtreff mal drüber sprechen“, 531) → Karsten sagt es Klaus (Tag 3) → Heike erzählt an Tag 5 von der Rampe → die Gruppe im Finale → Epilog | `gruppe-eingeladen` |
 | Karl | Nachfrage beim Batteriekauf (Tag 5); Erich hakt nach | `karl-stammtisch` |
 | Die Ohrfeige | Szene `ohrfeige` am Ende des Abends mit Mike (Tag 4), zwei Antworten → Epilog | `ohrfeige-angenommen`, `ohrfeige-offen` |
 
 Anmerkungen:
 
-- **Karl** ist in Spiel+ auch der Karl vom Stammtisch (Figurenbibel). Karsten war selbst nie am
-  Stammtisch; er kennt die Parolen über den Vater („Mein Vater bringt von da Sprüche mit“) und
-  hält sie Karls Mitgefühl für Sefa (1573) entgegen. Kein Bekehrungsgespräch: Karl wird
+- **Karl** ist in Spiel+ auch der Karl vom Stammtisch (Figurenbibel). Karsten kennt den
+  Stammtisch selbst: Er holt den Vater dort zum Abendessen ab (376) und hat Karl daneben sitzen
+  sehen. Das hält er Karls Mitgefühl für Sefa (1573) entgegen. Kein Bekehrungsgespräch: Karl wird
   nachdenklich, mehr nicht.
 - **Die Ohrfeige** spricht der Vater knapp an, ohne das Wort „Entschuldigung“. Beide Antworten
   Karstens sind richtig; der Epilog greift sie auf.
@@ -345,14 +346,24 @@ Anmerkungen:
 ## Szenen
 
 Eine Szene ist ein neues Gespräch mit eigenem Namen. Sie hängt an Gesprächen ihres Raums: statt
-eines Gesprächs oder dahinter. Wann sie fällig ist, sagt die Szene selbst (Tage und Bedingung);
+eines Gesprächs, davor oder dahinter. An einem Gespräch können mehrere Szenen hängen: Von denen,
+die statt seiner kommen, gilt die erste fällige; die davor und dahinter laufen alle, in der
+Reihenfolge von `scenes.ts`. Wann sie fällig ist, sagt die Szene selbst (Tage und Bedingung);
 wo sie hängt, steht in [`src/engine/plus/scenes.ts`](../../../src/engine/plus/scenes.ts).
 
 | Szene | Raum | Hängt | Fällig |
 | --- | --- | --- | --- |
-| `tom-anruf` | Wohnzimmer | statt der Gespräche 5 bis 7 („Keinen Schimmer, wen ich jetzt anrufen könnte.“, 343) | Tag 3 und 4, wenn Tom wartet auf den Anruf |
+| `tom-anruf-abend` | Wohnzimmer | statt der Gespräche 5 bis 7 („Keinen Schimmer, wen ich jetzt anrufen könnte.“, 343) | Tag 3, wenn Tom wartet abends auf den Anruf |
+| `tom-anruf` | Wohnzimmer | wie oben | Tag 3, wenn Tom wartet auf den Anruf |
+| `tom-anruf-spaet` | Wohnzimmer | wie oben | Tag 4, wenn Tom wartet auf den Anruf |
 | `ohrfeige` | Wohnzimmer | hinter Gespräch 14 (der Abend mit Mike, nach „Gute Nacht, Mike.“) | Tag 4 |
 | `becker-tom` | Schule | hinter dem ersten der Gespräche 4, 9 und 11 | Tag 4, wenn Herr Becker kann von Tom erzählen |
+| `finale-sefa`, `finale-frank` | Finale (F1) | vor Gespräch 6 (der Jubel nach Klaus' Rede) | Tag 5 |
+| `finale-ralf` oder `finale-gruppe` | Finale (F1) | vor Gespräch 6 | Tag 5, je nachdem, ob Ralfs Gruppe eingeladen ist |
+| `finale-hakan` oder `finale-hakan-joerg` | Finale (F1) | vor Gespräch 6 | Tag 5, je nachdem, ob Jörg bei Hakan war |
+
+Im Finale sprechen Stimmen aus der Menge, wie im Original; neue Figuren zeigt das Bild nicht. Die
+Szenen hängen vor Gespräch 6, weil dessen letzte Seite an den nächsten Raum übergibt.
 
 `becker-tom` hängt hinter Gesprächen, weil Herr Becker nur bei bestimmten Gesprächsthemen im Hof
 steht (`BECKER_IN_YARD` in [`src/engine/rooms/schule.ts`](../../../src/engine/rooms/schule.ts)).
@@ -394,7 +405,7 @@ unterbrechen das Spiel nie.
 | Jörg und Hakan | `joerg-hakan` |
 | Herr Hajem | `frank-hajem` und `hajem-geschichte` zusammen, oder jeder allein |
 | Die Eltern | `ohrfeige-angenommen` oder `ohrfeige-offen` |
-| Karsten | eine Fassung |
+| Karsten | `vater-angst` |
 
 Was der Epilog über 1995 festlegt, steht in der Figurenbibel unter „Ein Jahr später“.
 
@@ -450,11 +461,14 @@ mit ihren Stellen.
 | Bedingung | Gilt, wenn | Steht in |
 | --- | --- | --- |
 | es ist Abend | der Abend des Brands an Tag 3 hat begonnen (DS:0x270e, gesetzt von `f_1586_06b1`) | `01-zimmer.txt` |
-| Jörg war bei Hakan | `joerg-hakan` | `08-laden.txt`, `rahmen.txt` |
-| Jörg war nicht bei Hakan | nicht `joerg-hakan` | `08-laden.txt` |
-| Ralfs Gruppe ist eingeladen | `gruppe-eingeladen` | `25-jz-3.txt`, `rahmen.txt` |
+| Jörg war bei Hakan | `joerg-hakan` | `08-laden.txt`, `26-f1.txt`, `rahmen.txt` |
+| Jörg war nicht bei Hakan | nicht `joerg-hakan` | `08-laden.txt`, `26-f1.txt` |
+| Ralfs Gruppe ist eingeladen | `gruppe-eingeladen` | `24-jz-2.txt`, `25-jz-3.txt`, `26-f1.txt`, `rahmen.txt` |
+| Ralfs Gruppe ist nicht eingeladen | nicht `gruppe-eingeladen` | `26-f1.txt` |
+| Tom wartet abends auf den Anruf | wie „Tom wartet auf den Anruf“, und der Abend des Brands hat begonnen | `03-wohnzimmer.txt` |
+| Karsten hat den Vater nach der Angst gefragt | `vater-angst` | `rahmen.txt` |
 | Tom wartet auf den Anruf | `tom-versprochen`, nicht `tom-angerufen`, und Herr Becker hat Hilfe angeboten (DS:0x271b ≥ 2) | `03-wohnzimmer.txt` |
-| Herr Becker kann von Tom erzählen | `tom-angerufen`, nicht `tom-bei-becker` | `10-schule.txt` |
+| Herr Becker kann von Tom erzählen | `tom-angerufen`, nicht `tom-spaet`, nicht `tom-bei-becker` | `10-schule.txt` |
 | Tom ist angerufen | `tom-angerufen` | `rahmen.txt` |
 | Sefa wurde nach dem Bleiben gefragt | `sefa-bleibt` | `rahmen.txt` |
 | Frank wurde nach seiner Mutter gefragt | `frank-mutter` | `rahmen.txt` |
@@ -465,8 +479,8 @@ mit ihren Stellen.
 | Karsten hat die Ohrfeige nicht verziehen | `ohrfeige-offen` | `rahmen.txt` |
 | Karsten weiß vom Lager-Computer | `lager-computer` (Nachfrage beim Vater am Abend von Tag 2) | `03-wohnzimmer.txt` |
 
-Fünf Merker setzen die Texte, ohne dass eine Bedingung sie liest: `vater-angst`,
-`mutter-gefragt`, `hakan-gefragt`, `sefa-beruf`, `karl-stammtisch`. Sie halten fest, was Karsten
+Vier Merker setzen die Texte, ohne dass eine Bedingung sie liest: `mutter-gefragt`,
+`hakan-gefragt`, `sefa-beruf`, `karl-stammtisch`. Sie halten fest, was Karsten
 gefragt hat.
 
 ## Ausgelassene Stellen
@@ -619,8 +633,8 @@ Geplant oder angelegt, aber nicht im Spiel:
 - **Spielhilfen jenseits von Notizbuch und Hinweisen:** Kapitelwahl, Stadtkarte mit offenen und
   geschlossenen Orten, Franks Karte als Einblendung im Labyrinth, die Batterie vorher kaufen. Nichts
   davon steht in `src/`.
-- **Texte im Finale:** Sefa, Herr Hajem und seine Söhne bei der Einweihung. Die Söhne kommen nur im
-  Epilog vor.
+- **Herr Hajem im Finale.** Sefa, Ralf, Hakan und Frank haben dort ihre Zeilen; Herr Hajem kommt
+  nur im Epilog vor.
 - **Biggi vor dem Finale:** kein Auftritt, kein Text.
 - **Kommentare je Tag außerhalb der Wohnung** (Laden an Tag 4, Ralfs Plakat). Ralfs Wohnung ist
   nach dem Gespräch an Tag 3 nicht mehr erreichbar.
@@ -638,11 +652,11 @@ Geplant oder angelegt, aber nicht im Spiel:
 
 ## Bekannte Lücken
 
-- **„Anette“ im Epilog.** `rahmen.txt` schreibt „Anette“, die Tafel Karsten zeigt es so. Im
-  Spielbild korrigiert die Hülle den Namen zu „Annette“ (`public/assets/extras/fixes.json`, alle
-  Fassungen außer „Wie 1994“); die Seiten des Epilogs in `Notebook.tsx` gehen nicht durch diese
-  Korrektur.
-- **Karsten hat im Epilog nur eine Fassung.** Es fehlt ein Merker, der ihn selbst betrifft.
+- **Die Tafeln des Epilogs gehen nicht durch die Korrektur der Tippfehler**
+  (`public/assets/extras/fixes.json`). `rahmen.txt` schreibt deshalb gleich „Annette“.
+- **Wiederholte Gespräche bringen ihre Nachfragen wieder.** Spielt ein Raum ein Gespräch noch
+  einmal ab (Monopol und Krankenhaus an Tag 5, unten), stehen auch dessen Nachfragen wieder zur
+  Auswahl.
 - **Das Notizbuch folgt einem Weg.** Lampe und Handschuhe fragt es erst im Schuppen ab; wer sie
   vorher holt, sieht diese Aufgaben nie. Wer an Tag 2 erst zur Mutter geht, liest weiter die
   Notiz zum Schlüsselbund, bis der zurückgegeben ist.

@@ -13,7 +13,7 @@ import type { AnimSection, DialogBlock, DialogSegment, GameData, Handler, Hotspo
 import { DIALOG_EVENT, DialogPlayer, type Speech } from "./dialog";
 import { ADDR, Memory } from "./memory";
 import { CONDITIONS } from "./plus/conditions";
-import { chained, hookAt } from "./plus/scenes";
+import { chained, hooksAt } from "./plus/scenes";
 import { TASKS, epilogueFor, taskDue, type TaskText } from "./plus/tasks";
 import { GLOBAL_KEY, REPLY_VERBS, newPlusState, nextStage, type ActVerb, type ItemVerb, type Place, type PlusData, type PlusState } from "./plus/variants";
 import { PHASE, Sentence, STATE as SENTENCE } from "./sentence";
@@ -1532,13 +1532,20 @@ export class Engine {
     return n >= 0 ? this.withScene(n, own) : own;
   }
 
-  /** Spiel+: a scene that is due comes instead of the room's dialog `n` or behind it (src/engine/plus/scenes.ts). */
+  /** Spiel+: the scenes that are due come instead of the room's dialog `n`, before it or behind it (src/engine/plus/scenes.ts). */
   private withScene(n: number, own: DialogSegment[] | null): DialogSegment[] | null {
     const key = roomName(this.room);
-    const hook = this.plus?.scenes.get(key) && hookAt(key, n);
-    const scene = hook && this.plus!.scenes.get(key)!.get(hook.scene);
-    if (!scene || (scene.days && !scene.days.includes(this.mem.get(ADDR.DAY))) || (scene.when && !this.holds(scene.when))) return own;
-    return "after" in hook && own ? chained(own, scene.segments) : scene.segments;
+    const scenes = this.plus?.scenes.get(key);
+    if (!scenes) return own;
+    const due = hooksAt(key, n).flatMap((hook) => {
+      const scene = scenes.get(hook.scene);
+      const holds = scene && (!scene.days || scene.days.includes(this.mem.get(ADDR.DAY))) && (!scene.when || this.holds(scene.when));
+      return holds ? [{ hook, segments: scene.segments }] : [];
+    });
+    const instead = due.find(({ hook }) => "instead" in hook);
+    if (instead || !own) return instead?.segments ?? due[0]?.segments ?? own;
+    const all = (kind: "before" | "after") => due.filter(({ hook }) => kind in hook).map(({ segments }) => segments);
+    return [...all("before"), own, ...all("after")].reduce((first, then) => chained(first, then));
   }
 
   /** Spiel+: the hotspot of the sentence answers a verb (place in `Hotspot.replies`) with a new stage. False: the original's answer is due. */

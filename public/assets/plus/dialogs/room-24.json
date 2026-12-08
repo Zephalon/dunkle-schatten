@@ -1,0 +1,125 @@
+{
+ "blocks": {
+  "8": {
+   "segments": [
+    {
+     "kind": 8176,
+     "next": [
+      18
+     ],
+     "stream": [
+      {
+       "text": "Die Lichtorgel hat er selbst gebaut."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      17,
+      19,
+      23
+     ],
+     "stream": [
+      {
+       "text": "Selbst? Dann frag ihn mal, ob er\nsich unsere Sicherungen ansieht."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 8176,
+     "next": [
+      20
+     ],
+     "stream": [
+      {
+       "text": "Der bringt seine ganze Gruppe mit."
+      },
+      {
+       "page": true
+      }
+     ],
+     "when": "Ralfs Gruppe ist eingeladen"
+    },
+    {
+     "kind": 2,
+     "next": [
+      21
+     ],
+     "stream": [
+      {
+       "text": "Was für 'ne Gruppe?"
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      22
+     ],
+     "stream": [
+      {
+       "text": "Selbsthilfegruppe. Neun\nLeute, vier im Rollstuhl.\nUnd wir haben zwei Stufen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 2,
+     "next": [
+      17,
+      19,
+      23
+     ],
+     "stream": [
+      {
+       "text": "Mist. Daran hab ich nicht gedacht."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Zwei Bretter, sagt er?\nNee. Das mach ich richtig."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 0,
+     "next": [
+      10
+     ],
+     "stream": [
+      {
+       "text": "Einer mit Durchblick."
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ],
+   "next": {
+    "9": [
+     17,
+     19,
+     23
+    ]
+   }
+  }
+ },
+ "scenes": {}
+}

@@ -1596,6 +1596,35 @@ const plus = await E.loadPlus(async (file) => JSON.parse(await readFile(new URL(
   told.e.runDialog(11);
   assert(!spoken(told.e).some((page) => page.includes("Tom war")), "he tells it once");
 
+  // The call has three versions: by day, on the evening of the fire, and on day 4, when it is too late for Tom to go that day.
+  const EVENING = 0x270e;
+  const shaken = inRoom(LIVING_ROOM, 3, ["tom-versprochen"]);
+  shaken.mem.set(EVENING, 1);
+  const late = inRoom(LIVING_ROOM, 4, ["tom-versprochen"]);
+  const calls = [phone(shaken), phone(late)];
+  assert(calls[0].some((page) => page.includes("Haus gebrannt")) && !call.some((page) => page.includes("Haus gebrannt")) && shaken.plusFlag("tom-angerufen") && !shaken.plusFlag("tom-spaet"),
+    `on the evening of the fire Karsten tells Tom of it (${calls[0].length} pages)`);
+  assert(calls[1].some((page) => page.startsWith("Morgen?")) && late.plusFlag("tom-angerufen") && late.plusFlag("tom-spaet") && !becker(["tom-angerufen", "tom-spaet"]).pages.some((page) => page.includes("Tom")),
+    "called on day 4, Tom goes the day after: Herr Becker has nothing to tell yet");
+
+  // The finale: back from the stage Karsten meets those he has invited, before the crowd calls for the band.
+  const PARTY = 27, BACK_FROM_STAGE = 4;
+  const party = (flags, withPlus = true) => {
+    const e = newEngine();
+    if (withPlus) E.applySettings(e, E.presetSettings("standard"), plus);
+    e.mem.setAll([[ADDR.DAY, 5], [ADDR.STORY_SUB, BACK_FROM_STAGE]]);
+    e.plusState.flags.push(...flags);
+    e.enterRoom(PARTY);
+    const pages = spoken(e);
+    return pages.slice(0, pages.indexOf("5-2-12"));
+  };
+  const guests = [party([]), party(["gruppe-eingeladen", "joerg-hakan"]), party([], false)];
+  assert(guests[0].length === 9 && guests[0][0] === "Sefa! Du bist ja echt gekommen!" && guests[0].some((page) => page.includes("Röhre")) && guests[0].some((page) => page.includes("Dann bist Du Hakan")) && guests[0].at(-1).startsWith("Frank!"),
+    `at the party Sefa, Ralf, Hakan and Frank are there (${guests[0].join(" / ")})`);
+  assert(guests[1].length === 9 && guests[1].some((page) => page.includes("Wir sind zu neunt")) && guests[1].some((page) => page.includes("Sehr witzig, Hakan")) && !guests[1].some((page) => page.includes("Röhre")),
+    "who was invited and who made up shows there");
+  assert(guests[2].length === 0, "without Spiel+ the crowd calls for the band at once");
+
   // Verbs that are silent in the original: opening and shutting the drawer gets a remark, a thing spoken to answers in its own way.
   const OPEN = 7, CLOSE = 8, TALK = 2;
   const drawer = (withPlus) => {

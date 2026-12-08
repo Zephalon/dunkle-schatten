@@ -53,6 +53,17 @@
  8 Karsten: Klar doch.
    + Er meinte, wenn er Zeit hat, dann rollt er mal hier vorbei!
  9 Klaus: Scheint ein toller Typ zu sein.
+   # neue Auswahl
+   ? Die Lichtorgel hat er selbst gebaut.
+   Klaus: Selbst? Dann frag ihn mal, ob er sich unsere Sicherungen ansieht.
+   # Nebenstrang Ralfs Gruppe: Karsten gibt weiter, was Ralf ihm aufgetragen hat
+   ? Der bringt seine ganze Gruppe mit.
+   ~ wenn Ralfs Gruppe ist eingeladen
+   Klaus: Was für 'ne Gruppe?
+   Karsten: Selbsthilfegruppe. Neun Leute, vier im Rollstuhl. Und wir haben zwei Stufen.
+   Klaus: Mist. Daran hab ich nicht gedacht.
+   + Zwei Bretter, sagt er? Nee. Das mach ich richtig.
+   ?> Einer mit Durchblick.
 10 Karsten: Braucht ihr noch Hilfe?
 11 Klaus: Nee, wir kommen gut voran.
 12 Karsten: Man siehts auch!

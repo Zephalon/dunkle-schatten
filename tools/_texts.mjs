@@ -133,6 +133,8 @@ export async function loadOriginals() {
     const file = `${pad(entry.chunk)}-${slug(name)}`;
     const figures = entry.objects.map((id, i) => ({ kind: i + 2, name: named[file]?.[i + 2] ?? logic.hotspots.find((h) => h.id === id)?.name ?? "Figur" }));
     const speakers = new Map([["Karsten", KARSTEN], ...[...labels(figures, (f) => f.name, (f) => f.kind)].map(([label, f]) => [label.replace(/^Figur$/, `Figur#${f.kind}`), f.kind])]);
+    // Voices without a figure of their own (the crowd of the finale) speak in the dialogs only: new lines may use them too.
+    for (const kind of new Set(logic.dialogs.flatMap((dialog) => (dialog?.segments ?? []).map(speakerOf)))) if (kind > KARSTEN && ![...speakers.values()].includes(kind)) speakers.set(`Figur#${kind}`, kind);
     const room = {
       key,
       file,

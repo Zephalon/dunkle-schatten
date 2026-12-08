@@ -56,8 +56,8 @@ Aus dem Lösungsweg [`tools/_walkthrough.mjs`](../../_walkthrough.mjs).
 | --- | --- |
 | 1 | Verschlafen, Werkzeugkasten, Nägel bei Herrn Hajem bestellt (12 Mark), Vater verweigert das Geld |
 | 2 | Zettel der Mutter, Jörg hat Hausarrest, Ralfs Schlüssel, Geld von der Mutter, Frank randaliert im Laden, Nägel; Ralf und Sefa geben die Bohrmaschine; Streit der Eltern, die Mutter will zu Ellen |
-| 3 | Jörg und die Froidenfoier-CD, Ralfs Lichtorgel, Tom im Monopol, Herr Becker und die Mauer; abends der Brand in der Bogenstraße, Krankenhaus |
-| 4 | Geschenke für Sefa, Jörgs Lehrstelle, die Gang im Monopol, Farbe von Strubick, Mauer übersprüht, Verstärker, Mike, Flugblätter aus der Ruine; abends Mike beim Vater |
+| 3 | Jörg und der Schlag gegen Hakan, Ralfs Lichtorgel, Tom im Monopol, Herr Becker und die Mauer; abends der Brand in der Bogenstraße, Krankenhaus |
+| 4 | Geschenke für Sefa, Jörgs Lehrstelle und die Froidenfoier-CD, die Gang im Monopol, Farbe von Strubick, Mauer übersprüht, Verstärker, Mike, Flugblätter aus der Ruine; abends Mike beim Vater |
 | 5 | Mutter zurück, Franks Beichte und Karte, Schuppen, Buttersäure, Einweihung und Finale |
 
 ## Hauptfigur
@@ -204,7 +204,7 @@ Wollte einen Bohrer mitbringen, sein Vater hat es verboten (1895).
 
 ### Annette
 
-Karstens Schwarm, kommt nur als Witz vor (1832–1848). Das Original schreibt „Anette“ (1832, 1836) und einmal „Annette“ (1844). Die Korrektur der Tippfehler (`public/assets/extras/fixes.json`) macht beim Anzeigen aus „Anette“ „Annette“, in allen Fassungen außer „Wie 1994“. Das gilt auch für die Gesprächstexte von Spiel+, die wie das Original „Anette“ schreiben. Die Tafeln des Epilogs laufen nicht durch die Korrektur und zeigen „Anette“. Diese Bibel schreibt „Annette“.
+Karstens Schwarm, kommt nur als Witz vor (1832–1848). Das Original schreibt „Anette“ (1832, 1836) und einmal „Annette“ (1844). Die Korrektur der Tippfehler (`public/assets/extras/fixes.json`) macht beim Anzeigen aus „Anette“ „Annette“, in allen Fassungen außer „Wie 1994“. Das gilt auch für die Gesprächstexte von Spiel+, die wie das Original „Anette“ schreiben. Die Tafeln des Epilogs laufen nicht durch die Korrektur; `rahmen.txt` schreibt dort deshalb gleich „Annette“. Diese Bibel schreibt „Annette“.
 
 ### Biggi
 
@@ -354,7 +354,7 @@ Beide sind nur erwähnt.
 
 **Faden:** Wie geht es mit ihm weiter? Karsten sagt: „bei uns hat jeder die Chance, noch mal ganz von vorne anzufangen“ (1164).
 
-**Spiel+:** Die Gang hat ihn angesprochen, als ihn sonst keiner fragte. Seine Mutter arbeitet Schicht ab mittags und weiß nichts von der Gang.
+**Spiel+:** Die Gang hat ihn angesprochen, als ihn sonst keiner fragte. Seine Mutter arbeitet Schicht ab mittags und weiß nichts von der Gang. Zur Einweihung kommt er bis an die Tür; Karsten holt ihn herein. Er geht in Karstens Klasse und macht die Schule wie er im Sommer 1995 fertig.
 
 ### Die Gang in der Ruine
 
@@ -372,6 +372,8 @@ Pöbeln und ziehen den Schwanz ein, sobald sich der Raum wehrt (1004–1048).
 Murmelt: „Kein Feuer... Keine brennenden Menschen...“ (1466). Der Feuerwehrmann will ihn anzeigen (1467–1469).
 
 **Faden:** Wer ist er, und gehört er zur Gang? [offen]
+
+**Spiel+:** Er meldet sich später selbst und sagt im Prozeß aus. Wer er ist, bleibt offen.
 
 ### Der Stammtisch
 
@@ -420,11 +422,11 @@ Murmelt: „Kein Feuer... Keine brennenden Menschen...“ (1466). Der Feuerwehrm
 Der Epilog von Spiel+ erzählt den Sommer 1995 (`tools/texte/rahmen.txt`). Was vom Spielverlauf
 abhängt, steht in Klammern.
 
-- **Sefa:** spielt weiter Libero beim FC. Das Haus ist repariert und wieder bewohnt, der Prozeß läuft noch. (Hat Karsten ihn nach dem Bleiben gefragt: Der Vater wollte verkaufen; Sefa hat Wasser und Heizung selbst gemacht.)
-- **Frank:** Lehre seit Herbst 1994; die alten Kumpels warten manchmal vor dem Betrieb. (Hat Karsten nach seiner Mutter gefragt: Er hat es ihr an einem Sonntag gesagt, zwischen zwei Schichten.)
+- **Sefa:** spielt weiter Libero beim FC. Das Haus ist repariert und wieder bewohnt, der Prozeß läuft noch. Einer der Zuschauer vom Brand hat sich selbst gemeldet und ausgesagt. (Hat Karsten ihn nach dem Bleiben gefragt: Der Vater wollte verkaufen; Sefa hat Wasser und Heizung selbst gemacht.)
+- **Frank:** hat die Schule knapp zu Ende gemacht und fängt im August 1995 eine Lehre an, Mike hat nachgeholfen; die alten Kumpels warteten manchmal vor der Schule. (Hat Karsten nach seiner Mutter gefragt: Er hat es ihr an einem Sonntag gesagt, zwischen zwei Schichten.)
 - **Ralf:** Umschulung abgeschlossen, zeichnet Schaltpläne für einen Betrieb zwei Städte weiter, fährt nicht mehr Motorrad. (Ist die Gruppe eingeladen: Sie trifft sich jeden zweiten Donnerstag im Jugendzentrum.)
 - **Tom:** Lehre (nach Karstens Anruf: Gymnasium, Mathe auf vier).
 - **Jörg:** erstes Lehrjahr bei Strubick hinter sich. **Hakan:** spielt in der Jugend vom FC (nach Jörgs Entschuldigung: kommt in die Werkstatt).
 - **Herr Hajem:** führt den Laden weiter, die Söhne kommen ins Jugendzentrum. (Je nach Gesprächen: Frank legt ihm zwanzig Mark auf die Theke; drei Wochen bei Trabzon.)
 - **Die Eltern:** Die Mutter ist geblieben und fährt einmal im Monat zu Tante Ellen. Der Vater sitzt noch am Stammtisch, redet aber weniger. (Je nach Antwort auf die Ohrfeige: Karsten wäscht samstags den Wagen, oder sie steht noch zwischen Vater und Sohn.)
-- **Karsten:** Lehre in der neuen Fabrik ab August 1995; mit Annette hat er nicht gesprochen.
+- **Karsten:** Lehre in der neuen Fabrik ab August 1995; mit Annette hat er nicht gesprochen. (Hat er den Vater nach der Angst um den Job gefragt: Der Vater hat die Bewerbung zweimal gelesen.)

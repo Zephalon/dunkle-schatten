@@ -19,8 +19,9 @@ export const CONDITIONS: Record<string, (e: Engine) => boolean> = {
   "Jörg war bei Hakan": flag("joerg-hakan"),
   "Jörg war nicht bei Hakan": not(flag("joerg-hakan")),
   "Ralfs Gruppe ist eingeladen": flag("gruppe-eingeladen"),
+  "Ralfs Gruppe ist nicht eingeladen": not(flag("gruppe-eingeladen")),
   "Karsten weiß vom Lager-Computer": flag("lager-computer"),
-  "Herr Becker kann von Tom erzählen": (e) => e.plusFlag("tom-angerufen") && !e.plusFlag("tom-bei-becker"),
+  "Herr Becker kann von Tom erzählen": (e) => e.plusFlag("tom-angerufen") && !e.plusFlag("tom-spaet") && !e.plusFlag("tom-bei-becker"),
   // The epilogue (tools/texte/rahmen.txt): what Karsten has asked and decided.
   "Tom ist angerufen": flag("tom-angerufen"),
   "Sefa wurde nach dem Bleiben gefragt": flag("sefa-bleibt"),
@@ -30,5 +31,7 @@ export const CONDITIONS: Record<string, (e: Engine) => boolean> = {
   "Frank wurde gefragt und Herr Hajem hat erzählt": (e) => e.plusFlag("frank-hajem") && e.plusFlag("hajem-geschichte"),
   "Karsten hat die Ohrfeige verziehen": flag("ohrfeige-angenommen"),
   "Karsten hat die Ohrfeige nicht verziehen": flag("ohrfeige-offen"),
+  "Karsten hat den Vater nach der Angst gefragt": flag("vater-angst"),
+  "Tom wartet abends auf den Anruf": (e) => e.mem.get(EVENING) !== 0 && CONDITIONS["Tom wartet auf den Anruf"](e),
   "Tom wartet auf den Anruf": (e) => e.plusFlag("tom-versprochen") && !e.plusFlag("tom-angerufen") && e.mem.get(BECKER_TOPIC) >= 2,
 };

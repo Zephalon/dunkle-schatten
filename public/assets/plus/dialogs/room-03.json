@@ -249,10 +249,152 @@
   }
  },
  "scenes": {
+  "tom-anruf-abend": {
+   "days": [
+    3
+   ],
+   "when": "Tom wartet abends auf den Anruf",
+   "segments": [
+    {
+     "kind": 1,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "text": "Abends soll ich nicht anrufen. Aber\nbis morgen halt ich das nicht aus."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Hallo, Tom? Hier ist Karsten."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Dein Alter ist nicht\ndrangegangen. Glück gehabt."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Mhh..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Nee, mir gehts nicht gut. In der\nBogenstraße hat ein Haus gebrannt."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Erzähl ich dir morgen."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Mhh..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Deswegen ruf ich aber nicht\nan. Ich war beim Becker.\nDer will dir helfen."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Der ist in den Ferien\nimmer mal wieder in der\nSchule. Geh einfach hin."
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "tom-angerufen"
+    },
+    {
+     "kind": 1,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Mhh..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [],
+     "stream": [
+      {
+       "text": "Na also. Wenigstens eine\ngute Nachricht heute."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Tschüß!"
+      },
+      {
+       "page": true
+      }
+     ]
+    }
+   ]
+  },
   "tom-anruf": {
    "days": [
-    3,
-    4
+    3
    ],
    "when": "Tom wartet auf den Anruf",
    "segments": [
@@ -396,6 +538,156 @@
        "page": true
       }
      ]
+    }
+   ]
+  },
+  "tom-anruf-spaet": {
+   "days": [
+    4
+   ],
+   "when": "Tom wartet auf den Anruf",
+   "segments": [
+    {
+     "kind": 1,
+     "next": [
+      1
+     ],
+     "stream": [
+      {
+       "text": "Mal sehen, ob der Tom zu Hause ist."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      2
+     ],
+     "stream": [
+      {
+       "text": "Hallo, Tom? Hier ist Karsten."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Dein Alter ist nicht\ndrangegangen. Glück gehabt."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      3
+     ],
+     "stream": [
+      {
+       "text": "Mhh..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      4
+     ],
+     "stream": [
+      {
+       "text": "Ich war beim Becker.\nDer will dir helfen."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Der ist in den Ferien\nimmer mal wieder in der\nSchule. Geh einfach hin."
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "tom-angerufen"
+    },
+    {
+     "kind": 1,
+     "next": [
+      5
+     ],
+     "stream": [
+      {
+       "text": "Mhh..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      6
+     ],
+     "stream": [
+      {
+       "text": "Was heißt hier \"trau\nich mich nicht\"?"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Der beißt nicht. Der\nstreicht höchstens Wände."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [
+      7
+     ],
+     "stream": [
+      {
+       "text": "Mhh..."
+      },
+      {
+       "page": true
+      }
+     ]
+    },
+    {
+     "kind": 1,
+     "next": [],
+     "stream": [
+      {
+       "text": "Morgen? Na gut, morgen.\nAber dann wirklich."
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Halt die Ohren steif!"
+      },
+      {
+       "page": true
+      },
+      {
+       "text": "Tschüß!"
+      },
+      {
+       "page": true
+      }
+     ],
+     "flag": "tom-spaet"
     }
    ]
   },

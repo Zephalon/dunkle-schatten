@@ -1,0 +1,23 @@
+node_modules
+dist
+*.log
+
+# Scratch of tools and tests: Ghidra project, DOSBox configuration, composed
+# room pictures, extraction report, screenshots, reference data of the sound check.
+/tools/_debug/
+
+# The original game stays local, with everything unpacked from it.
+/original/
+/tools/parsec_exe_unpacker/
+
+# Ghidra's pseudo-C of the original programs: generated locally with `npm run decompile`.
+/decompiled/
+
+# Local deployment settings.
+/.deploy
+
+.venv
+.DS_Store
+*.tsbuildinfo
+/tools/_engine.bundle.mjs
+__pycache__/

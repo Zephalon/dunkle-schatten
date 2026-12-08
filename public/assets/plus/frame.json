@@ -7,9 +7,10 @@
      "when": "Sefa wurde nach dem Bleiben gefragt",
      "paragraphs": [
       "Sefa spielt weiter Libero beim FC.",
-      "Sein Vater wollte das Haus verkaufen. Sefa hat ihm vorgerechnet, was die Reparatur kostet, und Wasser und Heizung selbst gemacht.",
+      "Sein Vater wollte das Haus verkaufen. Sefa hat ihm vorgerechnet, was die Reparatur kostet. Wasser und Heizung hat er selbst gemacht, er ist Installateur.",
       "Die Familie ist geblieben. Im Flur riecht es noch nach Farbe.",
-      "Der Prozeß gegen die Täter läuft noch."
+      "Der Prozeß gegen die Täter läuft noch.",
+      "Einer, der an dem Abend dabeistand und gejohlt hat, hat sich selbst gemeldet und ausgesagt."
      ]
     },
     {
@@ -17,6 +18,7 @@
       "Sefa spielt weiter Libero beim FC.",
       "Das Haus in der Bogenstraße ist seit dem Frühjahr wieder bewohnt. Im Flur riecht es noch nach Farbe.",
       "Der Prozeß gegen die Täter läuft noch.",
+      "Einer, der an dem Abend dabeistand und gejohlt hat, hat sich selbst gemeldet und ausgesagt.",
       "Den Anhänger hat er nie zurückverlangt."
      ]
     }
@@ -28,17 +30,17 @@
     {
      "when": "Frank wurde nach seiner Mutter gefragt",
      "paragraphs": [
-      "Frank hat im Herbst eine Lehre angefangen.",
+      "Frank hat die Schule zu Ende gemacht, knapp. Im August fängt er eine Lehre an. Mike hat nachgeholfen.",
       "Seiner Mutter hat er es an einem Sonntag gesagt, zwischen zwei Schichten. Sie hat lange geschwiegen und ihm dann ein Brot geschmiert.",
-      "Die alten Kumpels stehen manchmal vor dem Betrieb und warten.",
-      "Bis jetzt ist er jedesmal hinten rausgegangen."
+      "Die alten Kumpels standen manchmal vor der Schule und warteten.",
+      "Er ist jedesmal hinten rausgegangen."
      ]
     },
     {
      "paragraphs": [
-      "Frank hat im Herbst eine Lehre angefangen. Mittags ißt er allein.",
-      "Die alten Kumpels stehen manchmal vor dem Betrieb und warten.",
-      "Bis jetzt ist er jedesmal hinten rausgegangen."
+      "Frank hat die Schule zu Ende gemacht, knapp. Im August fängt er eine Lehre an. Mike hat nachgeholfen.",
+      "Die alten Kumpels standen manchmal vor der Schule und warteten.",
+      "Er ist jedesmal hinten rausgegangen."
      ]
     }
    ]
@@ -169,11 +171,21 @@
    "title": "Karsten",
    "versions": [
     {
+     "when": "Karsten hat den Vater nach der Angst gefragt",
+     "paragraphs": [
+      "Karsten fängt im August seine Lehre in der neuen Fabrik an.",
+      "Die Bewerbung hat der Vater gelesen, zweimal. Er hat einen Kommafehler gefunden und sonst nichts gesagt.",
+      "Im Jugendzentrum heißt er immer noch \"Außendienst-Besorger\".",
+      "Die Broschüre liegt in der Schublade, da, wo die Lampe war.",
+      "Mit Annette hat er bis heute nicht gesprochen."
+     ]
+    },
+    {
      "paragraphs": [
       "Karsten fängt im August seine Lehre in der neuen Fabrik an.",
       "Im Jugendzentrum heißt er immer noch \"Außendienst-Besorger\".",
       "Die Broschüre liegt in der Schublade, da, wo die Lampe war.",
-      "Mit Anette hat er bis heute nicht gesprochen."
+      "Mit Annette hat er bis heute nicht gesprochen."
      ]
     }
    ]

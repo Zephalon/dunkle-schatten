@@ -84,3 +84,32 @@
 [Gespräch 7]
 0 Figur#10: DU HAST ES GESCHAFFT! Das Lösungswort für das Preisausschreiben heißt {1}. Nähere Informationen über das Preisausschreiben kannst Du gleich lesen, nachdem Du das Spiel beendet hat. Drücke eine Taste oder die Maus, wenn Du das Spiel beenden möchtest.
   # Ende
+
+## Szenen
+
+# Vor dem Jubel nach Klaus' Rede (Gespräch 6): Wen Karsten eingeladen hat, der ist da.
+# Es sprechen Stimmen aus der Menge, wie im Original; Figur#4 ist einer der Freunde bei Klaus.
+[Szene finale-sefa / Tag 5]
+Karsten: Sefa! Du bist ja echt gekommen!
+Figur#5: Hab ich doch gesagt. Der Schädel brummt noch, aber eure Band ist lauter.
+
+[Szene finale-ralf / Tag 5 / wenn Ralfs Gruppe ist nicht eingeladen]
+Figur#6: Hörst Du den rechten Kanal, Karsten? Die Röhre ist drin.
+Karsten: Affengeil, Meister!
+
+[Szene finale-gruppe / Tag 5 / wenn Ralfs Gruppe ist eingeladen]
+Figur#6: Wir sind zu neunt, Karsten. Die Rampe wackelt. Hält aber.
+Karsten: Sag das bloß nicht dem Klaus, Meister!
+
+[Szene finale-hakan / Tag 5 / wenn Jörg war nicht bei Hakan]
+Figur#8: Bist Du der Karsten? Mein Vater sagt, die Nägel hier sind von ihm.
+Karsten: Dann bist Du Hakan. Komm rein, hier darf jeder.
+
+[Szene finale-hakan-joerg / Tag 5 / wenn Jörg war bei Hakan]
+Figur#8: Özürdilerim, Jörg! Du stehst auf meinem Fuß!
+Figur#9: Sehr witzig, Hakan.
+
+[Szene finale-frank / Tag 5]
+Karsten: Da an der Tür steht der Stauf. Der traut sich nicht rein.
+Figur#4: Dann hol ihn halt.
+Karsten: Frank! Jetzt komm schon. Hier beißt keiner.

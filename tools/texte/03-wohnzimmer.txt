@@ -568,7 +568,23 @@
 ## Szenen
 
 # Am Telefon, statt "Keinen Schimmer, wen ich jetzt anrufen könnte." Man hört nur Karsten.
-[Szene tom-anruf / Tag 3-4 / wenn Tom wartet auf den Anruf]
+# Am Abend des Brands (Tag 3) ist Karsten nicht nach Scherzen.
+[Szene tom-anruf-abend / Tag 3 / wenn Tom wartet abends auf den Anruf]
+Karsten: Abends soll ich nicht anrufen. Aber bis morgen halt ich das nicht aus.
+Karsten: Hallo, Tom? Hier ist Karsten.
++ Dein Alter ist nicht drangegangen. Glück gehabt.
+Karsten: Mhh...
+Karsten: Nee, mir gehts nicht gut. In der Bogenstraße hat ein Haus gebrannt.
++ Erzähl ich dir morgen.
+Karsten: Mhh...
+Karsten: Deswegen ruf ich aber nicht an. Ich war beim Becker. Der will dir helfen.
+! tom-angerufen
++ Der ist in den Ferien immer mal wieder in der Schule. Geh einfach hin.
+Karsten: Mhh...
+Karsten: Na also. Wenigstens eine gute Nachricht heute.
++ Tschüß!
+
+[Szene tom-anruf / Tag 3 / wenn Tom wartet auf den Anruf]
 Karsten: Mal sehen, ob der Tom zu Hause ist.
 Karsten: Hallo, Tom? Hier ist Karsten.
 + Dein Alter ist nicht drangegangen. Glück gehabt.
@@ -581,6 +597,24 @@ Karsten: Was heißt hier "trau ich mich nicht"?
 + Der beißt nicht. Der streicht höchstens Wände.
 Karsten: Mhh...
 Karsten: Na also.
++ Halt die Ohren steif!
++ Tschüß!
+
+# An Tag 4 kommt Tom erst am nächsten Tag zu Herrn Becker; der erzählt dann nichts.
+[Szene tom-anruf-spaet / Tag 4 / wenn Tom wartet auf den Anruf]
+Karsten: Mal sehen, ob der Tom zu Hause ist.
+Karsten: Hallo, Tom? Hier ist Karsten.
++ Dein Alter ist nicht drangegangen. Glück gehabt.
+Karsten: Mhh...
+Karsten: Ich war beim Becker. Der will dir helfen.
+! tom-angerufen
++ Der ist in den Ferien immer mal wieder in der Schule. Geh einfach hin.
+Karsten: Mhh...
+Karsten: Was heißt hier "trau ich mich nicht"?
++ Der beißt nicht. Der streicht höchstens Wände.
+Karsten: Mhh...
+Karsten: Morgen? Na gut, morgen. Aber dann wirklich.
+! tom-spaet
 + Halt die Ohren steif!
 + Tschüß!
 

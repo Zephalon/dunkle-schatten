@@ -21,7 +21,9 @@
   "room-20": "20-schuppen.txt",
   "room-22": "22-wald.txt",
   "room-23": "23-jz-1.txt",
+  "room-24": "24-jz-2.txt",
   "room-25": "25-jz-3.txt",
+  "room-26": "26-f1.txt",
   "global": "global.txt"
  },
  "when": [
@@ -32,12 +34,15 @@
   "Herr Hajem hat von sich erzählt",
   "Jörg war bei Hakan",
   "Jörg war nicht bei Hakan",
+  "Karsten hat den Vater nach der Angst gefragt",
   "Karsten hat die Ohrfeige nicht verziehen",
   "Karsten hat die Ohrfeige verziehen",
   "Karsten weiß vom Lager-Computer",
   "Ralfs Gruppe ist eingeladen",
+  "Ralfs Gruppe ist nicht eingeladen",
   "Sefa wurde nach dem Bleiben gefragt",
   "Tom ist angerufen",
+  "Tom wartet abends auf den Anruf",
   "Tom wartet auf den Anruf",
   "es ist Abend"
  ],
@@ -57,16 +62,27 @@
   "sefa-bleibt",
   "tom-angerufen",
   "tom-bei-becker",
+  "tom-spaet",
   "tom-versprochen",
   "vater-angst"
  ],
  "scenes": {
   "room-03": [
+   "tom-anruf-abend",
    "tom-anruf",
+   "tom-anruf-spaet",
    "ohrfeige"
   ],
   "room-10": [
    "becker-tom"
+  ],
+  "room-26": [
+   "finale-sefa",
+   "finale-ralf",
+   "finale-gruppe",
+   "finale-hakan",
+   "finale-hakan-joerg",
+   "finale-frank"
   ]
  },
  "tasks": [
