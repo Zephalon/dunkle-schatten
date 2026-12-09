@@ -318,7 +318,7 @@ export function fit(text, at, { font, report }, { option = false } = {}) {
   if (!clean) return report.error(at, "leerer Text");
   const missing = [...new Set(clean)].filter((ch) => !font.glyphs[ch]);
   if (missing.length) return report.error(at, `Zeichen fehlen in der Schrift des Spiels: ${missing.join(" ")}`);
-  const pixels = (line) => [...line].reduce((sum, ch) => sum + font.glyphs[ch].w + font.spacing, 0);
+  const pixels = (line) => [...line].reduce((sum, ch) => sum + font.glyphs[ch].w + font.spacing, line ? -font.spacing : 0);
   if (option) {
     if (clean.length > LIMITS.lineMax || pixels(clean) > LIMITS.optionPixels) return report.error(at, `Eine Antwort zur Auswahl hat eine Zeile mit höchstens ${LIMITS.lineMax} Zeichen (hier ${clean.length})`);
     return clean;

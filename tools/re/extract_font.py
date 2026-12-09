@@ -7,7 +7,9 @@ A glyph is a mode-1 image that stores two values: 1 for the ink and 0 for a
 rim around it; pixels it does not store are holes. The game adds the text
 colour c to the stored pixels before drawing (f_1601_13e7): the rim becomes c,
 which is black for every text colour of the palette, the ink c + 1. It
-advances by the glyph width plus a letter spacing that defaults to 0.
+advances by the glyph width plus a letter spacing. Both programs set it to -1
+when they load the font (f_0590_000a of XP01, f_0072_0000 of XP00: `mov byte
+es:[bx+5], 0xff`) and never change it: the rims of two neighbours share a column.
 
 Writes images/font.png (white ink on transparent), images/font-rim.png (the
 rim, black on transparent) and images/font.json (glyph rectangles keyed by
@@ -33,6 +35,8 @@ COLUMNS = 16
 # Recoloured by one, a glyph decodes to 0 hole, RIM and INK.
 RIM, INK = 1, 2
 PALETTE = bytes([0, 0, 0, 0, 0, 0, 255, 255, 255]) + bytes(253 * 3)
+# The letter spacing the programs set at start, a signed byte.
+SPACING = -1
 
 
 def main() -> None:
@@ -61,7 +65,7 @@ def main() -> None:
         rects[bytes([code]).decode("cp437")] = {"x": ox, "y": oy, "w": g["w"], "h": g["h"]}
     for file, value in (("font.png", INK), ("font-rim.png", RIM)):
         png(OUT / file, pix, sheet_w, sheet_h, PALETTE, bytes(p != value for p in pix), rgba=True)
-    meta = {"file": "font.png", "rim": "font-rim.png", "w": sheet_w, "h": sheet_h, "lineHeight": line_height, "spacing": 0, "glyphs": rects}
+    meta = {"file": "font.png", "rim": "font-rim.png", "w": sheet_w, "h": sheet_h, "lineHeight": line_height, "spacing": SPACING, "glyphs": rects}
     (OUT / "font.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     heights = sorted({g["h"] for g in glyphs.values()})
     print(f"font: {len(glyphs)} of {count} glyphs, line height {line_height}, glyph heights {heights}")

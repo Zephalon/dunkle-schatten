@@ -269,7 +269,9 @@ u16 Anzahl (194), u16 ?, u16 Zeilenhöhe (12)`, dann je Zeichen 8 Byte `u8 vorha
 u8 gemerkte Farbe, u16 Breite, u16 Höhe, u16 Offset` (relativ zur Tabelle). 122 Zeichen sind
 belegt, mit Umlauten und ß. Ein Zeichen ist ein Mode-1-Bild mit den Werten 0 (Rand) und
 1 (Tinte). `f_1601_13e7` färbt es vor dem Zeichnen um und rückt um Breite plus Abstand
-(Standard 0) weiter.
+weiter. Der Abstand ist ein Byte mit Vorzeichen neben der Textfarbe; `XP01` und `XP00` setzen
+es beim Laden der Schrift auf −1 und ändern es nie. Die Ränder zweier Nachbarn teilen sich
+damit eine Spalte, und `f_1601_1465` zieht je Zeichenpaar ein Pixel von der Breite ab.
 
 **Sprecher:** Das Low-Nibble im Segmentkopf (`kind`) ist der Sprecher: 1 Karsten, 2…10 die
 Figuren aus der `objects`-Liste des Raums (Slot n = `objects[n − 1]`), 0 eine Antwort zur

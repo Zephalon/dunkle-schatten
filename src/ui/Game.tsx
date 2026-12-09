@@ -173,13 +173,14 @@ function TextBox({ font, text: original, colour, anchor, place, kind }: TextBoxP
 function Sentence({ engine, font }: { engine: Engine; font: Font }) {
   const runs = engine.sentenceRuns;
   const { y, colours } = engine.data.tables.sentence;
-  let x = (SCREEN.w - runs.reduce((width, run) => width + lineWidth(font, run.text), 0)) >> 1;
+  // f_0c3f_0b3e measures the line as one text; f_0c3f_0312 then advances by width and letter spacing after every character, across the stretches too.
+  let x = (SCREEN.w - lineWidth(font, runs.map((run) => run.text).join(""))) >> 1;
   return (
     <div className="ds-sentence" style={{ display: "contents" }} role="img" aria-label={engine.sentenceLine}>
       {runs.map((run, i) => {
         const size = measure(font, run.text);
         const at = x;
-        x += lineWidth(font, run.text);
+        if (run.text) x += lineWidth(font, run.text) + font.spacing;
         return <BitmapText key={i} font={font} text={run.text} colour={rgb(colours[run.colour])} className="ds-layer ds-text" style={box(at - MARGIN, y - MARGIN, size.w, size.h)} />;
       })}
     </div>

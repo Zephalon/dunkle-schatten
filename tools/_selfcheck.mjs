@@ -1140,6 +1140,11 @@ for (let i = 0; i < 6; i++) {
   watch(opening, 4);
 }
 assert(pagesSeen.join() === "0,1,2,3,4,5" && data.tables.intro.pages[5][0] === "Aber laß Dich nicht unterkriegen!", "six pages of text, each until a click");
+// The widest line of the intro only fits with the letter spacing the programs set (tools/docs/re/PROGRAMM.md, "Schrift und Sprechtext").
+const font = JSON.parse(await readFile(new URL("../images/font.json", "file://" + LOGIC), "utf8"));
+const widthOf = (line) => [...line].reduce((sum, ch) => sum + (font.glyphs[ch]?.w ?? 0) + font.spacing, -font.spacing);
+const widest = Math.max(...data.tables.intro.pages.flat().map(widthOf));
+assert(font.spacing === -1 && widest === 273, `every line of the intro fits on the screen (the widest has ${widest} of 320 pixels)`);
 watch(opening, fadeTicks(4) + 4);
 assert(opening.screen === null && opening.dark && opening.menu && opening.transition?.kind === "dissolve" && seenPictures.join() === "4,8,10,game", `then XP01 starts: its options menu comes up on the black picture (${seenPictures.join()})`);
 /** Closes the options menu XP01 opens before the first room. */

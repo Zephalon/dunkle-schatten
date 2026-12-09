@@ -4,7 +4,7 @@
  "w": 112,
  "h": 96,
  "lineHeight": 12,
- "spacing": 0,
+ "spacing": -1,
  "glyphs": {
   " ": {
    "x": 0,
