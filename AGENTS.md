@@ -58,6 +58,10 @@ Diese Datei hält nur Regeln und Fundorte, keinen Arbeitsstand.
 - **Hülle** `src/ui/`: Bild, Panel, Schrift, Zeiger, Dialog-Auswahl und Optionsmenü sind original;
   Einstieg (`Notice.tsx`), Rahmen (`Frame.tsx`, Bausteine in `FrameParts.tsx`), Tafeln und
   Einstellungen gehören zum Remake.
+- **Offline:** `src/sw.js` (Service Worker, nur im Build), `tools/offline.mjs` schreibt Dateiliste,
+  Version und den obersten Abschnitt von `CHANGELOG.md` davor, `src/ui/update.ts` registriert ihn und
+  meldet neue Versionen, `src/ui/NewVersion.tsx` zeigt sie im Rahmen. Wer offline testet,
+  braucht `npm run build`; der Dev-Server hat keinen Worker.
 - **Spiel+** `src/engine/plus/`: `load.ts`, `variants.ts`, `conditions.ts`, `patch.ts`, `scenes.ts`, `tasks.ts`.
 - Wo was im Detail steht: [`remake/PORT.md`](tools/docs/remake/PORT.md) (Port),
   [`remake/KONZEPT.md`](tools/docs/remake/KONZEPT.md) (Ebenen darüber),
@@ -107,6 +111,9 @@ Diese Datei hält nur Regeln und Fundorte, keinen Arbeitsstand.
   `src/engine/plus/tasks.ts`, eine neue Szene ihren in `src/engine/plus/scenes.ts`.
 
 ### Dokumentation
+
+- `CHANGELOG.md` richtet sich an Spieler und erscheint im Spiel: kurze Sätze ohne Dateinamen.
+  Ein neuer Abschnitt ist ein Spieltext im Sinn der Regeln oben und wird dem Nutzer vorgelegt.
 
 - Die Dokumente beschreiben den Stand, nicht den Weg dorthin: kein Datum der Arbeit, keine
   Arbeitspakete, keine Notizen an Agenten (die gehören hierher). Der Weg steht in der Git-Historie.

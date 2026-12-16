@@ -1,7 +1,7 @@
 {
   "name": "Dunkle Schatten – Browser-Remake",
   "short_name": "Dunkle Schatten",
-  "description": "Nachbau des DOS-Adventures Dunkle Schatten (Parsec, 1994) für den Browser.",
+  "description": "Nachbau des DOS-Adventures Dunkle Schatten (The Art Department WA für das Bundesministerium des Innern, 1994) für den Browser.",
   "lang": "de",
   "start_url": "/",
   "display": "standalone",

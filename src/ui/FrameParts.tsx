@@ -146,6 +146,9 @@ export function Facts({ font, facts }: { font: Font; facts: readonly Fact[] }) {
   );
 }
 
+/** Asks before the page is loaded again; false if the player says no. */
+export const confirmReload = (question: string) => window.confirm(`${question} Was nicht gespeichert ist, geht verloren.`);
+
 const two = (n: number) => String(n).padStart(2, "0");
 /** Game ticks as h:mm:ss. */
 export function clock(ticks: number): string {

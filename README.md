@@ -1,6 +1,6 @@
 # Dunkle Schatten – Browser-Remake
 
-Ein Nachbau des DOS-Adventures *Dunkle Schatten* (Parsec, 1994) für den Browser.
+Ein Nachbau des DOS-Adventures *Dunkle Schatten* (The Art Department WA für das Bundesministerium des Innern, 1994) für den Browser.
 Grafik, Texte, Räume, Ton und Spiellogik kommen aus den Originaldateien: Die Daten
 werden aus den Spieldateien extrahiert, die Logik ist aus dem dekompilierten
 Originalprogramm portiert, Funktion für Funktion. Über diesem 1:1-Port liegen
@@ -61,6 +61,10 @@ Der Browser öffnet sich unter <http://localhost:5173>. Als fertiger Build:
 npm run build
 npm run preview
 ```
+
+Der Build läuft nach dem ersten Besuch auch offline und meldet neue Versionen im Rahmen, mit dem
+Abschnitt der Version aus [`CHANGELOG.md`](CHANGELOG.md); ausgeliefert wird `dist/` an der Wurzel einer Domain (siehe
+[KONZEPT.md, „Offline und neue Versionen“](tools/docs/remake/KONZEPT.md#offline-und-neue-versionen)).
 
 ## Bedienung
 

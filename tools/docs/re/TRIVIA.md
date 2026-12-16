@@ -149,6 +149,8 @@ und **„Maus horizontal langsam“**.
   der FAIRSTÄNDNIS-Kampagne“. Konzeption und Beratung: Platzer Kommunikation (München), Umsetzung:
   The Art Department WA (Bochum). So steht es im Abspann, der in `XP00` und `XP01` je einmal
   vollständig liegt.
+- **„A PARSEC Production“** steht am Ende jeder gepackten EXE. Es ist die Kennung des EXE-Packers
+  (`tools/unpack_parsec.py`), kein Studio: Abspann und extrahierte Texte nennen Parsec nicht.
 - **Eigene Soundbibliothek:** Musik und Geräusche laufen über das „PSM 2.00 Soundsystem,
   Copyright (C) 1988–1994, Norbert Schmidt & Jochen Heß“, also vom Programmierer und vom
   Komponisten des Spiels selbst. Das Einstellprogramm `PSMCFG4.EXE` ist ein allgemeines Werkzeug

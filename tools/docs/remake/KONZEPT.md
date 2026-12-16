@@ -91,6 +91,7 @@ ist er zu Beginn an und lässt sich ausschalten, in „Wie 1994“ ist er gesper
 | [Satzzeile und Verlauf für Screenreader](#screenreader) | Basis | `src/ui/Game.tsx`, `src/ui/History.tsx` | an | an | an |
 | [Tippen als Klick, Mausrad im Inventar](#touch-und-mausrad) | Basis | `src/ui/Game.tsx` | an | an | an |
 | [Effekte reduzieren](#effekte-reduzieren) | Basis, Schalter | `src/ui/Transition.tsx`, `src/index.css` | folgt dem System | folgt dem System | folgt dem System |
+| [Offline spielen, Hinweis auf neue Version](#offline-und-neue-versionen) | Basis | `src/sw.js`, `tools/offline.mjs`, `src/ui/update.ts`, `src/ui/NewVersion.tsx`, `CHANGELOG.md` | an | an | an |
 | Bild (Quadratische Pixel, Bildzeilen), Ton, Tempo, Vollbild | Rahmen | `src/ui/Frame.tsx` | Schalter | Schalter | Schalter |
 | [Hotspots bei gehaltener Leertaste](#hotspots-sehen-und-finden) | Komfort | `src/ui/Spots.tsx`, `Engine.activeSpots` | mit Komfort | mit Komfort | aus |
 | [Zeichen der Hotspots nach einem Klick ins Leere](#hotspots-sehen-und-finden) | Komfort | `src/ui/Game.tsx` (`flashSpots`), `SPOTS_FLASH_MS` in `src/ui/keys.ts` | mit Komfort | mit Komfort | aus |
@@ -207,6 +208,33 @@ folgt er der Einstellung des Systems (`prefers-reduced-motion`). Ist er an:
 - Die Jalousie (zwischen Räumen des Walds und des Finales) und das Auflösen zum Optionsmenü
   entfallen ganz.
 - Die Marker der Hotspots pulsieren nicht.
+
+### Offline und neue Versionen
+
+Der fertige Build bringt einen Service Worker mit ([`src/sw.js`](../../../src/sw.js)). Beim ersten
+Besuch legt er alle Dateien des Builds (gut 6 MB) im Cache des Browsers ab; danach läuft das Spiel
+ohne Netz, auch als installierte Web-App. Jede Adresse liefert die eine Seite, die Parameter der
+Adresszeile wirken also auch offline. Im Dev-Server ist er aus.
+
+- **Version:** Das Vite-Plugin [`tools/offline.mjs`](../../../tools/offline.mjs) schreibt nach dem
+  Build die Liste aller Dateien und einen Hash über ihre Inhalte vor den Worker. Jede Änderung am
+  Build ergibt eine neue Version; eine Versionsnummer muss niemand pflegen.
+- **Neue Version:** Der Browser prüft `sw.js` beim Laden der Seite, ein laufendes Spiel fragt
+  zusätzlich jede Stunde und beim Zurückkehren auf die Seite (`UPDATE_CHECK_MS` in
+  [`src/ui/keys.ts`](../../../src/ui/keys.ts)). Die neue Version lädt sich im Hintergrund und wartet
+  neben der laufenden. Der Rahmen zeigt dann oben die Tafel „Neue Version“ mit „Jetzt laden“; nach
+  der Rückfrage lädt die Seite neu und der alte Cache wird gelöscht
+  ([`src/ui/update.ts`](../../../src/ui/update.ts), [`src/ui/NewVersion.tsx`](../../../src/ui/NewVersion.tsx)).
+  Ohne Klick bleibt die alte Version, bis alle Tabs des Spiels geschlossen sind.
+- **Was ist neu:** [`CHANGELOG.md`](../../../CHANGELOG.md) hält je Version eine Überschrift
+  `## <Version>` mit Punkten `- …`, die neueste oben. Das Plugin gibt dem Worker den obersten
+  Abschnitt mit, aber nur, wenn seine Überschrift der Version in `package.json` gleicht; die Seite
+  fragt den wartenden Worker danach, also auch offline. Dann steht in der Tafel „Was ist neu ...“
+  mit dem Fenster „Neu in Version …“. Passt der Changelog nicht, warnt der Build, und die Tafel
+  erscheint ohne den Knopf, statt alte Punkte als neu zu zeigen.
+- **Veröffentlichen:** Version in `package.json` heben, Abschnitt in `CHANGELOG.md` schreiben,
+  `npm run build`, `dist/` ausliefern.
+- Spielstände und Schalter liegen im `localStorage` und bleiben bei einer neuen Version erhalten.
 
 ## Komfort
 
@@ -455,6 +483,7 @@ Leisten links und rechts (`src/index.css`).
 | Tafel oder Fenster | Inhalt |
 | --- | --- |
 | Titel | „Dunkle Schatten“, daneben die Fassung des laufenden Spiels |
+| Neue Version | nur wenn eine neue Version bereitliegt: „Was ist neu ...“ (aus `CHANGELOG.md`) und „Jetzt laden“ ([Offline und neue Versionen](#offline-und-neue-versionen)) |
 | Stand | Ort, Tag, Spielzeit, nach dem Spiel „Ende“ |
 | Notizbuch, Ein Jahr später | nur mit Spiel+ ([SPIELPLUS.md](SPIELPLUS.md)) |
 | Inventar | die Gegenstände als Liste mit Bild |

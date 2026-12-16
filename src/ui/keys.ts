@@ -26,6 +26,9 @@ export const SPOTS_FLASH_MS = 1800;
 /** What the recap after loading stays on screen, at most. */
 export const RECAP_MS = 8000;
 
+/** How often a running game looks for a new version of the remake (src/ui/update.ts). */
+export const UPDATE_CHECK_MS = 60 * 60 * 1000;
+
 /** Two clicks on a thing of the picture within this time are a double click. */
 export const DOUBLE_CLICK_MS = 400;
 

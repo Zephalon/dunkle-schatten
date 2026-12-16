@@ -19,6 +19,7 @@ import {
   Panel,
   Steps,
   clock,
+  confirmReload,
 } from "./FrameParts";
 import { Boards } from "./Boards";
 import { explained, written, type ContextData } from "./context";
@@ -36,6 +37,7 @@ import {
   type Settings,
 } from "./settings";
 import { cut, itemIcon, type UiAtlas } from "./sheet";
+import { NewVersion } from "./NewVersion";
 
 type Flag = {
   [K in keyof Settings]-?: Settings[K] extends boolean ? K : never;
@@ -193,12 +195,7 @@ export function Frame({
     );
   };
   const restart = () => {
-    if (
-      !window.confirm(
-        "Das Spiel von vorn beginnen? Was nicht gespeichert ist, geht verloren.",
-      )
-    )
-      return;
+    if (!confirmReload("Das Spiel von vorn beginnen?")) return;
     pickVersionAgain();
     window.location.reload();
   };
@@ -214,6 +211,7 @@ export function Frame({
       </header>
 
       <div className="ds-group ds-group--info">
+        <NewVersion font={font} />
         <Panel font={font} title="Stand">
           <Facts font={font} facts={facts} />
         </Panel>
