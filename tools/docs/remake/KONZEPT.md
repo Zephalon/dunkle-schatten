@@ -212,13 +212,22 @@ folgt er der Einstellung des Systems (`prefers-reduced-motion`). Ist er an:
 ### Offline und neue Versionen
 
 Der fertige Build bringt einen Service Worker mit ([`src/sw.js`](../../../src/sw.js)). Beim ersten
-Besuch legt er alle Dateien des Builds (gut 6 MB) im Cache des Browsers ab; danach läuft das Spiel
+Besuch legt er alle Dateien des Builds im Cache des Browsers ab; danach läuft das Spiel
 ohne Netz, auch als installierte Web-App. Jede Adresse liefert die eine Seite, die Parameter der
 Adresszeile wirken also auch offline. Im Dev-Server ist er aus.
 
-- **Version:** Das Vite-Plugin [`tools/offline.mjs`](../../../tools/offline.mjs) schreibt nach dem
-  Build die Liste aller Dateien und einen Hash über ihre Inhalte vor den Worker. Jede Änderung am
-  Build ergibt eine neue Version; eine Versionsnummer muss niemand pflegen.
+- **Paket:** Das Vite-Plugin [`tools/offline.mjs`](../../../tools/offline.mjs) packt nach dem Build
+  alle Dateien in eine Datei `offline.pack` (knapp 4 MB), die der Worker mit einem einzigen Abruf
+  holt und in den Cache entpackt. Einzeln abgerufen wären es über tausend Anfragen auf einmal, und
+  der Server sperrt einen Besucher, der das tut, für einige Minuten aus.
+- **Version:** Ein Hash über die Inhalte aller Dateien, den Worker und die Neuigkeiten; das Plugin
+  schreibt ihn vor den Worker und in das Paket. Jede Änderung am Build ergibt eine neue Version;
+  für den Hinweis muss niemand eine Nummer pflegen. Passt das Paket nicht zum Worker (ein Release
+  mitten im Laden), scheitert die Installation, und der nächste Besuch versucht es neu.
+- **Cache des Browsers:** [`public/.htaccess`](../../../public/.htaccess) lässt den Browser vor
+  jeder Datei nachfragen (`Cache-Control: no-cache`); nur die Bundles mit Hash im Namen bleiben für
+  immer. Ohne diese Angabe schätzt der Browser die Haltbarkeit und zeigt nach einem Release
+  stundenlang die alte Fassung.
 - **Neue Version:** Der Browser prüft `sw.js` beim Laden der Seite, ein laufendes Spiel fragt
   zusätzlich jede Stunde und beim Zurückkehren auf die Seite (`UPDATE_CHECK_MS` in
   [`src/ui/keys.ts`](../../../src/ui/keys.ts)). Die neue Version lädt sich im Hintergrund und wartet

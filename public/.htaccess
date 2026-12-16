@@ -1,0 +1,10 @@
+# The browser asks before it uses a file it has kept: without this it guesses
+# how long a file stays fresh and shows an old version for hours after a
+# release. Only the bundles carry a hash of their content in their name and
+# may be kept for good.
+<IfModule mod_headers.c>
+  Header set Cache-Control "no-cache"
+  <FilesMatch "-[A-Za-z0-9_-]{8}\.(js|css)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>

@@ -58,8 +58,8 @@ Diese Datei hält nur Regeln und Fundorte, keinen Arbeitsstand.
 - **Hülle** `src/ui/`: Bild, Panel, Schrift, Zeiger, Dialog-Auswahl und Optionsmenü sind original;
   Einstieg (`Notice.tsx`), Rahmen (`Frame.tsx`, Bausteine in `FrameParts.tsx`), Tafeln und
   Einstellungen gehören zum Remake.
-- **Offline:** `src/sw.js` (Service Worker, nur im Build), `tools/offline.mjs` schreibt Dateiliste,
-  Version und den obersten Abschnitt von `CHANGELOG.md` davor, `src/ui/update.ts` registriert ihn und
+- **Offline:** `src/sw.js` (Service Worker, nur im Build), `tools/offline.mjs` packt den Build in
+  `offline.pack` und schreibt Version und den obersten Abschnitt von `CHANGELOG.md` vor den Worker, `src/ui/update.ts` registriert ihn und
   meldet neue Versionen, `src/ui/NewVersion.tsx` zeigt sie im Rahmen. Wer offline testet,
   braucht `npm run build`; der Dev-Server hat keinen Worker.
 - **Spiel+** `src/engine/plus/`: `load.ts`, `variants.ts`, `conditions.ts`, `patch.ts`, `scenes.ts`, `tasks.ts`.
