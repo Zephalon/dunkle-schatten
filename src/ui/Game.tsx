@@ -28,10 +28,10 @@ import { useGamepad } from "./gamepad";
 import { DOUBLE_CLICK_MS, DRAG_START, FAST_FACTOR, KEYS, LONG_PRESS_MS, RECAP_MS, SPOTS_FLASH_MS } from "./keys";
 import { thumbnail } from "./picture";
 import { karstenCel, scenePieces, type Piece } from "./pieces";
-import { SLOTS, loadConfig, loadSavedGame, loadSlots, storeConfig, storeSavedGame, storeSlots, type Slot, type SlotId } from "./savegame";
+import { SLOTS, loadConfig, loadResume, loadSavedGame, loadSlots, storeConfig, storeResume, storeSavedGame, storeSlots, type Slot, type SlotId } from "./savegame";
 import { Menu, clickMenu, nextMenuPoint } from "./Menu";
 import { Notice, noticeSeen } from "./Notice";
-import { EpilogueScreen } from "./Notebook";
+import { COVERED, EpilogueScreen, type Uncovered } from "./Notebook";
 import { Pointer } from "./Pointer";
 import { Recap, type Recalled } from "./Recap";
 import { effective, applySettings, loadSettings, presetSettings, saveSettings, type Settings } from "./settings";
@@ -59,7 +59,8 @@ const KARSTEN_SLOT = 0;
 const KARSTEN = "Karsten";
 const QUERY = new URLSearchParams(window.location.search);
 /** The intro plays at a plain start; any parameter in the address goes straight into the game unless `intro` is among them. */
-const WITH_INTRO = QUERY.has("intro") || [...QUERY.keys()].length === 0;
+const PLAIN_START = [...QUERY.keys()].length === 0;
+const WITH_INTRO = QUERY.has("intro") || PLAIN_START;
 /** One screen frame at 60 Hz; the clock is fed in these slices so that a faster clock plays the same game. */
 const TICK_SLICE = 2;
 /** `?debug` hands the engine to the page's scripts as `window.__ds` and keeps what was said and how long the game ran. */
@@ -71,6 +72,8 @@ type Target = { id?: number; verb?: number; scroll?: "up" | "down"; at?: Point }
 /** How the game screen was pressed: which mouse button, by a finger or not, and when. */
 type Press = { button?: number; touch?: boolean; time?: number };
 const NOTHING: Target = {};
+/** The sign of loading the page brings along (index.html); it goes once the game's data is there. */
+const LOADER_ID = "ds-loader";
 /** `plus`: the texts of Spiel+, null where they were not built. */
 type Assets = { data: GameData; ui: UiAtlas; font: Font; fixes: Fixes; context: ContextData; plus: PlusData | null };
 
@@ -101,22 +104,25 @@ const fetchJson = (file: string) =>
 export function Game() {
   const [assets, setAssets] = useState<Assets | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [noticed, setNoticed] = useState(() => [...QUERY.keys()].length > 0 || noticeSeen());
+  const [noticed, setNoticed] = useState(() => !PLAIN_START || noticeSeen());
 
   useEffect(() => {
     // Spiel+ is worked into copies of the game's own texts, so it needs them; without its files the game is the port.
     const game = loadGameData(fetchJson);
     const texts = game.then((data) => loadPlus(fetchJson, data).catch(() => null));
-    Promise.all([game, fetchJson("../images/ui.json"), fetchJson("../images/font.json"), fetchJson(FIXES_FILE), fetchJson(CONTEXT_FILE), texts]).then(
-      ([data, ui, font, fixes, context, plus]) => setAssets({ data, ui, font, fixes, context, plus }),
-      (e: Error) => setError(e.message),
-    );
+    Promise.all([game, fetchJson("../images/ui.json"), fetchJson("../images/font.json"), fetchJson(FIXES_FILE), fetchJson(CONTEXT_FILE), texts])
+      .then(
+        ([data, ui, font, fixes, context, plus]) => setAssets({ data, ui, font, fixes, context, plus }),
+        (e: Error) => setError(e.message),
+      )
+      .finally(() => document.getElementById(LOADER_ID)?.remove());
   }, []);
 
   if (error) {
     return <p className="ds-note">Extrahierte Daten fehlen ({error}). Erst `npm run extract` ausführen.</p>;
   }
-  if (!assets) return <p className="ds-note">Lade …</p>;
+  // Until then the page shows its own sign of loading (index.html).
+  if (!assets) return null;
   // The way in (the game, the remake, content note, version) comes before the first plain start; an address with parameters goes straight to the game, as it skips the intro.
   return noticed ? <Play {...assets} /> : <Notice font={assets.font} onDone={(preset) => (saveSettings(presetSettings(preset, loadSettings())), setNoticed(true))} />;
 }
@@ -255,7 +261,8 @@ function toggleHistory(): void {
 
 function Play({ data, ui, font, fixes, context, plus }: Assets) {
   // The engine enters the start room at once, so every render sees a room.
-  const engine = useMemo(() => {
+  // Comfort: a plain start goes on where the last visit stopped, without intro and start menu; only such a start is kept for the next.
+  const [engine, resumed] = useMemo(() => {
     const e = new Engine(data, ROOM_MODULES, GLOBAL_HANDLERS);
     e.savedGame = loadSavedGame();
     const config = loadConfig();
@@ -263,8 +270,10 @@ function Play({ data, ui, font, fixes, context, plus }: Assets) {
     applySettings(e, loadSettings(), plus);
     for (const item of startItems(data)) e.addItem(item);
     for (const [addr, value] of startState()) e.mem.set(addr, value);
+    const last = PLAIN_START && effective(loadSettings()).comfort ? loadResume() : null;
+    if (last && e.resume(last.game)) return [e, last] as const;
     e.start(startRoom(data), WITH_INTRO);
-    return e;
+    return [e, null] as const;
   }, [data, plus]);
   const [, refresh] = useReducer((n: number) => n + 1, 0);
   const [log, setLog] = useState<string[]>([]);
@@ -278,6 +287,9 @@ function Play({ data, ui, font, fixes, context, plus }: Assets) {
   /** Hotspots the player has looked at, as `room:id`; their markers are dimmed. */
   const [looked, setLooked] = useState<ReadonlySet<string>>(() => new Set());
   const latestLooked = useRef(looked);
+  /** The hints of the notebook uncovered in this game. */
+  const [hints, setHints] = useState(COVERED);
+  const latestHints = useRef(hints);
   /** What a saved game recalls after loading, until the player goes on. */
   const [recap, setRecap] = useState<Recalled[] | null>(null);
   const latestSaid = useRef<Said[]>([]);
@@ -292,31 +304,51 @@ function Play({ data, ui, font, fixes, context, plus }: Assets) {
   const dayBegun = useRef({ day: engine.mem.get(DAY), owed: false, roomOwed: false });
   /** True where the game can be saved and can take a saved game. */
   const ready = () => engine.canLoad && !engine.busy;
-  /** The game as it stands goes into a slot. */
-  const saveTo = (id: SlotId) => {
+  /** The game as it stands, as a slot keeps it; `shot`: with its small picture. */
+  const snapshot = (shot: boolean): Slot => {
     const firstMorning = engine.mem.get(DAY) === FIRST_DAY && engine.mem.get(ADDR.STORY) === 0 && engine.room.index === START_ROOM;
-    const slot: Slot = {
+    return {
       game: firstMorning ? newGame(data, engine.config) : engine.capture(),
       day: engine.mem.get(DAY),
       room: engine.room.name,
       ticks: firstMorning ? 0 : played.current,
-      shot: thumbnail(drawn.current),
+      shot: shot ? thumbnail(drawn.current) : null,
       looked: firstMorning ? [] : [...latestLooked.current],
       last: firstMorning ? [] : latestSaid.current.slice(-RECAP_LINES).map(({ speaker, text }) => ({ speaker, text })),
+      hints: latestHints.current,
     };
-    latestSlots.current = { ...latestSlots.current, [id]: slot };
+  };
+  /** The game as it stands goes into a slot. */
+  const saveTo = (id: SlotId) => {
+    latestSlots.current = { ...latestSlots.current, [id]: snapshot(true) };
     storeSlots(latestSlots.current);
     setSlots(latestSlots.current);
+  };
+  /** What a slot holds beside its game takes effect: time played, things looked at, the recap. */
+  const adopt = (slot: Slot) => {
+    played.current = slot.ticks;
+    latestLooked.current = new Set(slot.looked);
+    setLooked(latestLooked.current);
+    showHints(slot.hints ?? COVERED);
+    setRecap(slot.last?.length && effective(latest.current).comfort ? slot.last : null);
+  };
+  const showHints = (next: Uncovered) => {
+    latestHints.current = next;
+    setHints(next);
   };
   /** The game of a slot comes back. False if there is none or the game cannot take one now. */
   const loadFrom = (id: SlotId): boolean => {
     const slot = latestSlots.current[id];
     if (!slot || !ready() || !engine.loadGame(slot.game)) return false;
-    played.current = slot.ticks;
-    latestLooked.current = new Set(slot.looked);
-    setLooked(latestLooked.current);
-    setRecap(slot.last?.length && effective(latest.current).comfort ? slot.last : null);
+    adopt(slot);
     return true;
+  };
+  /** Comfort: the game as it stands is what the next visit goes on with; `owed` once something has happened since it was kept. */
+  const resume = useRef({ owed: false });
+  const keepResume = () => {
+    if (!PLAIN_START || !ready() || !effective(latest.current).comfort) return;
+    storeResume(snapshot(false));
+    resume.current.owed = false;
   };
   const [settings, setSettings] = useState(loadSettings);
   const sound = useMemo(() => new SoundPlayer(loadSettings().sound, loadSettings().volume), [engine]);
@@ -367,9 +399,10 @@ function Play({ data, ui, font, fixes, context, plus }: Assets) {
     for (const o of out) {
       if (o.kind === "saved") storeSavedGame(o.game);
       else if (o.kind === "config") storeConfig(o.config);
-      // Leaving the game is starting it anew; the saved game stays.
+      // Leaving the game is starting it anew; the saved game stays, the game to go on with does not.
       // Behind the credits of a game played through, Spiel+ tells what became of everybody; the original ends here.
       else if (o.kind === "quit") {
+        storeResume(null);
         if (engine.ended && engine.epilogue().length) setEpilogue(true);
         else window.location.reload();
       }
@@ -404,6 +437,9 @@ function Play({ data, ui, font, fixes, context, plus }: Assets) {
       if (begun.roomOwed && effective(latest.current).comfort) saveTo("room");
       Object.assign(begun, { owed: false, roomOwed: false });
     }
+    // Whatever the player does keeps the game busy for a while; once it waits again, that is where the next visit goes on.
+    if (!ready()) resume.current.owed = true;
+    else if (resume.current.owed) keepResume();
     if (pages.length || !sameDay) {
       latestSaid.current = [...(sameDay ? latestSaid.current : []), ...pages].slice(-HISTORY_LINES);
       setSaid(latestSaid.current);
@@ -420,7 +456,16 @@ function Play({ data, ui, font, fixes, context, plus }: Assets) {
   };
 
   // Show what entering the start room produced.
-  useEffect(collect, [engine]);
+  useEffect(() => {
+    if (resumed) adopt(resumed);
+    collect();
+  }, [engine]);
+  // A page that is put away keeps the game once more, for the time played.
+  useEffect(() => {
+    const keep = () => document.hidden && keepResume();
+    document.addEventListener("visibilitychange", keep);
+    return () => document.removeEventListener("visibilitychange", keep);
+  }, [engine]);
 
   // Game clock: real time is turned into whole game ticks.
   const live = useRef(collect);
@@ -788,6 +833,8 @@ function Play({ data, ui, font, fixes, context, plus }: Assets) {
         ticks={played.current}
         said={said}
         context={{ data: context, ...boards, drafts: QUERY.has("debug"), onSeen: seenBoard }}
+        hints={hints}
+        onHint={(next) => (showHints(next), keepResume())}
         slots={slots}
         onSave={saveTo}
         onLoad={loadSlot}

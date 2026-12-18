@@ -1942,6 +1942,19 @@ export class Engine {
     return true;
   }
 
+  /**
+   * Not in the original, in place of `start`: the game begins in a game of
+   * the shell's own, as the start menu's "Spielstand laden" does with the
+   * saved one, without the intro before it. False if `game` is of another shape.
+   */
+  resume(game: SaveGame): boolean {
+    if (game.version !== SAVE_VERSION) return false;
+    this.restore(structuredClone(game));
+    this.opening = { room: game.room, via: VIA_RESTORED };
+    this.closeMenu();
+    return true;
+  }
+
   /** f_147a_052c: the saved game replaces the state. */
   private restore(game: SaveGame): void {
     this.mem.write(SAVED_MEMORY.FROM, game.memory);

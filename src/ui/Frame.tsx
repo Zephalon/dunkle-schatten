@@ -25,9 +25,9 @@ import { Boards } from "./Boards";
 import { explained, written, type ContextData } from "./context";
 import { History, type Said } from "./History";
 import { Saves } from "./Saves";
-import type { SlotId, Slots } from "./savegame";
+import { forgetResumes, type SlotId, type Slots } from "./savegame";
 import { KEY_HELP } from "./keys";
-import { Epilogue, Notebook } from "./Notebook";
+import { Epilogue, Notebook, type Uncovered } from "./Notebook";
 import { aboutPages, pickVersionAgain } from "./Notice";
 import {
   OVERRIDDEN,
@@ -116,6 +116,8 @@ export function Frame({
   slots,
   onSave,
   onLoad,
+  hints,
+  onHint,
   log,
   settings,
   onChange,
@@ -141,6 +143,9 @@ export function Frame({
   slots: Slots;
   onSave: (id: SlotId) => void;
   onLoad: (id: SlotId) => void;
+  /** The hints of the notebook that are uncovered, and what its key does. */
+  hints: Uncovered;
+  onHint: (next: Uncovered) => void;
   /** Last engine calls that are not simulated; given with `?debug` only. */
   log?: readonly string[];
   settings: Settings;
@@ -197,6 +202,7 @@ export function Frame({
   const restart = () => {
     if (!confirmReload("Das Spiel von vorn beginnen?")) return;
     pickVersionAgain();
+    forgetResumes();
     window.location.reload();
   };
 
@@ -216,7 +222,7 @@ export function Frame({
           <Facts font={font} facts={facts} />
         </Panel>
         {effective(settings).plus && engine.plus?.frame && !engine.ended && (
-          <Notebook font={font} task={engine.notebook} />
+          <Notebook font={font} task={engine.notebook} uncovered={hints} onUncover={onHint} />
         )}
         <Panel font={font} title={`Inventar (${engine.inventory.length})`}>
           {engine.inventory.length === 0 && (

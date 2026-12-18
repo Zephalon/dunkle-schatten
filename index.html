@@ -20,8 +20,25 @@
     <meta property="og:description" content="Das DOS-Adventure von 1994, Funktion für Funktion für den Browser nachgebaut." />
     <meta property="og:image" content="/assets/icons/icon-512.png" />
     <meta name="twitter:card" content="summary" />
+    <!-- The sign of loading stands before the scripts and styles are there; src/ui/Game.tsx takes it away. -->
+    <style>
+      body { margin: 0; background: #0b0a09; }
+      #ds-loader { position: fixed; inset: 0; z-index: 10; display: grid; place-items: center; background: #0b0a09; }
+      /* Karsten walks on the spot: the cels of his walk to the right from the game's own sheet (public/assets/extracted/images/ui.json, "player", cels 8 to 13; 14 stands). */
+      #ds-loader i {
+        width: 25px;
+        height: 46px;
+        background: url(/assets/extracted/images/play00.png) -130px -47px;
+        image-rendering: pixelated;
+        transform: scale(3);
+        animation: ds-loader-walk 0.72s steps(1) infinite;
+      }
+      @keyframes ds-loader-walk { 0% { background-position: -182px -0px; } 16.67% { background-position: -0px -47px; } 33.33% { background-position: -26px -47px; } 50% { background-position: -52px -47px; } 66.67% { background-position: -78px -47px; } 83.33% { background-position: -104px -47px; } }
+      @media (prefers-reduced-motion: reduce) { #ds-loader i { animation: none; } }
+    </style>
   </head>
   <body>
+    <div id="ds-loader" role="status" aria-label="Das Spiel wird geladen"><i></i></div>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

@@ -1324,6 +1324,12 @@ assert(backup.drain().some((o) => o.kind === "restored"), "the shell is told tha
 assert(backup.mem.get(STORY_BYTE) === kept.memory[STORY_BYTE - 0x26f6] && same(backup.inventory, kept.inventory) && backup.room.index === kept.room, "state bytes, inventory and room are those of the captured game");
 assert(backup.vars("probe", () => ({ n: 0 })).n === 1, "and so are the variables of the room modules");
 assert(!backup.loadGame({ ...kept, version: E.SAVE_VERSION + 1 }), "a game of another shape is not loaded");
+// A plain start with comfort goes on in the game of the last visit: resume() begins there, without intro and start menu.
+const again = newEngine();
+assert(!again.resume({ ...kept, version: E.SAVE_VERSION + 1 }), "a game of another shape is not gone on with");
+assert(again.resume(kept) && !again.screen && !again.menu && !again.dark, "a captured game begins the game, with neither intro nor menu");
+assert(again.drain().some((o) => o.kind === "restored") && again.room.index === kept.room && same(again.inventory, kept.inventory), "in its room, with its inventory");
+assert(again.vars("probe", () => ({ n: 0 })).n === 1, "and with the variables of the room modules");
 // The shell backs up the morning of each day in Karsten's room. Story steps as the room's new day leaves them (zimmer.ts, NEW_DAY).
 // The game captured above was at story step 0: entered again, the room plays the first morning, which has to end first.
 backup.settle();

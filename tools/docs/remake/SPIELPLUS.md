@@ -429,7 +429,8 @@ Was der Epilog über 1995 festlegt, steht in der Figurenbibel unter „Ein Jahr 
   Aufgabe eines vergangenen Tages gilt als erledigt.
 - Die Tafel „Notizbuch“ steht mit Spiel+ im Rahmen, bis das Spiel endet. Sie zeigt die Notiz der
   fälligen Aufgabe und deckt mit dem Knopf „Was soll ich tun?“ ihren Hinweis auf. Ein
-  aufgedeckter Hinweis bleibt über einen Besuch hinaus (`dunkle-schatten.hints` im `localStorage`).
+  aufgedeckter Hinweis gehört zum Spiel: Die Plätze der Hülle sichern ihn mit (`Slot.hints` in
+  [`src/ui/savegame.ts`](../../../src/ui/savegame.ts)), ein neues Spiel beginnt mit verdeckten Hinweisen.
 - Eine neue Aufgabe braucht in `tasks.ts` ihren Eintrag an derselben Stelle der Reihenfolge und
   am selben Tag; sonst meldet es `npm run check`.
 

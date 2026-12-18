@@ -7,22 +7,19 @@ import { useState } from "react";
 import type { TaskText } from "../engine/plus/tasks";
 import { wrap, type Font } from "./BitmapText";
 import { FrameText, INK, Key, Overlay, Panel } from "./FrameParts";
-import { read, write } from "./savegame";
 
 export const NOTEBOOK_ID = "ds-notebook";
 export const EPILOGUE_ID = "ds-epilogue";
 const EPILOGUE_TITLE = "Ein Jahr später";
 /** What the key that uncovers the hint says, and what stands above the hint. */
 const HINT = { ask: "Was soll ich tun?", title: "Hinweis" } as const;
-/** Where the hints uncovered for the task that is due are kept across visits. */
-const HINTS_KEY = "dunkle-schatten.hints";
-type Uncovered = { task: string; hints: number };
+/** The hints uncovered for a task; they belong to the game and are saved with it (`Slot.hints` in savegame.ts). */
+export type Uncovered = { task: string; hints: number };
+export const COVERED: Uncovered = { task: "", hints: 0 };
 
 /** `task`: the one that is due, null when nothing is left to do. */
-export function Notebook({ font, task }: { font: Font; task: TaskText | null }) {
+export function Notebook({ font, task, uncovered, onUncover: uncover }: { font: Font; task: TaskText | null; uncovered: Uncovered; onUncover: (next: Uncovered) => void }) {
   // The hint is uncovered by its key, and covered again with the next task.
-  const [uncovered, setUncovered] = useState<Uncovered>(() => read<Uncovered>(HINTS_KEY) ?? { task: "", hints: 0 });
-  const uncover = (next: Uncovered) => (write(HINTS_KEY, next), setUncovered(next));
   const hints = task && uncovered.task === task.name ? uncovered.hints : 0;
   return (
     <Panel font={font} id={NOTEBOOK_ID} title="Notizbuch">

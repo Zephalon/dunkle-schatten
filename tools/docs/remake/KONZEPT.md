@@ -106,6 +106,7 @@ ist er zu Beginn an und lässt sich ausschalten, in „Wie 1994“ ist er gesper
 | [Sofort weiter, Textfläche, Antwort hervorgehoben](#lesen) | Komfort | `applySettings()` in `src/ui/settings.ts`, `src/ui/Choice.tsx`, `src/index.css` | mit Komfort | mit Komfort | aus |
 | [Plätze Raumwechsel, Schnell, Platz 1–3](#sichern) | Komfort | `src/ui/savegame.ts`, `src/ui/Saves.tsx` | mit Komfort | mit Komfort | aus |
 | [Wiedereinstieg nach dem Laden](#wiedereinstieg) | Komfort | `src/ui/Recap.tsx` | mit Komfort | mit Komfort | aus |
+| [Weiterspielen beim nächsten Besuch](#weiterspielen) | Komfort | `Engine.resume`, `loadResume()` in `src/ui/savegame.ts`, `src/ui/Game.tsx` | mit Komfort | mit Komfort | aus |
 | [Direkt ins Spiel hinter dem Intro](#direktstart) | Komfort | `Engine.comfort.directStart`, `applySettings()` in `src/ui/settings.ts` | mit Komfort | mit Komfort | aus |
 | [Hotspots zeigen](#hotspots-sehen-und-finden) (Marker bleiben, Zeiger reagiert) | Option, Schalter | `src/ui/Spots.tsx`, `src/ui/Pointer.tsx` | Schalter, aus | Schalter, aus | aus |
 | [Im Raum bleiben](#im-raum-bleiben) | Option, Schalter | `Engine.comfort.stayAfterTalk` | Schalter, aus | Schalter, aus | aus |
@@ -379,6 +380,22 @@ Zeit weiter in Scheiben, das Spiel bleibt dasselbe.
 Jeder Platz des Rahmens trägt die letzten drei Sprechseiten vor dem Sichern (`last`). Nach dem
 Laden steht „Zuletzt: …“ über dem Bild ([`src/ui/Recap.tsx`](../../../src/ui/Recap.tsx)), acht
 Sekunden lang (`RECAP_MS`) oder bis zur ersten Eingabe.
+
+### Weiterspielen
+
+Ein Aufruf ohne Parameter in der Adresse setzt das Spiel dort fort, wo der letzte Besuch aufgehört
+hat, ohne Intro und Startmenü. Die Hülle hält dafür den Stand fest, sobald das Spiel nach einer
+Handlung wieder auf den Spieler wartet, und noch einmal, wenn die Seite in den Hintergrund geht
+(`dunkle-schatten.resume`, je Fassung, neben den Plätzen und ohne kleines Bild). Der Stand trägt,
+was ein Platz trägt: Spielzeit, betrachtete Hotspots, aufgedeckte Hinweise des Notizbuchs und die
+letzten Sprechseiten für den [Wiedereinstieg](#wiedereinstieg). Wer mitten in einem Gespräch
+geht, kommt vor dem Gespräch wieder an.
+
+- `Engine.resume()` beginnt das Spiel in einem Stand der Hülle, wie „Spielstand laden“ im
+  Startmenü es mit dem einen Spielstand des Originals tut.
+- Ein Start mit Parametern (`?room`, `?debug`, …) setzt nichts fort und hält nichts fest.
+- „Neu starten“ verwirft den Stand aller Fassungen, „Spiel beenden“ im Optionsmenü den der
+  laufenden. Ein durchgespieltes Spiel beginnt beim nächsten Besuch von vorn.
 
 ### Direktstart
 

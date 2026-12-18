@@ -645,7 +645,7 @@ await sleep(150);
 const notebookOpen = await notebookOf();
 await evaluate(`document.querySelector("#ds-notebook").scrollIntoView()`);
 await shot("8-notebook");
-// Uncovered hints are kept for the task that is due (localStorage), also across a reload.
+// Uncovered hints belong to the game: another one begins with them covered.
 await openGame("&preset=standard");
 const notebookKept = await notebookOf();
 await eng(`(e.plusState.flags.push("tom-angerufen"), e.endGame(), 0)`);
@@ -667,7 +667,7 @@ console.log("notebook and epilogue:", JSON.stringify({ notebook1994, notebookFre
 if (notebook1994 !== null) errors.push('the notebook shows with "Wie 1994"');
 if (!notebookFresh?.note || notebookFresh.hints !== 0 || notebookFresh.key !== "Was soll ich tun?") errors.push("with Spiel+ the notebook does not show the note of the task with its hint covered");
 if (notebookOpen?.hints !== 1 || notebookOpen.key !== null) errors.push("the key of the notebook did not uncover its hint");
-if (notebookKept?.hints !== 1) errors.push("the uncovered hint of the notebook is lost with a reload");
+if (notebookKept?.hints !== 0) errors.push("a hint uncovered in one game shows in the next");
 if (epilogue.screenBefore || !epilogue.screen.startsWith("Ein Jahr später: ") || !epilogue.screen.endsWith("Weiter 1/8")) errors.push("the epilogue does not come on the screen behind the credits");
 if (epilogue.boards !== 8 || !epilogue.tom.includes("Gymnasium") || epilogue.notebook) errors.push("after the game the epilogue does not tell how it turned out");
 if (plusOff.loaded || plusOff.texts[0] !== plusOn.texts[0] || plusOff.texts[1] !== plusOn.texts[0]) errors.push("without Spiel+ a thing does not say the original's text each time");
@@ -774,6 +774,32 @@ console.log("version again:", JSON.stringify({ page: askedAgain.page, keys: aske
 if (askedAgain.page !== "remake" || askedAgain.keys.length !== 3 || askedAgain.game) errors.push("after a restart the version is not asked for again");
 await evaluate(`document.querySelector('.ds-entry__version[data-preset="standard"] .ds-key').click()`);
 await sleep(800);
+
+// Comfort: a plain start goes on where the last one stopped, without the intro, and keeps that game as it goes; a hint uncovered there stays so.
+const resumeOf = () => evaluate(`window.localStorage.getItem("dunkle-schatten.resume")`).then(JSON.parse);
+await beginIn("standard", 1);
+await evaluate(`document.querySelector("#ds-notebook .ds-key")?.click()`);
+const notKept = await resumeOf();
+await evaluate(`window.localStorage.setItem("dunkle-schatten.resume", JSON.stringify(JSON.parse(window.localStorage.getItem("dunkle-schatten.slots")).day))`);
+const goOn = async () => ({ ...(await plain()), loader: await evaluate(`!!document.querySelector("#ds-loader")`), room: (await state()).header, notebook: await notebookOf() });
+const resumed = await goOn();
+// The game kept was that of the first morning: it plays again and leads into the talk in the kitchen, which has to end before the game is kept anew.
+for (let i = 0; i < 20 && (await resumeOf())?.shot !== null; i++) {
+  await settle();
+  await finishDialog();
+  await sleep(500);
+}
+const resumedAt = (await state()).header;
+await evaluate(`document.querySelector("#ds-notebook .ds-key")?.click()`);
+await sleep(300);
+const keptAgain = await resumeOf();
+const resumedAgain = await goOn();
+await shot("17-resumed");
+console.log("go on:", JSON.stringify({ notKept: !!notKept, resumed: { game: resumed.game, loader: resumed.loader, room: resumed.room, hints: resumed.notebook?.hints }, resumedAt, kept: { shot: keptAgain?.shot?.length, hints: keptAgain?.hints }, again: { game: resumedAgain.game, room: resumedAgain.room, hints: resumedAgain.notebook?.hints } }));
+if (notKept) errors.push("a start with parameters in the address is kept as the game to go on with");
+if (resumed.game || resumed.keys.length || resumed.loader || !resumed.room.startsWith("Zimmer") || resumed.notebook?.hints !== 0) errors.push("a plain start does not go on in the game of the last visit");
+if (keptAgain?.shot !== null || keptAgain.hints?.hints !== 1 || resumedAgain.game || resumedAgain.notebook?.hints !== 1) errors.push("the game gone on with is not kept as it stands, with its uncovered hint");
+await evaluate(`window.localStorage.removeItem("dunkle-schatten.resume")`);
 
 // Behind the intro: "Wie 1994" opens the options menu on the black picture as XP01 does, and "Zum Spiel" begins the game; the other versions begin at once.
 const start = (expression) => evaluate(`(() => { const e = window.__ds.engine; return JSON.stringify(${expression}); })()`).then(JSON.parse);

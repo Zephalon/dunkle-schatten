@@ -4,11 +4,12 @@
 // both last for the session only. Beside them the remake keeps saved games of
 // its own in slots (tools/docs/remake/KONZEPT.md, "Sichern"): the beginning of the
 // day, and with "Komfort" the last room change, a quick save and a few the
-// player fills.
+// player fills, and the game as it last stood, with which the next visit goes on.
 import { SAVE_VERSION, type Config, type SaveGame } from "../engine/engine";
+import type { Uncovered } from "./Notebook";
 import { PRESET_NAMES, SETTINGS_KEY, loadSettings, versionOf, type Preset } from "./settings";
 
-const KEY = { game: "dunkle-schatten.save", config: "dunkle-schatten.config", slots: "dunkle-schatten.slots" } as const;
+const KEY = { game: "dunkle-schatten.save", config: "dunkle-schatten.config", slots: "dunkle-schatten.slots", resume: "dunkle-schatten.resume" } as const;
 /**
  * Saved games belong to the version they were played in (flags and decisions
  * of Spiel+ mean nothing elsewhere): each version has its own. The extended
@@ -27,6 +28,8 @@ export type Slot = {
   looked?: string[];
   /** The last pages of speech before saving, shown again after loading. */
   last?: { speaker: string; text: string }[];
+  /** The hints of the notebook uncovered for the task that is due. */
+  hints?: Uncovered;
 };
 /**
  * The slots in the order the frame lists them. `auto`: the shell fills it by
@@ -79,6 +82,17 @@ export function loadSlots(): Slots {
 
 export const storeSlots = (slots: Slots) => write(versioned(KEY.slots), slots);
 
+/** The game as it last stood, kept apart from the slots: it is written after every step of the game (tools/docs/remake/KONZEPT.md, "Weiterspielen"). */
+export function loadResume(): Slot | null {
+  const slot = read<Slot>(versioned(KEY.resume));
+  return readable(slot?.game) ? slot : null;
+}
+
+export const storeResume = (slot: Slot | null) => write(versioned(KEY.resume), slot);
+
+/** A game begun anew goes on from nowhere, whichever version is picked for it. */
+export const forgetResumes = () => RESUME_KEYS.forEach((key) => write(key, null));
+
 export function loadConfig(): Config | null {
   const config = read<Config>(KEY.config);
   return config && typeof config.speed === "number" && typeof config.mouse === "number" && config.text ? config : null;
@@ -94,7 +108,8 @@ const BACKUP = { app: "dunkle-schatten", format: 1, name: "dunkle-schatten-siche
 export const BACKUP_NAME = BACKUP.name;
 const GAME_KEYS = PRESET_NAMES.map((version) => versioned(KEY.game, version));
 const SLOT_KEYS = PRESET_NAMES.map((version) => versioned(KEY.slots, version));
-const BACKED_UP: readonly string[] = [...GAME_KEYS, ...SLOT_KEYS, KEY.config, SETTINGS_KEY];
+const RESUME_KEYS = PRESET_NAMES.map((version) => versioned(KEY.resume, version));
+const BACKED_UP: readonly string[] = [...GAME_KEYS, ...SLOT_KEYS, ...RESUME_KEYS, KEY.config, SETTINGS_KEY];
 type BackupFile = { app: string; format: number; entries: Record<string, unknown> };
 
 export const exportBackup = (): string =>
@@ -110,7 +125,7 @@ export function importBackup(text: string): "done" | "unreadable" | "version" {
   }
   const entries = file?.entries;
   if (file?.app !== BACKUP.app || !entries || typeof entries !== "object") return "unreadable";
-  const games = [...GAME_KEYS.map((key) => entries[key] as SaveGame | null), ...SLOT_KEYS.flatMap((key) => Object.values((entries[key] as Slots | null) ?? {}).map((slot) => slot?.game))];
+  const games = [...GAME_KEYS.map((key) => entries[key] as SaveGame | null), ...RESUME_KEYS.map((key) => (entries[key] as Slot | null)?.game), ...SLOT_KEYS.flatMap((key) => Object.values((entries[key] as Slots | null) ?? {}).map((slot) => slot?.game))];
   if (file.format !== BACKUP.format || games.some((game) => game && !readable(game))) return "version";
   for (const key of BACKED_UP) if (key in entries) write(key, entries[key]);
   return "done";
