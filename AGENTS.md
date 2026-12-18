@@ -38,8 +38,8 @@ Diese Datei hält nur Regeln und Fundorte, keinen Arbeitsstand.
   [`belege/erreichbarkeit.md`](tools/docs/belege/erreichbarkeit.md) und [`belege/geben.md`](tools/docs/belege/geben.md).
 - Daten erzeugen: `npm run extract` oder einzeln `extract:ui`, `extract:logic`, `extract:tables`,
   `extract:rooms`, `extract:sound`.
-- `npm run icons` zeichnet Favicon und App-Icons (`public/assets/icons/`) aus dem Pixelraster in
-  `tools/icons.mjs` neu.
+- `npm run icons` zeichnet Favicon und App-Icons (`public/assets/icons/`, dazu `public/favicon.ico`)
+  aus dem Pixelraster in `tools/icons.mjs` neu.
 - Parameter der Adresszeile (`?room`, `?items`, `?set`, `?preset`, `?stay`, `?speed`, `?intro`,
   `?debug`) stehen im README. Mit `?debug` liegt die Engine als `window.__ds` offen, dazu
   `__ds.sound` mit `status` und dem zuletzt gemessenen Pegel `peak`.
